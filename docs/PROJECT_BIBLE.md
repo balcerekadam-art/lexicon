@@ -1,0 +1,284 @@
+# LEXICON | Project Bible
+**v0.2 · 2026-12-01 · Zatwierdzona baza projektowa GENESIS**
+English for Fire & Safety Professionals
+
+## 01. Wizja i tożsamość
+*Fundament projektu*
+
+LEXICON to samodzielna platforma do nauki angielskiego specjalistycznego dla studentów Akademii Pożarniczej. Łączy pełne, uporządkowane zasoby leksykalne, praktyczną gramatykę oraz ćwiczenia z informacją zwrotną. Ma służyć studentom przez cały tok studiów, także poza zajęciami.
+
+### Misja
+
+Uczyć słownictwa i gramatyki jako narzędzi komunikacji zawodowej i codziennej. Student ma wiedzieć nie tylko, jaka odpowiedź jest poprawna, ale również dlaczego. LEXICON nie jest cyfrowym podręcznikiem ani kursem czytania, pisania lub procedur operacyjnych. Krótkie autorskie konteksty służą wyłącznie ćwiczeniu słownictwa i gramatyki.
+
+### Zakres i odbiorcy
+
+- Etap pierwszy: SCRIPT, ścieżka angielskiego dla strażaków, oparta tematycznie na skryptach Justyny Wieczorek. Student wybiera semestr, temat i zestaw nauki.
+- Wspólna ścieżka WORLD OF GRAMMAR: dostępna niezależnie od kierunku i semestru.
+- Rozszerzenia: BW (bezpieczeństwo wewnętrzne), IB (inżynieria bezpieczeństwa) oraz BHP dla studentów cywilnych; zakres według właściwych kart przedmiotów i sylabusów.
+### Zasady nienegocjowalne
+
+- Najpierw jakość dydaktyczna i wygoda studenta, potem liczba funkcji. Prosty dostęp bez konieczności posiadania skryptu w trakcie ćwiczeń.
+- Brytyjski angielski jako standard językowy, polskie objaśnienia i tłumaczenia; angielskie nazwy modułów i polecenia. Terminologia zawodowa sprawdzana przed publikacją.
+- Jedna platforma, wspólny silnik, osobne pakiety treści. Brak kont i zbierania danych osobowych w pilotażu.
+- Zakaz publikacji pełnych materiałów, tekstów, grafik, kluczy i ćwiczeń źródłowych. Tworzymy własne zestawy terminologiczne, tłumaczenia, definicje, przykłady, zadania oraz wyjaśnienia. Przykłady odpowiadają charakterowi Akademii Pożarniczej. Zakaz dotyczy również ewentualnych przyszłych licencji na reprodukcję pełnych materiałów, o ile założyciel nie zmieni tej decyzji.
+
+### Status dokumentu
+
+Project Bible v0.2 | 1 grudnia 2026. Założyciel zatwierdził siedem decyzji koncepcyjnych GENESIS oraz ograniczył zakres dydaktyczny do słownictwa i gramatyki. Zatwierdzona koncepcja nie jest raportem wdrożenia. Implementacja, testy i publikacja jeszcze nie nastąpiły.
+
+### Identyfikacja wizualna — ACADEMIC COMMAND (zatwierdzona)
+
+Niezależna marka edukacyjna: znak otwartej książki z literami L/X, napis LEXICON i podtytuł English for Fire & Safety Professionals. Bez oficjalnego godła ani deklaracji patronatu APoż. Zatwierdzony kierunek: akademicka czytelność, profesjonalny charakter, cztery kafelki modułów, jasna wersja domyślna. Typografia Inter lub systemowy krój bezszeryfowy; tryb ciemny jako opcja później. Ostateczne zasoby graficzne i ich renderowanie wymagają testów.
+
+| Kolor | HEX | Zastosowanie |
+|---|---|---|
+| Command Navy | #142237 | Marka, nagłówek |
+| Fire Crimson | #B92D40 | SCRIPT, akcent marki |
+| Academic White | #F1F4F8 | Tło |
+| Grammar Blue | #286B83 | WORLD OF GRAMMAR |
+| Training Green | #34765F | TRAINING CENTRE |
+| Progress Violet | #66518D | MY PROGRESS |
+
+Punkt odniesienia: makiety i logo z zatwierdzonej koncepcji GENESIS v0.1. Zachować kolorystykę i układ; ewentualne korekty dostępności dokumentować, a zmiany wyglądu uzgadniać z założycielem.
+
+
+---
+
+## 02. Mapa platformy
+*Nawigacja i ścieżka SCRIPT*
+
+Student otwiera LEXICON na telefonie, tablecie lub komputerze, wybiera obszar nauki i może natychmiast rozpocząć pracę.
+
+### Menu główne
+
+- **SCRIPT:** Semestr → temat → rozdział / jednostka → nauka lub test.
+- **WORLD OF GRAMMAR:** Kategoria → zagadnienie → wyjaśnienie → praktyka.
+- **TRAINING CENTRE:** Powtórki, przygotowanie do kolokwiów, trudne zagadnienia.
+- **MY PROGRESS:** Lokalne wyniki, historia i stopień opanowania materiału.
+W przyszłości wybór ścieżki SCRIPT / BW / IB / BHP. Gramatyka pozostaje wspólna. Nie blokujemy dostępu do wcześniejszych ani późniejszych semestrów.
+
+### Standard jednostki SCRIPT
+
+- **01 / INTRODUCTION:** Krótko: czego się uczymy i gdzie to wykorzystamy.
+- **02 / FULL VOCABULARY:** Kompletny, zweryfikowany zestaw słownictwa jednostki, EN–PL, z kontekstem i wymową, jeśli dostępna.
+- **03 / ESSENTIAL VOCABULARY:** Podzbiór najważniejszych haseł do opanowania; reszta pozostaje dostępna.
+- **04 / FLASHCARDS & PRONUNCIATION:** Fiszki w obu kierunkach, odsłuch, oznaczenie trudnych haseł.
+- **05 / VOCABULARY PRACTICE:** Zróżnicowane ćwiczenia leksykalne, od rozpoznania do samodzielnego użycia.
+- **06 / ENGLISH IN CONTEXT:** Autorskie zdania, krótkie komunikaty i sytuacje zawodowe wyłącznie jako kontekst ćwiczeń leksykalnych i gramatycznych; bez pełnych tekstów źródłowych i niezależnych zadań z czytania lub pisania raportów.
+- **07 / UNIT TEST & MY MISTAKES:** Test przekrojowy, wynik, wyjaśnienia i powtórka błędów.
+### Biblioteka źródłowa po audycie strukturalnym
+
+| Część | Tytuł | Rozdziały | Status |
+|---|---|---:|---|
+| 1 | Foundations of the Fire Service | 6 | Dostępna |
+| 2 | Tytuł nieustalony | — | W opracowaniu autorki |
+| 3 | Man-Made Disasters | 9 | Dostępna |
+| 4 | Fires | 7 | Dostępna |
+| 5 | Fire Science | 6 | Dostępna |
+| 6 | Tytuł nieustalony | — | W opracowaniu autorki |
+| 7 | The Firefighter: Human Factors, Health & Performance | 8 | Dostępna |
+
+36 rozdziałów, 5 części, 7 plików PDF (5 z kluczem, razem 424 strony; 2 dodatkowe wersje studenckie). Audyt strukturalny nie oznacza zatwierdzenia wszystkich terminów. Numer części i numer semestru są niezależne; przypisanie do semestrów wymaga sylabusów. Części 2 i 6 nie otrzymują fikcyjnej zawartości.
+
+
+---
+
+## 03. WORLD OF GRAMMAR
+*Gramatyka, która ma zastosowanie*
+
+Każda jednostka ma odpowiadać na pytanie: „Po co mi to w życiu?”. Uczymy formy, znaczenia i świadomego wyboru konstrukcji.
+
+### Mapa docelowych zagadnień
+
+- **THE WORLD OF TENSES:** Present, Past i Future: Simple, Continuous, Perfect, Perfect Continuous; will, be going to, Present Continuous dla ustaleń oraz Present Simple dla rozkładów.
+- **THE WORLD OF POSSIBILITIES:** Zero, First, Second, Third i Mixed Conditionals.
+- **THE WORLD OF OBLIGATIONS:** Modal verbs: obowiązek, zakaz, pozwolenie, możliwość, rada, prawdopodobieństwo.
+- **THE WORLD OF ACTIONS:** Passive Voice, causative structures.
+- **THE WORLD OF COMMUNICATION:** Reported Speech, pytania bezpośrednie i pośrednie.
+- **THE WORLD OF STRUCTURES:** Articles, prepositions, adjectives, adverbs, quantifiers, gerunds, infinitives, relative clauses i inne zagadnienia według programu.
+### Standard każdej jednostki gramatycznej
+
+- WHY DO I NEED IT? Krótkie wyjaśnienie po polsku, praktyczne zastosowania codzienne i zawodowe.
+- CHEAT SHEET: budowa zdań twierdzących, przeczeń i pytań; typowe zastosowania i ograniczenia, oś czasu, jeśli pomaga.
+- REAL-LIFE ENGLISH: przykłady w kontekście z objaśnieniem, w tym specjalistyczne i codzienne.
+- COMMON MISTAKES: typowe pułapki, poprawiona forma i powód. COMPARE: kontrast z mylonymi konstrukcjami.
+- PRACTICE: stopniowanie trudności, wybór formy, luki, transformacje, krótkie samodzielne wypowiedzi; odpowiedź z uzasadnieniem.
+### Pilotaż
+
+Present Simple i Present Continuous jako dwie krótkie jednostki oraz wspólny test kontrastowy. Przykładowy kontekst: A firefighter checks equipment every morning. / The firefighter is checking the equipment now. Poziomy CEFR będą orientacyjne i zweryfikowane pedagogicznie.
+
+
+---
+
+## 04. Silnik nauki
+*Ćwiczenia, powtórki i postępy*
+
+### Biblioteka typów zadań
+
+- **Match It / Flashcards:** Dopasowanie EN–PL, PL–EN i samodzielna ocena znajomości.
+- **Fill the Gap / Translate It:** Luki w autorskich zdaniach i krótkich kontekstach oraz wpisywanie tłumaczeń z akceptowanymi wariantami.
+- **Word Builder / Odd One Out:** Układanie wyrażeń oraz rozpoznawanie elementów niepasujących.
+- **Spot the Error / Grammar Practice:** Poprawianie błędów i wybieranie, wpisywanie lub przekształcanie form.
+- **Listen & Type:** Dyktando i rozpoznawanie słów na podstawie dźwięku.
+- **Incident Report / Mission Mode:** Późniejsze autorskie zadania leksykalno-gramatyczne w kontekście krótkich komunikatów i scenariuszy; nie osobny kurs raportowania, czytania ani instrukcje operacyjne.
+- **Survival Mode:** Wyzwanie z ograniczoną liczbą błędów, opcjonalne i bez wpływu na ocenę uczelnianą.
+### Standard informacji zwrotnej
+
+Po odpowiedzi: poprawność, właściwa odpowiedź i krótkie wyjaśnienie. W zadaniach otwartych: przykładowa odpowiedź lub kryteria samooceny, bez udawania niezawodnej automatycznej oceny. Dopuszczamy sensowne warianty, ignorujemy zbędne spacje i wielkość liter, gdy nie są celem zadania. Losujemy dystraktory i kolejność, ale nie kosztem sensu.
+
+### TRAINING CENTRE
+
+Daily Training, Exam Preparation, Grammar Only, Vocabulary Only, My Weak Points oraz Full Semester Challenge. Algorytm prostych powtórek na podstawie poprawności, historii i czasu od ostatniego ćwiczenia; większy priorytet dla trudnych haseł. Bez konieczności użycia AI.
+
+### MY PROGRESS
+
+Postęp na poziomie hasła, jednostki i zagadnienia; historia prób, skuteczność i opcjonalna seria dni. Rozróżniamy przerobione, wymagające powtórki i opanowane. Fiszka oznaczona „umiem” nie jest równoważna poprawnej odpowiedzi w teście. Progi i algorytm do zatwierdzenia.
+
+Wyniki są prywatną pomocą w samodzielnej nauce, nie oficjalnym dziennikiem ocen.
+
+
+---
+
+## 05. Treść i dydaktyka
+*Od skryptu do zweryfikowanego pakietu*
+
+### Źródła i prawa do materiałów
+
+Punktem wyjścia są skrypty Justyny Wieczorek i odpowiednie sylabusy, a później materiały BW, IB i BHP. Skrypty pozostają prywatnym zapleczem referencyjnym do ustalenia tematyki i zakresu leksyki, nie treścią aplikacji. Przed opracowaniem jednostki identyfikujemy tytuł, wydanie, rozdział, strony drukowane i strony PDF oraz zakres semestru.
+
+Nie publikujemy plików PDF skryptów, pełnych tekstów, pełnych glosariuszy źródłowych, ilustracji, kluczy, ani kopii ćwiczeń. Nie odtwarzamy chronionej selekcji i układu glosariusza w postaci bazy. Opracowujemy niezależną listę słownictwa odpowiadającą zatwierdzonemu zakresowi nauki oraz własne definicje, polskie odpowiedniki, przykłady i ćwiczenia. Wszelkie elementy pochodzące ze źródeł zewnętrznych, których wykorzystanie wymaga zgody, muszą mieć zweryfikowane prawa; samo opracowanie nowej formy nie przesądza o ich statusie. Niepotwierdzone prawa nie stanowią blokady dla projektowania i tworzenia własnych materiałów, ale blokują publikację treści o nieustalonych prawach. Nie publikujemy materiałów źródłowych nawet po uzyskaniu zgody bez zmiany zakresu projektu przez założyciela.
+
+### Standard leksykalny
+
+- FULL: pokrycie wszystkich zatwierdzonych haseł w samodzielnie opracowanej jednostce; ESSENTIAL: świadomy wybór priorytetów. Nie zastępujemy pełnego zestawu skrótem. FULL nie oznacza kopii glosariusza skryptu.
+- Każde hasło: stabilny identyfikator, angielski termin, polskie znaczenie, kontekst zawodowy, warianty odpowiedzi, poziom priorytetu i odniesienie źródłowe. Wymowa, kolokacje i uwagi tam, gdzie pomagają.
+- Weryfikacja znaczeń, skrótów, pisowni i stosowności dla danej grupy. Ćwiczenia i konteksty są autorskie. Źródła odnotowujemy w metadanych i dokumentacji, nie zamieszczamy ich pełnej treści.
+### Proces tworzenia treści
+
+- **01:** Audyt źródła i zakresu sylabusa; ustalenie samodzielnego zakresu słownictwa i weryfikacja praw do elementów przeznaczonych do publikacji.
+- **02:** Opracowanie i weryfikacja słownictwa; wybór ESSENTIAL.
+- **03:** Autorskie ćwiczenia w kilku typach, klucz, uzasadnienia i warianty.
+- **04:** Pakiet danych, walidacja techniczna i akceptacja merytoryczna.
+- **05:** Test na urządzeniu, publikacja wersji i zapis w rejestrze zmian.
+### LEXICON EDITOR (etap późniejszy)
+
+Narzędzie wykładowcy do importu EN–PL z TSV/CSV, edycji haseł, ćwiczeń i metadanych, podglądu oraz eksportu zwalidowanego JSON. Możliwość eksportu do Wordwall. Bez bezpośredniego zapisu do publicznego repozytorium bez zatwierdzenia.
+
+
+---
+
+## 06. Architektura techniczna
+*Zatwierdzony kierunek techniczny; szczegółowy kontrakt danych do opracowania*
+
+PWA (Progressive Web App): strona internetowa działająca także jako aplikacja dodana do ekranu głównego. Jeden kod, wiele urządzeń.
+
+### Stos i przechowywanie danych
+
+- HTML, CSS i JavaScript z modułami; na starcie bez obowiązkowego frameworka i serwera. Statyczny hosting GitHub Pages; HTTPS, manifest i service worker do pracy offline po pierwszym pobraniu.
+- Pakiety treści jako wersjonowane JSON. Indeks kierunków, semestrów, jednostek i gramatyki; walidacja schematu oraz stabilne identyfikatory niezależne od nazw.
+- IndexedDB dla postępów, historia lokalna; eksport/import JSON z walidacją i potwierdzeniem nadpisania. Brak synchronizacji między urządzeniami w pilotażu. Dane przeglądarki mogą zostać usunięte; kopie zapasowe są ważne.
+- Wymowa: najpierw synteza mowy systemu z głosem en-GB, jeśli dostępna. Opcjonalne licencjonowane nagrania później; odsłuch i tryb offline zależą od urządzenia.
+### Proponowana struktura repozytorium
+
+```text
+index.html / manifest.webmanifest / sw.js
+app/     – nawigacja, silnik ćwiczeń, postępy
+content/ – script/, grammar/, bw/, ib/, bhp/
+schemas/ – schematy danych i wersje
+tests/   – walidatory i testy regresji
+docs/    – PROJECT_BIBLE.md, CHANGELOG.md, rejestry
+editor/  – narzędzie do pakietów treści (później)
+```
+
+### Minimalny kontrakt danych
+
+Proponowany model: Source (edycja, strony, prawa), Track/Semester (mapa sylabusów), Unit/Subunit (odniesienia do terminów i ćwiczeń), Term/Sense (stabilne ID, EN, PL, przykłady i warianty), UnitTerm (powiązanie z jednostką, lokalny priorytet ESSENTIAL, kontekst), Exercise (ID, typ, polecenie, odpowiedzi, feedback, termIds), GrammarTopic (teoria, przykłady, błędy, porównania, praktyka). Wspólna kartoteka nie scala różnych znaczeń automatycznie. To szkic, nie zamrożony schemat. Wersjonowanie pakietów treści niezależne od wersji aplikacji.
+
+### Bezpieczeństwo i dostępność
+
+Żadnych nazwisk, ocen, kluczy API ani prywatnych skryptów w publicznym repozytorium. Responsywny interfejs, kontrast, duże cele dotykowe, obsługa klawiaturą i komunikaty niewymagające rozpoznawania kolorów. Aktualizacje nie mogą usuwać postępów.
+
+
+---
+
+## 07. Roadmap i Build 001
+*Mały pilotaż, potem rozbudowa*
+
+### Zatwierdzona kolejność
+
+- **BUILD 001 / GENESIS:** Nawigacja, interfejs, jedna kompletna jednostka SCRIPT, Present Simple / Present Continuous, ćwiczenie kontrastowe. Podstawowe typy ćwiczeń działają end-to-end.
+- **BUILD 002 / ENGINE:** Rozszerzenie biblioteki podstawowych ćwiczeń, fiszki, odsłuch wymowy.
+- **BUILD 003 / MEMORY:** Trwałe postępy, Training Centre, My Progress, powtórki i eksport/import.
+- **BUILD 004 / ARCHIVE:** Pełna zweryfikowana baza SCRIPT dla dostępnych części, według semestrów; części 2 i 6 po udostępnieniu.
+- **BUILD 005 / GRAMMATICUS:** Pełny WORLD OF GRAMMAR, systematyczne uzupełnianie jednostek.
+- **BUILD 006 / EXPANSION:** BW, IB, BHP i LEXICON EDITOR; treści z właściwych sylabusów.
+- **BUILD 007 / IMMERSION:** Rozpoznawanie słownictwa i gramatyki ze słuchu, krótkie autorskie konteksty i gry leksykalno-gramatyczne; dalsze ulepszenia na podstawie testów.
+### Zatwierdzony zakres pilotażowy
+
+SCRIPT: State Fire Service & KSRG, Part 1, Chapter 4 (drukowane s. 35–44, Vocabulary Reference s. 43–44). Niezależnie opracowany zakres leksykalny, po audycie terminologicznym i weryfikacji praw. WORLD OF GRAMMAR: Present Simple i Present Continuous oraz test kontrastowy. Minimalnie: FULL i ESSENTIAL, podstawowe fiszki EN–PL i PL–EN, dopasowanie, wybór odpowiedzi, luki, krótkie tłumaczenia, feedback i wynik sesji. Wymowa i rozszerzone fiszki w Build 002. TRAINING CENTRE i MY PROGRESS widoczne jako „Coming soon”, bez fikcyjnego postępu; trwałe postępy w Build 003.
+
+### Warunki akceptacji Build 001
+
+- Student wybiera semestr i temat, otwiera pełny zestaw pilotażowej jednostki, przechodzi ćwiczenia, otrzymuje poprawne odpowiedzi i wyjaśnienia.
+- Działa na iPadOS/iOS Safari oraz desktopie; bez błędów nawigacji, uciętych treści, nieczytelnych przycisków. PWA instalowalna tam, gdzie przeglądarka wspiera instalację; offline po pobraniu sprawdzone w praktyce.
+- Walidacja JSON, poprawność kluczy i losowania, testy podstawowych przepływów i ponowne otwarcie aplikacji. Brak niezatwierdzonych materiałów w publikacji.
+- Akceptacja wyglądu i materiału przez wykładowcę; dopiero potem publiczny pilotaż i informacja zwrotna od studentów.
+
+---
+
+## 08. Zarządzanie projektem
+*Ciągłość, decyzje i przekazanie kontekstu*
+
+### Role i workflow
+
+Wykładowca jest właścicielem decyzji dydaktycznych i akceptuje funkcje, wygląd i treści. ChatGPT wspiera projektowanie, implementację, testy i dokumentację; Codex może wykonywać ograniczone zadania inżynierskie. Zmiany w GitHubie po zatwierdzeniu zakresu; małe, odwracalne poprawki i zachowanie działającej wersji.
+
+### Rejestr decyzji v0.2 — 01.12.2026
+
+| ID | Decyzja | Status |
+|---|---|---|
+| D-001 | SCRIPT według semestru i tematu, FULL i ESSENTIAL | Ustalona v0.1 |
+| D-002 | WORLD OF GRAMMAR, ściągi, ćwiczenia, praktyczne uzasadnienie | Ustalona v0.1 |
+| D-003 | Późniejsze rozszerzenie na BW, IB, BHP | Ustalona v0.1 |
+| D-004 | PWA, GitHub Pages, wspólny silnik dydaktyczny | Zatwierdzona |
+| D-005 | ACADEMIC COMMAND, logo i paleta kolorów | Zatwierdzona |
+| D-006 | Cztery główne moduły | Zatwierdzona |
+| D-007 | Angielskie nazwy i polecenia, polskie objaśnienia | Zatwierdzona |
+| D-008 | Pilotaż SCRIPT: State Fire Service & KSRG | Zatwierdzona |
+| D-009 | Pilotaż gramatyczny: Present Simple i Present Continuous | Zatwierdzona |
+| D-010 | Kolejność Build 001–007 | Zatwierdzona |
+| D-011 | Wyłącznie słownictwo i gramatyka; bez publikacji pełnych materiałów i tekstów; własne konteksty uczelniane | Zatwierdzona, nadrzędna |
+
+Dyspozycja założyciela z 01.12.2026: „lexicon skupia się tylko na słownictwie i gramatyce więc nie publikujemy pełnych materiałów ani tekstów. jeśli trzeba użyć zdań w kontekście, tworzymy własne zgodne z charakterem naszej uczelni.”
+
+### Otwarte sprawy przed implementacją i publikacją
+
+- Audyt terminologiczny pilotażu, zatwierdzenie niezależnego zestawu FULL i ESSENTIAL; weryfikacja oficjalnych nazw i ekwiwalentów.
+- Mapowanie części i rozdziałów na semestry według sylabusów; części 2 i 6 pozostają w opracowaniu.
+- Szczegółowy kontrakt danych, kryteria walidacji, progi opanowania (Build 003), testy regresji.
+- Repozytorium i zasady publikacji/licencjonowania kodu oraz własnych treści. Brak kont i zbierania danych osobowych w pilotażu. GitHub Pages nie jest mechanizmem ochrony prywatnych skryptów; żaden prywatny materiał nie trafia do publicznego repozytorium.
+- Akceptacja gotowych treści i rzeczywistego interfejsu po implementacji; testy na urządzeniach przed publikacją.
+
+### Instrukcja do nowej rozmowy / HANDOFF
+
+„Kontynuujemy LEXICON na podstawie aktualnej PROJECT_BIBLE.md. Najpierw przeczytaj dokument, CHANGELOG i ostatni raport testów. Odróżnij ustalenia od propozycji oraz status: planowane, zaimplementowane, przetestowane, zaakceptowane, opublikowane. Nie przebudowuj zaakceptowanych funkcji bez zgody. Zachowuj pełny zatwierdzony, niezależnie opracowany zakres słownictwa, autorskie ćwiczenia i wyjaśnienia. Nie publikuj materiałów źródłowych; stosuj decyzję D-011. Zaproponuj najbliższy mały krok i zaktualizuj dokumentację po jego wykonaniu.”
+
+### Stan na 01.12.2026
+
+Koncepcja GENESIS zatwierdzona przez założyciela. Audyt strukturalny wykonany. Build 001: zatwierdzony do rozpoczęcia prac, nie zaimplementowany, nie przetestowany, nie opublikowany. Nie utworzono ani nie zmodyfikowano repozytorium. Nie potwierdzono pełnej poprawności terminologii, mapy sylabusów ani praw do treści wymagających zgody.
+
+### Najbliższy etap — GENESIS / CONTENT FOUNDATION
+
+Proponowana nazwa etapu roboczego: przygotowanie samodzielnej bazy PSP/KSRG, rozdzielenie FULL i ESSENTIAL, opracowanie autorskich zadań i pilotażu gramatycznego oraz doprecyzowanie schematu danych. Dopiero na takim fundamencie implementacja i testy zgodne z zatwierdzonym zakresem. Jest to kolejność robocza, nie zmiana roadmapy.
+
+### Historia wersji dokumentu
+
+- v0.1: dokument założycielski, 01.12.2026.
+- v0.2: 01.12.2026; zapis decyzji D-004–D-011, aktualizacja zakresu treści, identyfikacji wizualnej, katalogu źródeł, roadmapy i statusu. Oryginał v0.1 zachowany bez zmian; raport koncepcyjny v0.1 zachowany jako historyczny zapis propozycji.
+
+
+---
+
+## Addendum v0.3 — 01.12.2026
+D-012: numer części odpowiada semestrowi SCRIPT. D-013: naturalne polskie objaśnienia, krótkie hasła GRAMMAR IN A NUTSHELL. Założyciel zatwierdził implementację. Stan: kandydat GENESIS 0.1, nieopublikowany. Patrz BUILD_REPORT.md.
