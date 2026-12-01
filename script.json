@@ -1,0 +1,621 @@
+{
+  "version": "0.1",
+  "title": "State Fire Service & KSRG",
+  "terms": [
+    {
+      "id": "psp-001",
+      "category": "Organisation & Institutions",
+      "en": "State Fire Service",
+      "pl": "Państwowa Straż Pożarna",
+      "example": "The State Fire Service employs professional firefighters.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-002",
+      "category": "Organisation & Institutions",
+      "en": "Volunteer Fire Service",
+      "pl": "Ochotnicza Straż Pożarna",
+      "example": "The Volunteer Fire Service supports local communities.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-003",
+      "category": "Organisation & Institutions",
+      "en": "National Headquarters",
+      "pl": "Komenda Główna PSP",
+      "example": "The document comes from National Headquarters.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-004",
+      "category": "Organisation & Institutions",
+      "en": "Provincial Headquarters",
+      "pl": "Komenda Wojewódzka PSP",
+      "example": "She works at Provincial Headquarters.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-005",
+      "category": "Organisation & Institutions",
+      "en": "District Headquarters",
+      "pl": "Komenda Powiatowa PSP",
+      "example": "The report goes to District Headquarters.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-006",
+      "category": "Organisation & Institutions",
+      "en": "Municipal Headquarters",
+      "pl": "Komenda Miejska PSP",
+      "example": "He visits Municipal Headquarters on Monday.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-007",
+      "category": "Organisation & Institutions",
+      "en": "Fire and Rescue Unit",
+      "pl": "Jednostka Ratowniczo-Gaśnicza",
+      "example": "Our Fire and Rescue Unit has a training room.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-008",
+      "category": "Organisation & Institutions",
+      "en": "Ministry of the Interior and Administration",
+      "pl": "Ministerstwo Spraw Wewnętrznych i Administracji",
+      "example": "The Ministry of the Interior and Administration publishes information online.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-009",
+      "category": "Organisation & Institutions",
+      "en": "voivodeship",
+      "pl": "województwo",
+      "example": "The exercise involves units from one voivodeship.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-010",
+      "category": "Organisation & Institutions",
+      "en": "district",
+      "pl": "powiat",
+      "example": "Several stations operate in this district.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-011",
+      "category": "Command & Hierarchy",
+      "en": "commandant",
+      "pl": "komendant",
+      "example": "The commandant attends a meeting.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": [],
+      "note": "Komendant kieruje jednostką organizacyjną; commander to dowódca."
+    },
+    {
+      "id": "psp-012",
+      "category": "Command & Hierarchy",
+      "en": "commander",
+      "pl": "dowódca",
+      "example": "The commander briefs the crew.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-013",
+      "category": "Command & Hierarchy",
+      "en": "Chief Commandant",
+      "pl": "Komendant Główny PSP",
+      "example": "The Chief Commandant visits the university.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-014",
+      "category": "Command & Hierarchy",
+      "en": "Provincial Commandant",
+      "pl": "Komendant Wojewódzki PSP",
+      "example": "The Provincial Commandant meets the trainees.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-015",
+      "category": "Command & Hierarchy",
+      "en": "shift commander",
+      "pl": "dowódca zmiany",
+      "example": "The shift commander checks the roster.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-016",
+      "category": "Command & Hierarchy",
+      "en": "officer in charge",
+      "pl": "osoba dowodząca",
+      "example": "The officer in charge speaks to the team.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-017",
+      "category": "Command & Hierarchy",
+      "en": "chain of command",
+      "pl": "łańcuch dowodzenia",
+      "example": "The trainees study the chain of command.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-018",
+      "category": "Command & Hierarchy",
+      "en": "command post",
+      "pl": "stanowisko kierowania",
+      "example": "The command post receives a message.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-019",
+      "category": "Command & Hierarchy",
+      "en": "dispatch centre",
+      "pl": "centrum dysponowania",
+      "example": "The dispatch centre receives calls.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-020",
+      "category": "Command & Hierarchy",
+      "en": "command structure",
+      "pl": "struktura dowodzenia",
+      "example": "The diagram shows the command structure.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-021",
+      "category": "Ranks & Personnel",
+      "en": "rank",
+      "pl": "stopień służbowy",
+      "example": "His uniform indicates his rank.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-022",
+      "category": "Ranks & Personnel",
+      "en": "insignia",
+      "pl": "dystynkcje",
+      "example": "The cadets recognise the insignia.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": [
+        "oznaki stopnia"
+      ]
+    },
+    {
+      "id": "psp-023",
+      "category": "Ranks & Personnel",
+      "en": "professional firefighter",
+      "pl": "strażak zawodowy",
+      "example": "Her sister is a professional firefighter.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-024",
+      "category": "Ranks & Personnel",
+      "en": "volunteer firefighter",
+      "pl": "strażak ochotnik",
+      "example": "A volunteer firefighter joins the exercise.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-025",
+      "category": "Ranks & Personnel",
+      "en": "crew",
+      "pl": "załoga",
+      "example": "The crew is ready for training.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": [
+        "załoga",
+        "zastęp"
+      ]
+    },
+    {
+      "id": "psp-026",
+      "category": "Ranks & Personnel",
+      "en": "non-commissioned officer",
+      "pl": "podoficer",
+      "example": "A non-commissioned officer leads the lesson.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-027",
+      "category": "Ranks & Personnel",
+      "en": "warrant officer",
+      "pl": "aspirant",
+      "example": "The warrant officer checks the list.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-028",
+      "category": "Ranks & Personnel",
+      "en": "officer corps",
+      "pl": "korpus oficerski",
+      "example": "The lecture covers the officer corps.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-029",
+      "category": "Education & Training",
+      "en": "Fire University",
+      "pl": "Akademia Pożarnicza",
+      "example": "They study at the Fire University.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-030",
+      "category": "Education & Training",
+      "en": "regional training centre",
+      "pl": "regionalny ośrodek szkolenia",
+      "example": "The regional training centre offers courses.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-031",
+      "category": "Education & Training",
+      "en": "specialist course",
+      "pl": "kurs specjalistyczny",
+      "example": "She is attending a specialist course.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-032",
+      "category": "Education & Training",
+      "en": "professional development",
+      "pl": "doskonalenie zawodowe",
+      "example": "Professional development takes time.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-033",
+      "category": "Education & Training",
+      "en": "basic training",
+      "pl": "szkolenie podstawowe",
+      "example": "The recruits begin basic training.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-034",
+      "category": "Education & Training",
+      "en": "Warrant Officers School",
+      "pl": "Szkoła Aspirantów PSP",
+      "example": "He studies at a Warrant Officers School.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-035",
+      "category": "Education & Training",
+      "en": "Non-Commissioned Officers School",
+      "pl": "Szkoła Podoficerska PSP",
+      "example": "The Non-Commissioned Officers School welcomes new trainees.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-036",
+      "category": "National Rescue and Firefighting System",
+      "en": "National Rescue and Firefighting System",
+      "pl": "Krajowy System Ratowniczo-Gaśniczy",
+      "example": "The students learn about the National Rescue and Firefighting System.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-037",
+      "category": "National Rescue and Firefighting System",
+      "en": "operational readiness",
+      "pl": "gotowość operacyjna",
+      "example": "The exercise tests operational readiness.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-038",
+      "category": "National Rescue and Firefighting System",
+      "en": "reinforcements",
+      "pl": "siły wsparcia",
+      "example": "The scenario includes reinforcements from another district.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": [
+        "posiłki",
+        "siły wsparcia"
+      ]
+    },
+    {
+      "id": "psp-039",
+      "category": "National Rescue and Firefighting System",
+      "en": "specialist rescue group",
+      "pl": "specjalistyczna grupa ratownicza",
+      "example": "A specialist rescue group takes part in the drill.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-040",
+      "category": "National Rescue and Firefighting System",
+      "en": "technical rescue",
+      "pl": "ratownictwo techniczne",
+      "example": "The course includes technical rescue.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-041",
+      "category": "National Rescue and Firefighting System",
+      "en": "water rescue",
+      "pl": "ratownictwo wodne",
+      "example": "Water rescue requires specialist training.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-042",
+      "category": "National Rescue and Firefighting System",
+      "en": "rope rescue",
+      "pl": "ratownictwo wysokościowe",
+      "example": "The trainees practise rope rescue.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-043",
+      "category": "National Rescue and Firefighting System",
+      "en": "hazardous materials",
+      "pl": "materiały niebezpieczne",
+      "example": "The lesson covers hazardous materials.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-044",
+      "category": "National Rescue and Firefighting System",
+      "en": "urban search and rescue",
+      "pl": "poszukiwanie i ratownictwo w terenie zurbanizowanym",
+      "example": "The team trains in urban search and rescue.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-045",
+      "category": "National Rescue and Firefighting System",
+      "en": "fire suppression",
+      "pl": "gaszenie pożarów",
+      "example": "The module introduces fire suppression.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-046",
+      "category": "National Rescue and Firefighting System",
+      "en": "state funding",
+      "pl": "finansowanie państwowe",
+      "example": "The presentation discusses state funding.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-047",
+      "category": "National Rescue and Firefighting System",
+      "en": "readiness standards",
+      "pl": "standardy gotowości",
+      "example": "The report describes readiness standards.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-048",
+      "category": "Operational Language",
+      "en": "assume command",
+      "pl": "przejąć dowodzenie",
+      "example": "In the simulation, a new officer assumes command.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": [
+        "objąć dowodzenie"
+      ],
+      "note": "Assume oznacza tutaj przejąć, a nie zakładać."
+    },
+    {
+      "id": "psp-049",
+      "category": "Operational Language",
+      "en": "hand over command",
+      "pl": "przekazać dowodzenie",
+      "example": "The scenario requires the officer to hand over command.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-050",
+      "category": "Operational Language",
+      "en": "mobilise resources",
+      "pl": "zmobilizować siły i środki",
+      "example": "The exercise tests the ability to mobilise resources.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-051",
+      "category": "Operational Language",
+      "en": "be subordinate to",
+      "pl": "podlegać",
+      "example": "The chart shows which units are subordinate to the headquarters.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-052",
+      "category": "Operational Language",
+      "en": "be incorporated into",
+      "pl": "zostać włączonym do",
+      "example": "The case study describes a unit incorporated into the system.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-053",
+      "category": "Operational Language",
+      "en": "be promoted to",
+      "pl": "awansować na",
+      "example": "She hopes to be promoted to a higher rank.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-054",
+      "category": "Operational Language",
+      "en": "appoint",
+      "pl": "powołać na stanowisko",
+      "example": "The organisation plans to appoint a new director.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-055",
+      "category": "Operational Language",
+      "en": "dispatch",
+      "pl": "dysponować",
+      "example": "The simulation shows how teams are dispatched.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-056",
+      "category": "Operational Language",
+      "en": "co-ordinate resources",
+      "pl": "koordynować siły i środki",
+      "example": "The exercise teaches students to co-ordinate resources.",
+      "essential": true,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": [],
+      "variantsEn": [
+        "coordinate resources"
+      ]
+    },
+    {
+      "id": "psp-057",
+      "category": "Operational Language",
+      "en": "escalate an incident",
+      "pl": "przekazać zdarzenie na wyższy szczebel",
+      "example": "The tabletop exercise asks when to escalate an incident.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-058",
+      "category": "Operational Language",
+      "en": "be staffed around the clock",
+      "pl": "być obsadzonym całodobowo",
+      "example": "The centre is staffed around the clock.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-059",
+      "category": "Operational Language",
+      "en": "request assistance",
+      "pl": "poprosić o wsparcie",
+      "example": "In the exercise, the team can request assistance.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    },
+    {
+      "id": "psp-060",
+      "category": "Operational Language",
+      "en": "respond to an incident",
+      "pl": "reagować na zdarzenie",
+      "example": "The students discuss how teams respond to an incident.",
+      "essential": false,
+      "source": "Part 1, Chapter 4 (thematic reference)",
+      "variants": []
+    }
+  ]
+}
