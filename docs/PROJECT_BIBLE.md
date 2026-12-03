@@ -317,3 +317,19 @@ FULL = pełny zakres niezależnej bazy LEXICON, nie cały glosariusz podręcznik
 - GitHub Pages publiczne: nie jest prywatną platformą dostępu. Nie przechowujemy danych studentów ani źródłowych skryptów.
 
 Następny krok: akceptacja wyglądu i zakresu; branch kandydata, weryfikacja wdrożenia i regresji na iPadzie. Potem BUILD 002 ENGINE.
+
+---
+
+## 10. Aktualizacja 03.12.2026 — BUILD 001.2 / EXAM ENGINE (Project Bible v0.4)
+
+### Decyzje i zakres
+- D-018 (wymaganie właściciela): FULL TEST ma odzwierciedlać charakter kolokwium uczelnianego; sprawdzać słownictwo w kontekście zdań i tekstów oraz czytanie ze zrozumieniem. Wiele wariantów dla każdej jednostki, nacisk na samokształcenie. Nie zmieniamy zatwierdzonego motywu ACADEMIC COMMAND. Właściciel zgłosił lokalne nachodzenie przycisku Check na ramkę.
+- D-019 (implementacja robocza do akceptacji): 40 pkt, 36 odpowiedzi, sekcje A–E (8 tłumaczeń, 12 luk w zdaniach, 8 luk w tekście, 4 True/False, 4 pytania wielokrotnego wyboru po 2 pkt). Po trzy wersje A/B/C na każdą z sześciu jednostek. 18 niezależnych tekstów do czytania, 18 tekstów z lukami, 174 autorskie zdania kontekstowe w banku. Zadania A i B losowane; kolejność banków/opcji losowana; C–E oparte na konkretnym wariancie. W pojedynczej próbie 28 różnych pozycji leksykalnych w A–C. Brak limitu czasu i progu zaliczenia; to samoocena, nie faktyczne kolokwium uczelniane. Wpisywane odpowiedzi są porównywane z zapisanymi wariantami, nie oceniane semantycznie przez AI. Nie każda poprawna synonimiczna odpowiedź musi zostać automatycznie rozpoznana. Robocze nazwy i stopnie oznaczone jako niezatwierdzone nie wchodzą do punktowanego banku FULL TEST. Materiały źródłowe nie są publikowane.
+- D-020 (implementacja robocza): cały arkusz wypełniany przed sprawdzaniem. Możliwość zmiany odpowiedzi do oddania, licznik uzupełnionych odpowiedzi, potwierdzenie przy brakach, po oddaniu wynik całkowity, wyniki sekcji, pełny klucz z uzasadnieniami i tekstami, powtórzenie wariantu i wybór innego wariantu. Brak trwałego zapisu, kont, telemetrii. Klucz w publicznych plikach PWA jest technicznie dostępny; nie jest to system nadzorowanych egzaminów. Szybki Essential Unit Test i pozostałe ćwiczenia bez zmian w logice.
+
+### Architektura i status
+`content/exams.json`: oryginalne materiały egzaminacyjne niezależne od silnika; identyfikatory haseł odnoszą się do `content/script.json`. `app/exam-engine.js`: generowanie arkuszy i punktacja. `app/exam-ui.js`: arkusz, oddanie, analiza odpowiedzi. `app/main.js`: ścieżka Full Unit Test. CSS: lokalna poprawka formularza Check i nowe style arkusza. Service worker: nowy klucz cache i pełna lista zasobów. Zachowano bazę 355 haseł, 231 Essential, 22 zadania gramatyczne, ikony, cztery moduły i istniejące ćwiczenia.
+
+Build 001.1 v0.2 był wdrożony na GitHub Pages; właściciel potwierdził działanie i pozytywnie ocenił motyw. Commit bazowy `981110efb50fdde6624d2472d6e2097e1ee4f65b`; zachowana gałąź `release/genesis-001-1-v0.2`. Build 001.2 v0.3: kandydat lokalny; testy Node 1800 arkuszy i 4800 zestawów wcześniejszego silnika PASS, test Chromium in-memory 18 pełnych ścieżek + regresja 48 ścieżek ćwiczeń, 6 szybkich testów, gramatyka PASS. Test HTTP zablokowany (ERR_BLOCKED_BY_ADMINISTRATOR). Faktyczna aktualizacja PWA, Safari i offline do weryfikacji. Ocena językowa i dydaktyczna przez właściciela pozostaje otwarta. Raport techniczny w `docs/BUILD_REPORT.md`.
+
+Następny krok: chronione wdrożenie jednym commitem; sprawdzenie GitHub Pages i test właściciela. Nie przesuwamy automatycznie statusu do zaakceptowanego. BUILD 002 ENGINE pozostaje kolejnym etapem (prawdziwe łączenie par, wymowa, dalsze rodzaje aktywności); MY PROGRESS i trwałe zapisy wyników w BUILD 003.

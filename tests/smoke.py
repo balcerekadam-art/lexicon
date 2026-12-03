@@ -16,8 +16,8 @@ try:
   if dom_only:
    # In-memory DOM exercise only: no HTTP, no service-worker test, no claim of deployed parity.
    html=(root/'index.html').read_text();html=re.sub(r'<link[^>]+>', '', html);html=html.replace('</head>','<style>'+(root/'app/style.css').read_text()+'</style></head>');html=html.replace('<script type="module" src="app/main.js"></script>','');page.set_content(html)
-   engine=(root/'app/engine.js').read_text().replace('export ','');app=(root/'app/main.js').read_text().split('\n',1)[1];app=app.replace("if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)", "void 0")
-   data={name:json.loads((root/'content'/f'{name}.json').read_text()) for name in ['script','grammar']};page.evaluate('(data) => {window.fetch = async path => ({ok:true,json:async()=>data[path.split("/").pop().split(".")[0]]})}',data);page.evaluate('(src)=>{const s=document.createElement("script");s.type="module";s.textContent=src;document.body.appendChild(s)}',engine+'\n'+app)
+   engine='\n'.join(re.sub(r'^import .*?;\n','',(root/'app'/n).read_text(),flags=re.M).replace('export ','') for n in ('engine.js','exam-engine.js','exam-ui.js'));app=re.sub(r'^import .*?;\n','',(root/'app/main.js').read_text(),flags=re.M);app=app.replace("if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)", "void 0")
+   data={name:json.loads((root/'content'/f'{name}.json').read_text()) for name in ['script','grammar','exams']};page.evaluate('(data) => {window.fetch = async path => ({ok:true,json:async()=>data[path.split("/").pop().split(".")[0]]})}',data);page.evaluate('(src)=>{const s=document.createElement("script");s.type="module";s.textContent=src;document.body.appendChild(s)}',engine+'\n'+app)
   else:page.goto(base)
   def go(route):
    if dom_only:page.evaluate('(route)=>location.hash=route',route)
@@ -38,14 +38,14 @@ try:
      else:page.locator('[data-answer]').first.click()
      assert page.locator('#feedback').inner_text();page.locator('.back').click();page.locator(f'a[href="#practice/{scope}/{i}"]').click()
     page.locator('.back').click()
-   for scope in ['essential','full']:
+   for scope in ['essential']:
     page.locator(f'a[href="#test/{scope}/{i}"]').click()
     for _ in range(15):
      if page.locator('#answer').count():page.locator('#answer').fill('incorrect');page.get_by_role('button',name='Check').click()
      else:page.locator('[data-answer]').first.click()
      page.get_by_role('button',name='Continue').click()
     page.get_by_role('heading',name='Session complete').wait_for();page.get_by_role('button',name='Back to learning').click();page.get_by_role('heading',name=u['title'],exact=True,level=1).wait_for()
-   page.locator('.back').click()
+   page.locator(f'a[href="#test/full/{i}"]').click();page.locator('[data-exam-action=version-A]').click();assert page.locator('#exam-form [name]').count()==36;page.locator('#exam-submit').click();assert page.locator('#exam-warning').is_visible();page.locator('#exam-submit').click();assert page.locator('.exam-review').count()==36;page.locator('.back').click();page.locator('.back').click()
   go('compare');page.get_by_role('button',name='Start mixed test').click()
   for _ in range(10):page.locator('[data-answer]').first.click();page.get_by_role('button',name='Continue').click()
   page.get_by_role('heading',name='Session complete').wait_for();page.get_by_role('button',name='Back to learning').click();page.get_by_role('heading',name='The World of Tenses').wait_for()
@@ -53,5 +53,5 @@ try:
    page.goto(base+'#unit/1');page.evaluate('navigator.serviceWorker.ready');page.reload();page.wait_for_function('navigator.serviceWorker.controller !== null');c.set_offline(True);page.reload();page.get_by_role('heading',name='Fire University',exact=True,level=1).wait_for();page.get_by_role('link',name='Full vocabulary').click();page.locator('.term').first.wait_for();assert page.locator('.term').count()==71;c.set_offline(False)
   page.set_viewport_size({'width':390,'height':844});go('semester/1');page.get_by_role('heading',name='Semester 1').wait_for();assert page.evaluate('document.documentElement.scrollWidth <= innerWidth');assert not errors,errors
   if os.getenv('LEXICON_SCREENSHOT_DIR'):page.screenshot(path=str(pathlib.Path(os.environ['LEXICON_SCREENSHOT_DIR'])/'mobile.png'),full_page=True)
-  print('PASS: Chromium '+('in-memory DOM (HTTP/offline NOT tested)' if dom_only else 'HTTP + offline reload')+': six units, both vocabulary sets, search, flashcards, all 48 practice entry paths, 12 complete unit tests, grammar regression, mobile width; no page errors');b.close()
+  print('PASS: Chromium '+('in-memory DOM (HTTP/offline NOT tested)' if dom_only else 'HTTP + offline reload')+': six units, both vocabulary sets, search, flashcards, all 48 practice entry paths, 6 essential tests and 6 full papers, grammar regression, mobile width; no page errors');b.close()
 finally: server.shutdown()

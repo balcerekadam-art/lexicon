@@ -19,3 +19,28 @@ Match it is still a sequential multiple-choice exercise. Full test samples from 
 
 ## Deployment
 Original GENESIS 0.1 ZIP retained unmodified. Candidate is not pushed to GitHub. Preserve current main as baseline and test candidate branch; publish all changed files in a single commit. Do not send students link until accepted.
+
+---
+
+# BUILD 001.2 / EXAM ENGINE v0.3
+Date: 2026-12-03 · release candidate for owner review
+
+## Baseline and scope
+Build 001.1 v0.2 deployed at 981110efb50fdde6624d2472d6e2097e1ee4f65b; owner confirmed UI works and liked the dark theme. Existing content and grammar preserved byte-for-byte; Full Unit Test replaced by a practice paper. Essential Unit Test remains the original quick mixed session. The owner requested authentic self-assessment, multiple forms, contexts, reading and True/False. The 40-point marking scheme, 36 response fields, A/B/C versions, and delayed answer key are implementation choices subject to academic acceptance.
+
+## New features
+- 18 original reading passages and 18 original cloze texts, four True/False and four comprehension questions per passage, 174 original contextual sentence prompts. All six units represented. No textbook exercise or text copied.
+- 8 typed translation items (4 in each direction), 12 gap items in three four-word banks, 8 cloze gaps, 4 True/False and 4 two-point reading MCQs. 28 unique lexical entries in sections A–C. Vocabulary sampled; cloze and reading tied to the version. Provisional official titles and ranks flagged in the vocabulary data are excluded from scored questions. No time limit or pass threshold.
+- Whole paper, answer edits, completion count, explicit confirmation before submitting blanks, score by section, complete answer key, reading explanations and completed cloze, repeat/new version. Answers not persisted. Strict stored translation variants; not a secure assessment system or a complete semantic marker.
+- Local Check form layout fix, preserved dark theme. Separate exam engine/UI/data modules, updated offline manifest cache key. Existing grammar and script content untouched.
+
+## Actual tests
+- `node tests/engine.test.mjs`: PASS (4800 generated sets, 355 entries, 22 grammar tasks).
+- `node tests/exam.test.mjs`: PASS (18 reading/cloze versions, 1800 complete papers, 40/40 score, blank score, mixed deductions, section counts, unique terms and eligibility).
+- `python tests/exam_dom.py`: PASS (18 full paper flows, 390 px, edits, progress, delayed review, 40/40 and 0/40, blank confirmation, repeat reset, all 36 answer reviews, Check within panel, no page errors).
+- `python tests/dom_smoke.py`: PASS (6 units, both vocabulary sets, bidirectional flashcards, search, 48 practice flows, 6 quick essential tests, grammar regression, mobile width).
+- HTTP/offline Chromium test BLOCKED by environment (ERR_BLOCKED_BY_ADMINISTRATOR). In-memory browser tests do not exercise actual module loading or service-worker activation. Safari/iPad and installed PWA/offline update still pending.
+- Academic review of all questions, translation variants and syllabus alignment pending. Reading passages are short B1–B2-oriented practice texts, not formal level-certified material. User can self-review correct alternatives not stored by the engine. Full means sampled unit scope, not every term tested in a single attempt.
+
+## Deployment protocol
+Preserve baseline and candidate branch; publish exact changed files in one non-force fast-forward commit. Verify blob hashes and deployment. No change to public visibility or approved branding. Owner review before student distribution.

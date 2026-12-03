@@ -1,0 +1,2015 @@
+{
+  "schemaVersion": 1,
+  "units": {
+    "1": {
+      "gaps": [
+        {
+          "termId": "u1-003",
+          "prompt": "Unlike a civilian student, an ___ is preparing for a career as a uniformed officer."
+        },
+        {
+          "termId": "u1-005",
+          "prompt": "Before you apply, check the ___ to see which qualifications you need."
+        },
+        {
+          "termId": "u1-006",
+          "prompt": "Applications, interviews and selection are stages of the ___."
+        },
+        {
+          "termId": "u1-008",
+          "prompt": "Candidates demonstrate their strength and endurance during a ___."
+        },
+        {
+          "termId": "u1-010",
+          "prompt": "The outdoor area used for practical rescue exercises is the ___."
+        },
+        {
+          "termId": "u1-011",
+          "prompt": "The formal event at which new cadets make their promise of service is the ___."
+        },
+        {
+          "termId": "u1-014",
+          "prompt": "For questions about applying to the university, contact the ___."
+        },
+        {
+          "termId": "u1-018",
+          "prompt": "The ___ is the head of the university, not the head of an individual faculty."
+        },
+        {
+          "termId": "u1-021",
+          "prompt": "A student who needs a document from their faculty can ask at the ___."
+        },
+        {
+          "termId": "u1-024",
+          "prompt": "The ___ explains the topic to students during a university class."
+        },
+        {
+          "termId": "u1-030",
+          "prompt": "She attends classes on most weekdays as part of her ___."
+        },
+        {
+          "termId": "u1-031",
+          "prompt": "He works during the week and attends weekend classes as part of his ___."
+        },
+        {
+          "termId": "u1-033",
+          "prompt": "In a large room, a teacher gives a ___ to a group of eighty students."
+        },
+        {
+          "termId": "u1-034",
+          "prompt": "During the small-group ___, students discuss their own ideas with a tutor."
+        },
+        {
+          "termId": "u1-035",
+          "prompt": "The report that the lecturer asks students to write is an ___."
+        },
+        {
+          "termId": "u1-036",
+          "prompt": "Submit the report by Friday; that is the final ___."
+        },
+        {
+          "termId": "u1-037",
+          "prompt": "The ___ lists the topics and learning outcomes of the course."
+        },
+        {
+          "termId": "u1-042",
+          "prompt": "The register records students' ___ at classes."
+        },
+        {
+          "termId": "u1-043",
+          "prompt": "Check the ___ to find the time and room of tomorrow's class."
+        },
+        {
+          "termId": "u1-047",
+          "prompt": "Unlike a compulsory module, an ___ is a subject that you choose."
+        },
+        {
+          "termId": "u1-048",
+          "prompt": "Show your ___ to prove that you are a student."
+        },
+        {
+          "termId": "u1-049",
+          "prompt": "She lives in a university ___ rather than a private flat."
+        },
+        {
+          "termId": "u1-056",
+          "prompt": "Your ___ advises you on how to plan and write your final research project."
+        },
+        {
+          "termId": "u1-068",
+          "prompt": "Presenting another person's work as your own is ___."
+        },
+        {
+          "termId": "u1-066",
+          "prompt": "The short summary at the beginning of a research paper is its ___."
+        },
+        {
+          "termId": "u1-067",
+          "prompt": "The bibliography at the end of the report is the ___."
+        },
+        {
+          "termId": "u1-061",
+          "prompt": "She received a ___ to help pay for her education."
+        },
+        {
+          "termId": "u1-060",
+          "prompt": "During a ___, students gain experience in a real workplace."
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "Starting university",
+          "cloze": "Before applying to university, Marta checks the [[u1-005]] to see whether she has the right qualifications. She asks the [[u1-014]] how to submit her documents. After enrolment, she uses the [[u1-043]] to find her classroom. Her first [[u1-033]] takes place in a large auditorium. In the afternoon, a small-group [[u1-034]] gives her an opportunity to discuss the topic. The tutor explains the [[u1-037]], which lists the course content and outcomes. Each student must write an [[u1-035]] by a specified [[u1-036]].",
+          "readingTitle": "An unexpected first week",
+          "reading": "Ola is a civilian student at Fire University. Before the semester begins, she is worried about finding her classrooms and keeping up with the reading. On Monday, a student representative shows her the timetable and explains how to contact the dean's office. Ola attends a lecture on safety engineering in the morning. In the afternoon, she works in a small group during a seminar. Her lecturer gives the class an assignment about safety at a training ground. The deadline is Friday, but students do not need to submit a complete research paper: they only have to describe three observations. On Thursday, Ola discovers that she has misunderstood one instruction. She asks her lecturer for clarification, corrects the report and submits it on time. She decides to read the syllabus carefully before the next class.",
+          "tf": [
+            {
+              "prompt": "Ola is studying as a civilian student.",
+              "answer": "True",
+              "feedback": "The opening sentence identifies her as a civilian student."
+            },
+            {
+              "prompt": "The student representative sets the assignment.",
+              "answer": "False",
+              "feedback": "Her lecturer sets the assignment."
+            },
+            {
+              "prompt": "The assignment requires a complete research paper.",
+              "answer": "False",
+              "feedback": "Only three observations are required."
+            },
+            {
+              "prompt": "Ola corrects her report before the deadline.",
+              "answer": "True",
+              "feedback": "She corrects it on Thursday and submits it on time."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What initially worries Ola?",
+              "answer": "Finding rooms and keeping up with reading",
+              "options": [
+                "Finding rooms and keeping up with reading",
+                "Understanding the assessment rules",
+                "Finding a suitable research topic"
+              ],
+              "feedback": "The opening paragraph describes her worries."
+            },
+            {
+              "prompt": "What takes place in the afternoon on Monday?",
+              "answer": "A small-group seminar",
+              "options": [
+                "A small-group seminar",
+                "A second lecture",
+                "An individual meeting with the dean"
+              ],
+              "feedback": "She works in a small group during a seminar."
+            },
+            {
+              "prompt": "Why does Ola contact her lecturer?",
+              "answer": "To clarify an instruction",
+              "options": [
+                "To clarify an instruction",
+                "To request an extension",
+                "To discuss her attendance"
+              ],
+              "feedback": "She realises she has misunderstood an instruction."
+            },
+            {
+              "prompt": "What will she do differently next time?",
+              "answer": "Read the syllabus carefully",
+              "options": [
+                "Read the syllabus carefully",
+                "Ask for instructions before every class",
+                "Revise her lecture notes more frequently"
+              ],
+              "feedback": "Her decision is stated in the final sentence."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Studying while working",
+          "cloze": "Piotr combines his job with [[u1-031]], attending classes at weekends. He needs to maintain good [[u1-042]], so he records every class in his diary. Before the [[u1-046]], he revises his notes. If he does not [[u1-039]], he may need to [[u1-041]] on a later date. A student who wants advice about their programme can contact an [[u1-028]]. Piotr chooses an [[u1-047]] in addition to his compulsory subjects. He hopes to complete a [[u1-060]] to gain professional experience.",
+          "readingTitle": "A placement with a purpose",
+          "reading": "Jan is a first-year student of safety engineering. He studies part-time and works during the week. His university offers a short work placement at a local organisation. He chooses a placement in an office that reviews workplace safety records rather than one involving practical rescue training. His academic adviser asks him to keep a diary of the tasks he performs. During the placement, Jan notices that several documents use technical terms he has never seen in English. He makes a vocabulary list and discusses the terms with his lecturer. At the end of the placement, Jan submits a short report describing what he has learnt. He receives useful feedback, but the placement does not replace his core subject exams. He must still revise before the exam period begins.",
+          "tf": [
+            {
+              "prompt": "Jan studies full-time.",
+              "answer": "False",
+              "feedback": "He studies part-time and works during the week."
+            },
+            {
+              "prompt": "He chooses an office-based placement.",
+              "answer": "True",
+              "feedback": "The office reviews workplace safety records."
+            },
+            {
+              "prompt": "He already knows every technical term he encounters.",
+              "answer": "False",
+              "feedback": "He finds unfamiliar English terms."
+            },
+            {
+              "prompt": "He must still prepare for his exams.",
+              "answer": "True",
+              "feedback": "The placement does not replace core subject exams."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why does Jan keep a diary?",
+              "answer": "His academic adviser asks him to record his tasks",
+              "options": [
+                "His academic adviser asks him to record his tasks",
+                "His employer requires evidence of attendance",
+                "The placement supervisor requests a safety inspection"
+              ],
+              "feedback": "His adviser asks for a diary of tasks."
+            },
+            {
+              "prompt": "What does he do when he finds unfamiliar terms?",
+              "answer": "Makes a list and discusses them with his lecturer",
+              "options": [
+                "Makes a list and discusses them with his lecturer",
+                "Looks up the terms without discussing them",
+                "Asks his placement supervisor to translate the documents"
+              ],
+              "feedback": "He makes a vocabulary list and seeks clarification."
+            },
+            {
+              "prompt": "What does he submit at the end?",
+              "answer": "A report on what he has learnt",
+              "options": [
+                "A report on what he has learnt",
+                "A formal workplace risk assessment",
+                "A record of his exam results"
+              ],
+              "feedback": "He submits a short placement report."
+            },
+            {
+              "prompt": "Which benefit of the placement is described?",
+              "answer": "It connects academic learning with workplace experience",
+              "options": [
+                "It connects academic learning with workplace experience",
+                "It provides a professional qualification",
+                "It allows him to replace a core subject exam"
+              ],
+              "feedback": "He encounters real documents and learns new terminology."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Research and academic honesty",
+          "cloze": "A student planning a final [[u1-055]] meets their [[u1-056]] to agree on a research question. First, they prepare a [[u1-065]] to examine existing studies. Next, they [[u1-058]] from the agreed sources. Their report begins with an [[u1-066]], which summarises the project. Every cited publication belongs in the [[u1-067]]. Copying another author's work without acknowledgement is [[u1-068]]. Finally, the student explains the project during a [[u1-069]].",
+          "readingTitle": "A better research question",
+          "reading": "Ewa wants to conduct research on how university students understand fire safety signs. Her thesis supervisor advises her to narrow the topic because she has only six weeks to finish the project. Instead of studying every type of sign, Ewa decides to examine signs marking escape routes. She prepares a questionnaire for a small group of volunteers and collects anonymous responses. At first, she plans to copy a paragraph from a published article into her literature review. Her supervisor explains that she must acknowledge the source and use her own wording where appropriate. Ewa changes the paragraph and adds the article to her reference list. Her abstract explains the aim, method and main findings. During the thesis defence, she will explain why her conclusions apply only to the group she studied.",
+          "tf": [
+            {
+              "prompt": "Ewa has six weeks to complete the project.",
+              "answer": "True",
+              "feedback": "The supervisor mentions a six-week limit."
+            },
+            {
+              "prompt": "She eventually investigates every type of fire safety sign.",
+              "answer": "False",
+              "feedback": "She narrows the topic to escape-route signs."
+            },
+            {
+              "prompt": "The responses are anonymous.",
+              "answer": "True",
+              "feedback": "The questionnaire produces anonymous responses."
+            },
+            {
+              "prompt": "Her supervisor encourages her to hide the article's source.",
+              "answer": "False",
+              "feedback": "The supervisor requires acknowledgement."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why does Ewa narrow her research topic?",
+              "answer": "She has limited time",
+              "options": [
+                "She has limited time",
+                "She receives too few questionnaire responses",
+                "Her supervisor rejects the use of questionnaires"
+              ],
+              "feedback": "The supervisor explains the six-week constraint."
+            },
+            {
+              "prompt": "What does she use to collect data?",
+              "answer": "A questionnaire",
+              "options": [
+                "A questionnaire",
+                "An interview with safety officers",
+                "An analysis of incident reports"
+              ],
+              "feedback": "She prepares a questionnaire for volunteers."
+            },
+            {
+              "prompt": "What does Ewa add to her reference list?",
+              "answer": "The article she has used",
+              "options": [
+                "The article she has used",
+                "The complete questionnaire responses",
+                "A list of her research questions"
+              ],
+              "feedback": "She adds the article after revising her paragraph."
+            },
+            {
+              "prompt": "What limitation will she explain at the defence?",
+              "answer": "The conclusions concern the group she studied",
+              "options": [
+                "The conclusions concern the group she studied",
+                "The findings cover every type of sign",
+                "The sample includes all students at the university"
+              ],
+              "feedback": "The last sentence limits the scope of the conclusions."
+            }
+          ]
+        }
+      ]
+    },
+    "2": {
+      "gaps": [
+        {
+          "termId": "u2-001",
+          "prompt": "The chemical process in which a substance burns is called ___."
+        },
+        {
+          "termId": "u2-002",
+          "prompt": "The diagram showing fuel, heat and oxygen is called the ___."
+        },
+        {
+          "termId": "u2-003",
+          "prompt": "The moment at which a material begins to burn is known as ___."
+        },
+        {
+          "termId": "u2-004",
+          "prompt": "The investigator wants to identify what started the fire: the ___."
+        },
+        {
+          "termId": "u2-005",
+          "prompt": "Wood, petrol and gas can all act as ___ for a fire."
+        },
+        {
+          "termId": "u2-006",
+          "prompt": "The gas in the air needed for ordinary burning is ___."
+        },
+        {
+          "termId": "u2-008",
+          "prompt": "The label warns that the liquid can catch fire easily: it is ___."
+        },
+        {
+          "termId": "u2-010",
+          "prompt": "The dark mixture of gases and particles coming from the fire is ___."
+        },
+        {
+          "termId": "u2-013",
+          "prompt": "A tiny glowing particle from the machine is a ___."
+        },
+        {
+          "termId": "u2-016",
+          "prompt": "The electrician discovered damaged cables and identified ___ as a possible cause."
+        },
+        {
+          "termId": "u2-018",
+          "prompt": "A vertical channel carrying air through the building is a ___."
+        },
+        {
+          "termId": "u2-020",
+          "prompt": "A portable device containing an agent for putting out a fire is a ___."
+        },
+        {
+          "termId": "u2-024",
+          "prompt": "A piece of fire-resistant fabric kept in the kitchen is a ___."
+        },
+        {
+          "termId": "u2-027",
+          "prompt": "The vehicle carrying a crew and firefighting equipment is a ___."
+        },
+        {
+          "termId": "u2-029",
+          "prompt": "The equipment designed to provide breathable air in a hazardous atmosphere is ___."
+        },
+        {
+          "termId": "u2-030",
+          "prompt": "The hard protective covering for a firefighter's head is a ___."
+        },
+        {
+          "termId": "u2-031",
+          "prompt": "To protect their hands, crew members wear ___."
+        },
+        {
+          "termId": "u2-032",
+          "prompt": "A flexible tube for carrying water is a ___."
+        },
+        {
+          "termId": "u2-034",
+          "prompt": "The fixed connection to a firefighting water supply is a ___."
+        },
+        {
+          "termId": "u2-036",
+          "prompt": "The equipment with rungs used to reach a higher level is a ___."
+        },
+        {
+          "termId": "u2-037",
+          "prompt": "A ___ produces an image showing differences in temperature."
+        },
+        {
+          "termId": "u2-047",
+          "prompt": "The marked path towards a safe exit is an ___."
+        },
+        {
+          "termId": "u2-048",
+          "prompt": "A person injured in an incident is a ___."
+        },
+        {
+          "termId": "u2-049",
+          "prompt": "Breathing in smoke is known as ___."
+        },
+        {
+          "termId": "u2-053",
+          "prompt": "An injury to skin caused by heat is a ___."
+        },
+        {
+          "termId": "u2-055",
+          "prompt": "The device or system that warns occupants of a fire is a ___."
+        },
+        {
+          "termId": "u2-038",
+          "prompt": "The special garments worn to reduce exposure to hazards are called ___."
+        },
+        {
+          "termId": "u2-039",
+          "prompt": "The transparent part of a helmet that shields the eyes and face is the ___."
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "Understanding combustion",
+          "cloze": "A fire investigator examines the [[u2-004]] to discover what started the fire. Ordinary [[u2-001]] requires the conditions represented by the [[u2-002]]: a supply of [[u2-005]], sufficient [[u2-007]] and [[u2-006]]. A safety label describes a liquid that catches fire easily as [[u2-008]]. A damaged cable may produce a [[u2-013]], a small glowing particle capable of starting a fire under suitable conditions.",
+          "readingTitle": "A lesson from a workshop incident",
+          "reading": "A small fire breaks out in a university workshop after classes. A member of staff notices smoke coming from a storage area and raises the alarm. Everyone leaves the building using the marked escape route. The fire crew arrives and checks the area; nobody is injured. The following day, an investigator examines a damaged electrical cable near the place where the fire began. The report identifies faulty wiring as a possible source of ignition, but the investigator cannot yet confirm the cause. The storage area also contains flammable liquids in closed containers. During a later safety lesson, students discuss how fire can spread and why equipment maintenance matters. They learn that the fire triangle represents three conditions necessary for ordinary combustion. The lecturer reminds them that a possible cause is not the same as a proven cause.",
+          "tf": [
+            {
+              "prompt": "The incident occurs after classes.",
+              "answer": "True",
+              "feedback": "The first sentence gives the time."
+            },
+            {
+              "prompt": "A student is injured during the fire.",
+              "answer": "False",
+              "feedback": "Nobody is injured."
+            },
+            {
+              "prompt": "Faulty wiring is definitely confirmed as the cause.",
+              "answer": "False",
+              "feedback": "It is a possible source of ignition, not confirmed."
+            },
+            {
+              "prompt": "The students later discuss equipment maintenance.",
+              "answer": "True",
+              "feedback": "Maintenance is part of the safety lesson."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Who raises the alarm?",
+              "answer": "A member of staff",
+              "options": [
+                "A member of staff",
+                "A member of the fire crew",
+                "A student working in the storage area"
+              ],
+              "feedback": "A member of staff notices smoke and raises the alarm."
+            },
+            {
+              "prompt": "How do occupants leave?",
+              "answer": "Using a marked escape route",
+              "options": [
+                "Using a marked escape route",
+                "Through an unmarked service entrance",
+                "After the fire crew directs them out"
+              ],
+              "feedback": "They use the marked escape route."
+            },
+            {
+              "prompt": "Why does the investigator examine the cable?",
+              "answer": "It may be connected to the ignition",
+              "options": [
+                "It may be connected to the ignition",
+                "It is known to have damaged the containers",
+                "It was installed after the incident"
+              ],
+              "feedback": "The damaged cable is near the origin of the fire."
+            },
+            {
+              "prompt": "What distinction does the lecturer emphasise?",
+              "answer": "A possible cause is not a proven cause",
+              "options": [
+                "A possible cause is not a proven cause",
+                "A possible cause should be ignored until another is found",
+                "A damaged component always confirms the cause"
+              ],
+              "feedback": "The closing sentence makes this distinction."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Equipment inspection",
+          "cloze": "At the station, the crew checks its [[u2-027]], the vehicle carrying equipment. A flexible [[u2-032]] carries water, and the local [[u2-034]] provides a connection to a firefighting water supply. A [[u2-036]] has rungs for reaching higher levels. Each firefighter checks their [[u2-030]] to protect their head and [[u2-031]] to protect their hands. A transparent [[u2-039]] protects the eyes and face, while a [[u2-037]] produces images showing temperature differences.",
+          "readingTitle": "Preparing for a training session",
+          "reading": "Before a practical training session, a fire crew checks the equipment on its fire engine. One firefighter discovers damage to a visor. The instructor records the defect and replaces the helmet before the exercise starts. Another team examines the fire hose and checks the location of a hydrant on a training map. During a classroom demonstration, the students view an image from a thermal imaging camera and identify a hot spot. They are told that the camera shows temperature differences, not a complete explanation of what is happening behind a wall. The instructor also discusses breathing apparatus and protective clothing, stressing that the equipment is used by trained personnel. After the session, the students prepare a short equipment checklist. Their marks depend on accurate identification and reporting, not on how quickly they finish.",
+          "tf": [
+            {
+              "prompt": "The crew checks equipment before the session.",
+              "answer": "True",
+              "feedback": "The opening sentence describes the inspection."
+            },
+            {
+              "prompt": "The damaged visor is ignored.",
+              "answer": "False",
+              "feedback": "The defect is recorded and the helmet replaced."
+            },
+            {
+              "prompt": "A thermal image provides a complete explanation of events behind a wall.",
+              "answer": "False",
+              "feedback": "The instructor explicitly says it does not."
+            },
+            {
+              "prompt": "Speed alone determines the students' marks.",
+              "answer": "False",
+              "feedback": "Accurate identification and reporting determine marks."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What defect is discovered?",
+              "answer": "Damage to a visor",
+              "options": [
+                "Damage to a visor",
+                "Damage to a hose",
+                "Damage to the camera's screen"
+              ],
+              "feedback": "One firefighter finds damage to a visor."
+            },
+            {
+              "prompt": "Which device shows temperature differences?",
+              "answer": "A thermal imaging camera",
+              "options": [
+                "A thermal imaging camera",
+                "A smoke detector",
+                "A fire alarm control panel"
+              ],
+              "feedback": "The demonstration uses a thermal imaging camera."
+            },
+            {
+              "prompt": "Why do students use the training map?",
+              "answer": "To locate a hydrant",
+              "options": [
+                "To locate a hydrant",
+                "To plan an escape route",
+                "To identify the workshop entrance"
+              ],
+              "feedback": "They check the location of a hydrant."
+            },
+            {
+              "prompt": "What do students prepare after the session?",
+              "answer": "An equipment checklist",
+              "options": [
+                "An equipment checklist",
+                "A report on a real fire",
+                "A map of all local hydrants"
+              ],
+              "feedback": "They prepare a short checklist."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Recognising emergency vocabulary",
+          "cloze": "When people notice a fire, they should [[u2-046]]. An automatic [[u2-055]] warns occupants, and signs mark the [[u2-047]] towards a safe exit. The trained [[u2-028]] later records a person injured in the incident as a [[u2-048]]. Breathing in harmful products of burning is known as [[u2-049]]. A skin injury caused by heat is a [[u2-053]]. A portable [[u2-020]] contains an agent designed to put out a fire.",
+          "readingTitle": "A report from a block of flats",
+          "reading": "Residents of a block of flats hear the fire alarm early in the evening. A fire has started in a ground-floor room, and smoke is visible near a window. The residents who are able to leave use the marked escape route. When the emergency services arrive on scene, a resident tells them that a neighbour may still be inside. The fire crew reports the information to the person directing the response. The neighbour is later located outside the building, where medical personnel assess them for smoke inhalation. No serious burn injuries are reported. The following morning, the building manager reviews the incident with a safety specialist. They discover that some residents did not recognise the sound of the alarm and arrange an information meeting. The cause of the fire remains under investigation.",
+          "tf": [
+            {
+              "prompt": "The alarm sounds early in the evening.",
+              "answer": "True",
+              "feedback": "The first sentence states the time."
+            },
+            {
+              "prompt": "The fire starts in a room on the top floor.",
+              "answer": "False",
+              "feedback": "It starts in a ground-floor room."
+            },
+            {
+              "prompt": "The missing neighbour is eventually found outside.",
+              "answer": "True",
+              "feedback": "The neighbour is located outside the building."
+            },
+            {
+              "prompt": "The cause of the fire is already known.",
+              "answer": "False",
+              "feedback": "The investigation is ongoing."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What information does a resident provide?",
+              "answer": "A neighbour may still be inside",
+              "options": [
+                "A neighbour may still be inside",
+                "A neighbour has already been treated",
+                "A resident knows what caused the fire"
+              ],
+              "feedback": "The resident tells the services about a possible missing neighbour."
+            },
+            {
+              "prompt": "What do medical personnel assess the neighbour for?",
+              "answer": "Smoke inhalation",
+              "options": [
+                "Smoke inhalation",
+                "A suspected fracture",
+                "A serious burn"
+              ],
+              "feedback": "The text mentions an assessment for smoke inhalation."
+            },
+            {
+              "prompt": "Why is an information meeting arranged?",
+              "answer": "Some residents did not recognise the alarm",
+              "options": [
+                "Some residents did not recognise the alarm",
+                "The residents had not used the marked escape route",
+                "The investigators had already confirmed the cause"
+              ],
+              "feedback": "The manager learns that some residents did not recognise the sound."
+            },
+            {
+              "prompt": "Which statement best describes the report?",
+              "answer": "It records known facts while the cause is investigated",
+              "options": [
+                "It records known facts while the cause is investigated",
+                "It concludes that faulty wiring caused the incident",
+                "It recommends a specific repair before investigation"
+              ],
+              "feedback": "The report separates known facts from an unresolved cause."
+            }
+          ]
+        }
+      ]
+    },
+    "3": {
+      "gaps": [
+        {
+          "termId": "u3-001",
+          "prompt": "When the alarm is raised, a crew may need to ___ at short notice."
+        },
+        {
+          "termId": "u3-002",
+          "prompt": "Before choosing what to do, the officer needs to ___ and understand the hazards."
+        },
+        {
+          "termId": "u3-003",
+          "prompt": "The selected plan describing what should happen next is the ___."
+        },
+        {
+          "termId": "u3-004",
+          "prompt": "The exercise tests the team's ability to ___ who cannot escape unaided."
+        },
+        {
+          "termId": "u3-005",
+          "prompt": "Specialised work involving the recovery of people from difficult physical situations is ___."
+        },
+        {
+          "termId": "u3-006",
+          "prompt": "Two vehicles have crashed at a junction: the incident is a ___."
+        },
+        {
+          "termId": "u3-007",
+          "prompt": "The report describes a ___ in which part of a structure fell down."
+        },
+        {
+          "termId": "u3-008",
+          "prompt": "Liquid chemicals accidentally escaped from a container, causing a ___."
+        },
+        {
+          "termId": "u3-009",
+          "prompt": "A substance that may harm people or the environment is a ___."
+        },
+        {
+          "termId": "u3-010",
+          "prompt": "Water has covered streets and entered buildings after heavy rain: there is ___."
+        },
+        {
+          "termId": "u3-011",
+          "prompt": "Helping a cat trapped in a building is an example of ___."
+        },
+        {
+          "termId": "u3-012",
+          "prompt": "Immediate basic assistance given to an injured person is ___."
+        },
+        {
+          "termId": "u3-014",
+          "prompt": "The written record of what happened during an emergency is an ___."
+        },
+        {
+          "termId": "u3-015",
+          "prompt": "A person suddenly becomes seriously ill: this is a ___."
+        },
+        {
+          "termId": "u3-016",
+          "prompt": "Removing debris after an incident is part of the ___."
+        },
+        {
+          "termId": "u3-018",
+          "prompt": "The crew rehearses a planned procedure during a training ___."
+        },
+        {
+          "termId": "u3-019",
+          "prompt": "To keep tools in good working order, personnel must ___."
+        },
+        {
+          "termId": "u3-020",
+          "prompt": "The technician will ___ the equipment for visible damage."
+        },
+        {
+          "termId": "u3-021",
+          "prompt": "Regular servicing and repairs form part of equipment ___."
+        },
+        {
+          "termId": "u3-023",
+          "prompt": "Strength, endurance and general bodily condition are aspects of ___."
+        },
+        {
+          "termId": "u3-024",
+          "prompt": "Choosing an appropriate response while stressed and short of time requires ___."
+        },
+        {
+          "termId": "u3-027",
+          "prompt": "A discussion-based simulation using maps rather than a live scene is a ___."
+        },
+        {
+          "termId": "u3-032",
+          "prompt": "Measures intended to stop fires from starting are part of ___."
+        },
+        {
+          "termId": "u3-034",
+          "prompt": "Teaching local residents about safety is a form of ___."
+        },
+        {
+          "termId": "u3-035",
+          "prompt": "A device that detects smoke and sounds a warning is a ___."
+        },
+        {
+          "termId": "u3-045",
+          "prompt": "A healthcare professional trained in emergency medical care is a ___."
+        },
+        {
+          "termId": "u3-042",
+          "prompt": "The published requirements for protecting people and property from fire are ___."
+        },
+        {
+          "termId": "u3-036",
+          "prompt": "Acting on hazards before an incident happens is an example of ___."
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "At the incident scene",
+          "cloze": "The crew receives a call about a [[u3-006]], involving two vehicles. They need to [[u3-002]] before selecting a [[u3-003]]. One team is trained in [[u3-005]], including work with [[u3-025]]. Medical staff provide [[u3-012]] and help with [[u3-013]]. Later, the officer records the facts in an [[u3-014]].",
+          "readingTitle": "A simulated road collision",
+          "reading": "During a practical class, students take part in a simulated road traffic collision. Two vehicles and a training mannequin represent the incident. The instructor assigns separate roles to the teams: one group observes the scene, another records information and a third prepares a short report. No real casualties are involved. A student notices that the initial description of the incident does not match the scene: the report mentions one vehicle instead of two. The team checks the information with the instructor and corrects its notes. The instructor then asks students to identify which tasks require specialist rescue training and which involve communication. At the end of the class, students compare their incident reports. They discover that some reports confuse observations with assumptions. The final discussion focuses on clear language, teamwork and decision-making under pressure.",
+          "tf": [
+            {
+              "prompt": "The class uses a simulated incident.",
+              "answer": "True",
+              "feedback": "The first sentence calls it a simulated collision."
+            },
+            {
+              "prompt": "Real injured people are used in the exercise.",
+              "answer": "False",
+              "feedback": "No real casualties are involved."
+            },
+            {
+              "prompt": "The initial incident description is completely accurate.",
+              "answer": "False",
+              "feedback": "It lists one vehicle instead of two."
+            },
+            {
+              "prompt": "Students compare reports at the end.",
+              "answer": "True",
+              "feedback": "They compare their incident reports."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What represents the casualty?",
+              "answer": "A training mannequin",
+              "options": [
+                "A training mannequin",
+                "A member of the teaching staff",
+                "A student acting as an injured driver"
+              ],
+              "feedback": "The scene contains a training mannequin."
+            },
+            {
+              "prompt": "What error is found?",
+              "answer": "The wrong number of vehicles",
+              "options": [
+                "The wrong number of vehicles",
+                "The wrong location of the incident",
+                "The wrong number of injured people"
+              ],
+              "feedback": "The notes initially describe one vehicle rather than two."
+            },
+            {
+              "prompt": "Why do the students check with the instructor?",
+              "answer": "To verify the incident information",
+              "options": [
+                "To verify the incident information",
+                "To ask for more rescue equipment",
+                "To obtain the answer before observing the scene"
+              ],
+              "feedback": "They check and correct the inaccurate description."
+            },
+            {
+              "prompt": "What is a main aim of the discussion?",
+              "answer": "Improving clear communication and judgement",
+              "options": [
+                "Improving clear communication and judgement",
+                "Practising medical treatment on real casualties",
+                "Assessing the speed of technical rescue"
+              ],
+              "feedback": "The final discussion focuses on language, teamwork and decisions."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "A day at the station",
+          "cloze": "The crew begins with a [[u3-018]] to rehearse a procedure. Staff [[u3-020]] tools to look for visible defects and carry out routine [[u3-021]] to keep them in good condition. During the afternoon, they take part in a [[u3-027]], discussing a scenario using maps. The training programme includes [[u3-023]] and [[u3-024]]. A separate project in [[u3-034]] teaches residents about safety, supporting [[u3-032]].",
+          "readingTitle": "More than emergency calls",
+          "reading": "A firefighter named Alex spends a day at the station without attending a fire. In the morning, the crew inspects equipment and records a damaged item. It is removed from the available equipment until it can be checked by a technician. Later, the crew takes part in a tabletop exercise about flooding. The participants discuss how to share information when several teams are involved. After lunch, Alex visits a school with a colleague to promote fire safety. They explain the purpose of smoke alarms and answer questions from pupils. Back at the station, Alex writes a summary of the visit and prepares for the next shift. A trainee observing the day is surprised by the amount of work that takes place between emergency calls. Alex explains that maintenance, prevention and training are important parts of the job.",
+          "tf": [
+            {
+              "prompt": "Alex attends a fire during the day described.",
+              "answer": "False",
+              "feedback": "The opening sentence says no fire is attended."
+            },
+            {
+              "prompt": "A damaged item is removed from available equipment.",
+              "answer": "True",
+              "feedback": "It is removed pending a technician's check."
+            },
+            {
+              "prompt": "The tabletop exercise concerns flooding.",
+              "answer": "True",
+              "feedback": "The afternoon scenario concerns flooding."
+            },
+            {
+              "prompt": "Alex visits a school alone.",
+              "answer": "False",
+              "feedback": "A colleague accompanies Alex."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What happens to the damaged item?",
+              "answer": "It is set aside for a technician's check",
+              "options": [
+                "It is set aside for a technician's check",
+                "It is immediately repaired by Alex",
+                "It remains in the available equipment until the next shift"
+              ],
+              "feedback": "The crew removes it from available equipment."
+            },
+            {
+              "prompt": "What is discussed during the tabletop exercise?",
+              "answer": "Sharing information between teams",
+              "options": [
+                "Sharing information between teams",
+                "Testing the speed of a response",
+                "Identifying the cause of an actual flood"
+              ],
+              "feedback": "Participants discuss information sharing."
+            },
+            {
+              "prompt": "What do Alex and the colleague explain to pupils?",
+              "answer": "The purpose of smoke alarms",
+              "options": [
+                "The purpose of smoke alarms",
+                "How firefighters inspect their equipment",
+                "The causes of the simulated flooding"
+              ],
+              "feedback": "They explain smoke alarms during the visit."
+            },
+            {
+              "prompt": "What does the trainee learn?",
+              "answer": "The job includes preparation and prevention as well as response",
+              "options": [
+                "The job includes preparation and prevention as well as response",
+                "Prevention is the only duty between incidents",
+                "Training is limited to emergency response procedures"
+              ],
+              "feedback": "Alex explains the importance of maintenance, prevention and training."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Different emergency scenarios",
+          "cloze": "A team must [[u3-001]] when called. A damaged industrial container may cause a [[u3-008]], involving a [[u3-009]]. Heavy rainfall can lead to [[u3-010]], while the failure of a structure may result in a [[u3-007]]. A person who suddenly becomes seriously ill is experiencing a [[u3-015]]. A trapped pet may require [[u3-011]]. Removing debris after an incident is part of the [[u3-016]].",
+          "readingTitle": "An exercise in prioritising information",
+          "reading": "Students are given three fictional incident cards during a safety engineering seminar. The first describes flooding in a residential street. The second reports a chemical spill in a warehouse, but the material has not yet been identified. The third describes a medical emergency in a public building. The students do not carry out rescue procedures; instead, they prepare a list of the information that the emergency services would need. One group assumes that the warehouse contains a particular chemical. Their lecturer asks them to distinguish confirmed facts from missing information. Another group correctly notes that a medical emergency may involve healthcare personnel, such as a paramedic. The class then writes short summaries of all three incidents using the vocabulary from the unit. The lecturer assesses accuracy and clarity rather than the number of technical words used.",
+          "tf": [
+            {
+              "prompt": "The incident cards describe real emergencies in progress.",
+              "answer": "False",
+              "feedback": "They are fictional cards for a seminar."
+            },
+            {
+              "prompt": "The material in the warehouse is unidentified.",
+              "answer": "True",
+              "feedback": "The second card gives no identification."
+            },
+            {
+              "prompt": "Students carry out actual rescue procedures.",
+              "answer": "False",
+              "feedback": "They prepare information lists instead."
+            },
+            {
+              "prompt": "Accuracy is part of the assessment.",
+              "answer": "True",
+              "feedback": "The lecturer assesses accuracy and clarity."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What is the first incident?",
+              "answer": "Flooding in a residential street",
+              "options": [
+                "Flooding in a residential street",
+                "Flooding in a warehouse",
+                "A chemical spill in a residential street"
+              ],
+              "feedback": "The first card describes street flooding."
+            },
+            {
+              "prompt": "What mistake does one group make?",
+              "answer": "It assumes the identity of a chemical",
+              "options": [
+                "It assumes the identity of a chemical",
+                "It leaves out the location of the warehouse",
+                "It confuses two of the incident cards"
+              ],
+              "feedback": "The group assumes a specific chemical without evidence."
+            },
+            {
+              "prompt": "What professional is mentioned in the medical scenario?",
+              "answer": "A paramedic",
+              "options": [
+                "A paramedic",
+                "A fire investigator",
+                "An equipment technician"
+              ],
+              "feedback": "The text names a paramedic."
+            },
+            {
+              "prompt": "What is the final written task?",
+              "answer": "Summarising the three incidents",
+              "options": [
+                "Summarising the three incidents",
+                "Drawing a plan of the warehouse",
+                "Preparing a detailed rescue procedure"
+              ],
+              "feedback": "Students write short summaries."
+            }
+          ]
+        }
+      ]
+    },
+    "4": {
+      "gaps": [
+        {
+          "termId": "psp-001",
+          "prompt": "Poland's professional state firefighting organisation is the ___."
+        },
+        {
+          "termId": "psp-002",
+          "prompt": "A local Polish organisation staffed by volunteers is the ___."
+        },
+        {
+          "termId": "psp-009",
+          "prompt": "A major Polish administrative region is a ___."
+        },
+        {
+          "termId": "psp-010",
+          "prompt": "A powiat is referred to in this unit as a ___."
+        },
+        {
+          "termId": "psp-017",
+          "prompt": "The formal line through which authority and instructions pass is the ___."
+        },
+        {
+          "termId": "psp-020",
+          "prompt": "The arrangement of command roles within an organisation is its ___."
+        },
+        {
+          "termId": "psp-015",
+          "prompt": "The person responsible for leading the crew during a particular shift is the ___."
+        },
+        {
+          "termId": "psp-018",
+          "prompt": "The location used to co-ordinate command at an incident is a ___."
+        },
+        {
+          "termId": "psp-019",
+          "prompt": "The place where calls are received and resources are sent out is a ___."
+        },
+        {
+          "termId": "psp-021",
+          "prompt": "A person's formal level in the service hierarchy is their ___."
+        },
+        {
+          "termId": "psp-022",
+          "prompt": "The symbols on a uniform indicating status or rank are ___."
+        },
+        {
+          "termId": "psp-023",
+          "prompt": "A person employed to carry out firefighting as their profession is a ___."
+        },
+        {
+          "termId": "psp-024",
+          "prompt": "A person who undertakes firefighting as a volunteer is a ___."
+        },
+        {
+          "termId": "psp-030",
+          "prompt": "The facility providing courses for personnel from a particular region is a ___."
+        },
+        {
+          "termId": "psp-031",
+          "prompt": "A course teaching a particular advanced rescue skill is a ___."
+        },
+        {
+          "termId": "psp-032",
+          "prompt": "Continued learning throughout a person's career is known as ___."
+        },
+        {
+          "termId": "psp-033",
+          "prompt": "The initial preparation in core skills before more advanced courses is ___."
+        },
+        {
+          "termId": "psp-037",
+          "prompt": "The ability of a unit to respond when required is its ___."
+        },
+        {
+          "termId": "psp-038",
+          "prompt": "Additional crews sent to support those already working are ___."
+        },
+        {
+          "termId": "psp-039",
+          "prompt": "A team with particular expertise and equipment for complex rescue work is a ___."
+        },
+        {
+          "termId": "psp-041",
+          "prompt": "Saving people from dangerous situations in water is ___."
+        },
+        {
+          "termId": "psp-042",
+          "prompt": "Rescue work involving specialist rope systems is ___."
+        },
+        {
+          "termId": "psp-043",
+          "prompt": "Substances that can endanger health or the environment are ___."
+        },
+        {
+          "termId": "psp-044",
+          "prompt": "Locating and rescuing people in damaged urban structures is ___."
+        },
+        {
+          "termId": "psp-045",
+          "prompt": "The activity of controlling and extinguishing fires is ___."
+        },
+        {
+          "termId": "psp-046",
+          "prompt": "Money provided from the national government's budget is ___."
+        },
+        {
+          "termId": "psp-048",
+          "prompt": "When designated to take over leadership, an officer will ___."
+        },
+        {
+          "termId": "psp-049",
+          "prompt": "An outgoing officer may need to ___ to an incoming commander."
+        },
+        {
+          "termId": "psp-050",
+          "prompt": "When additional people and equipment must be made available, organisers need to ___."
+        },
+        {
+          "termId": "psp-059",
+          "prompt": "If the available resources are insufficient, the team may need to ___."
+        },
+        {
+          "termId": "psp-064",
+          "prompt": "Crews and equipment kept available for additional needs form an ___."
+        },
+        {
+          "termId": "psp-066",
+          "prompt": "Co-ordination across an entire voivodeship takes place at the ___."
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "Command and co-ordination",
+          "cloze": "The [[psp-001]] is Poland's professional state firefighting organisation. The [[psp-002]] supports communities through voluntary service. A [[psp-015]] leads a particular shift. Instructions follow a [[psp-017]], the formal line of authority. A [[psp-019]] sends resources in response to calls. Units maintain [[psp-037]] to respond when required. Additional crews are known as [[psp-038]], and units that need more help may [[psp-059]].",
+          "readingTitle": "A regional co-ordination exercise",
+          "reading": "Several professional and volunteer fire crews participate in a fictional co-ordination exercise. The scenario describes a storm affecting two districts within one voivodeship. The dispatch centre receives reports from several locations and records which resources are available. The exercise organisers ask each team to report its operational readiness before assigning fictional tasks. One crew requests assistance because its simulated resources are insufficient. Reinforcements are assigned, and the teams share updated information through the agreed chain of command. During the debriefing, the instructors identify a delay caused by an unclear message. They ask students to rewrite the message using precise terminology and to identify the person responsible for receiving it. The exercise focuses on communication and co-ordination, not on testing the actual response times of Polish fire services.",
+          "tf": [
+            {
+              "prompt": "The scenario concerns two districts in one voivodeship.",
+              "answer": "True",
+              "feedback": "The second sentence defines the area."
+            },
+            {
+              "prompt": "Only professional crews participate.",
+              "answer": "False",
+              "feedback": "Professional and volunteer crews participate."
+            },
+            {
+              "prompt": "One crew requests assistance.",
+              "answer": "True",
+              "feedback": "Its simulated resources are insufficient."
+            },
+            {
+              "prompt": "The exercise measures actual response times.",
+              "answer": "False",
+              "feedback": "The final sentence says this is not its purpose."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What does the dispatch centre record?",
+              "answer": "Available resources",
+              "options": [
+                "Available resources",
+                "The actual response times of all units",
+                "The cause of every incident"
+              ],
+              "feedback": "It records the resources available."
+            },
+            {
+              "prompt": "Why are reinforcements assigned?",
+              "answer": "One crew needs additional resources",
+              "options": [
+                "One crew needs additional resources",
+                "All available crews have been sent to the same location",
+                "The storm moves to a different voivodeship"
+              ],
+              "feedback": "The crew requests help because resources are insufficient."
+            },
+            {
+              "prompt": "What causes a delay?",
+              "answer": "An unclear message",
+              "options": [
+                "An unclear message",
+                "A shortage of vehicles",
+                "A technical fault in a radio set"
+              ],
+              "feedback": "The instructors identify unclear communication."
+            },
+            {
+              "prompt": "What is the final language task?",
+              "answer": "Rewrite a message precisely and identify its recipient",
+              "options": [
+                "Rewrite a message precisely and identify its recipient",
+                "Calculate actual response times",
+                "Prepare an official organisational chart"
+              ],
+              "feedback": "The instructors ask for clearer wording and the responsible recipient."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Specialist skills",
+          "cloze": "New staff first complete [[psp-033]], which covers core skills. A [[psp-030]] provides courses for personnel from its region. A [[psp-031]] focuses on a particular advanced skill, contributing to [[psp-032]]. A [[psp-039]] has particular expertise. Examples of specialist work include [[psp-041]], work in dangerous water; [[psp-042]], work using specialist rope systems; and [[psp-044]], locating people in damaged urban structures.",
+          "readingTitle": "Choosing a specialist course",
+          "reading": "A group of firefighters reviews training opportunities at a regional training centre. One firefighter has recently completed basic training and wants to develop specialist skills. Another is interested in water rescue, while a colleague wants to learn more about urban search and rescue. The centre provides descriptions of several courses, including their aims and entry requirements. The firefighters discuss the options with their supervisors and agree that attending a course is one part of professional development, not proof of competence in every rescue situation. A language lecturer uses the course descriptions to prepare an English exercise. Students match the names of specialist rescue activities to their descriptions and write short explanations of their choices. At the end, the lecturer checks whether students can distinguish rope rescue from water rescue and whether they can use the terms in context.",
+          "tf": [
+            {
+              "prompt": "One firefighter has recently completed basic training.",
+              "answer": "True",
+              "feedback": "This is stated in the second sentence."
+            },
+            {
+              "prompt": "All firefighters choose the same specialist topic.",
+              "answer": "False",
+              "feedback": "They express different interests."
+            },
+            {
+              "prompt": "A course automatically proves competence in every situation.",
+              "answer": "False",
+              "feedback": "The group agrees that this is not the case."
+            },
+            {
+              "prompt": "The language exercise includes explanations of choices.",
+              "answer": "True",
+              "feedback": "Students write short explanations."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What information does the training centre provide?",
+              "answer": "Course aims and entry requirements",
+              "options": [
+                "Course aims and entry requirements",
+                "Course completion certificates",
+                "The cost of all specialist equipment"
+              ],
+              "feedback": "The descriptions include aims and requirements."
+            },
+            {
+              "prompt": "Who do firefighters discuss options with?",
+              "answer": "Their supervisors",
+              "options": [
+                "Their supervisors",
+                "A language lecturer",
+                "The applicants for other courses"
+              ],
+              "feedback": "They consult their supervisors."
+            },
+            {
+              "prompt": "What is the matching activity about?",
+              "answer": "Specialist rescue activities and their descriptions",
+              "options": [
+                "Specialist rescue activities and their descriptions",
+                "Courses and their start dates",
+                "Specialist equipment and its purchase costs"
+              ],
+              "feedback": "Students match activities to descriptions."
+            },
+            {
+              "prompt": "Which distinction is specifically checked?",
+              "answer": "Rope rescue versus water rescue",
+              "options": [
+                "Rope rescue versus water rescue",
+                "Basic training versus a specialist course",
+                "Professional versus volunteer status"
+              ],
+              "feedback": "The last sentence names these two activities."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Levels and leadership",
+          "cloze": "A [[psp-009]] is a major Polish administrative region, and a [[psp-010]] is the term used here for a powiat. Co-ordination across a voivodeship takes place at the [[psp-066]]. The organisation's [[psp-020]] sets out leadership roles. A person's formal service grade is their [[psp-021]], shown by [[psp-022]] on a uniform. An officer designated to take over leadership may [[psp-048]], while the outgoing leader may [[psp-049]].",
+          "readingTitle": "A communication workshop",
+          "reading": "In a university workshop, students work with a simplified fictional diagram of fire-service command. The diagram shows district, provincial and national levels, but it does not claim to reproduce every official organisational detail. Students receive role cards describing a dispatch centre, a crew commander and a specialist rescue group. Their task is to pass fictional messages to the appropriate role using the diagram. Halfway through the exercise, an instructor changes one of the role cards to simulate a handover of command. A team continues addressing messages to the outgoing commander, which creates confusion. The students stop, clarify the change and repeat the task. In the debriefing, they discuss why a person's rank and the role they are performing are related but are not necessarily identical concepts. They practise describing a chain of command in English.",
+          "tf": [
+            {
+              "prompt": "The diagram is a complete official organisational chart.",
+              "answer": "False",
+              "feedback": "It is explicitly simplified and fictional."
+            },
+            {
+              "prompt": "Students receive role cards.",
+              "answer": "True",
+              "feedback": "The text lists three types of role cards."
+            },
+            {
+              "prompt": "A role changes during the exercise.",
+              "answer": "True",
+              "feedback": "The instructor changes a card to simulate a handover."
+            },
+            {
+              "prompt": "Students learn that rank and role are always identical.",
+              "answer": "False",
+              "feedback": "They discuss the distinction between the two."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What levels appear on the diagram?",
+              "answer": "District, provincial and national",
+              "options": [
+                "District, provincial and national",
+                "District and national only",
+                "Local, regional and international"
+              ],
+              "feedback": "The second sentence lists the three levels."
+            },
+            {
+              "prompt": "Why do the messages cause confusion?",
+              "answer": "They still go to the outgoing commander",
+              "options": [
+                "They still go to the outgoing commander",
+                "The team has lost the dispatch centre card",
+                "The new commander sends a conflicting order"
+              ],
+              "feedback": "The team fails to update the recipient after the change."
+            },
+            {
+              "prompt": "What does the team do after noticing the problem?",
+              "answer": "Clarifies the change and repeats the task",
+              "options": [
+                "Clarifies the change and repeats the task",
+                "Changes the entire command diagram",
+                "Continues the exercise without updating the recipient"
+              ],
+              "feedback": "The students stop, clarify and repeat."
+            },
+            {
+              "prompt": "What is a learning aim of the workshop?",
+              "answer": "Describing command and roles accurately in English",
+              "options": [
+                "Describing command and roles accurately in English",
+                "Learning every official organisational detail",
+                "Assessing technical rescue performance"
+              ],
+              "feedback": "The debriefing and final practice concern command terminology."
+            }
+          ]
+        }
+      ]
+    },
+    "5": {
+      "gaps": [
+        {
+          "termId": "u5-001",
+          "prompt": "Someone who serves their community through voluntary firefighting is a ___."
+        },
+        {
+          "termId": "u5-002",
+          "prompt": "Someone whose regular profession is firefighting is a ___."
+        },
+        {
+          "termId": "u5-005",
+          "prompt": "A firefighter who is available to attend when summoned is ___."
+        },
+        {
+          "termId": "u5-007",
+          "prompt": "The person in charge of the local unit is its ___."
+        },
+        {
+          "termId": "u5-008",
+          "prompt": "A new member at the beginning of training is a ___."
+        },
+        {
+          "termId": "u5-009",
+          "prompt": "A sparsely populated countryside district is a ___."
+        },
+        {
+          "termId": "u5-010",
+          "prompt": "Before carrying out specialised duties, new members must ___."
+        },
+        {
+          "termId": "u5-011",
+          "prompt": "The unit uses the course term ___ for KPP, rather than ordinary basic first aid."
+        },
+        {
+          "termId": "u5-012",
+          "prompt": "The initial trial period before full membership is a ___."
+        },
+        {
+          "termId": "u5-013",
+          "prompt": "The official confirmation of a person's qualification is their ___."
+        },
+        {
+          "termId": "u5-015",
+          "prompt": "A system that notifies members when a call is received is an ___."
+        },
+        {
+          "termId": "u5-016",
+          "prompt": "The person who receives calls and sends resources is a ___."
+        },
+        {
+          "termId": "u5-018",
+          "prompt": "When summoned, available members prepare to ___."
+        },
+        {
+          "termId": "u5-020",
+          "prompt": "The officer directing the overall response at an incident is the ___."
+        },
+        {
+          "termId": "u5-021",
+          "prompt": "The formal transfer of authority from one commander to another is the ___."
+        },
+        {
+          "termId": "u5-022",
+          "prompt": "When a nearby unit is unavailable, another unit may be asked to ___."
+        },
+        {
+          "termId": "u5-024",
+          "prompt": "A portable communication device for spoken messages is a ___."
+        },
+        {
+          "termId": "u5-025",
+          "prompt": "Clothing and devices worn to reduce exposure to hazards are called ___."
+        },
+        {
+          "termId": "u5-026",
+          "prompt": "The device commonly abbreviated as AED is an ___."
+        },
+        {
+          "termId": "u5-027",
+          "prompt": "A small receiver that alerts a member to a message is a ___."
+        },
+        {
+          "termId": "u5-028",
+          "prompt": "A collection of equipment for emergency medical assistance is a ___."
+        },
+        {
+          "termId": "u5-029",
+          "prompt": "Devices intended to protect the breathing system are ___."
+        },
+        {
+          "termId": "u5-032",
+          "prompt": "The collection of laws and rules governing an organisation is its ___."
+        },
+        {
+          "termId": "u5-035",
+          "prompt": "The elected body responsible for local municipal decisions is the ___."
+        },
+        {
+          "termId": "u5-036",
+          "prompt": "Financial support awarded towards an organisation's costs is a ___."
+        },
+        {
+          "termId": "u5-038",
+          "prompt": "Money paid in recognition of a loss or injury is ___."
+        },
+        {
+          "termId": "u5-045",
+          "prompt": "Help and encouragement from local residents are forms of ___."
+        },
+        {
+          "termId": "u5-039",
+          "prompt": "A payment for remaining available, rather than payment for each individual call, is a ___."
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "Joining a volunteer unit",
+          "cloze": "A [[u5-001]] serves voluntarily rather than working as a [[u5-002]]. A new member is a [[u5-008]] who must [[u5-010]] to develop the required skills. Some organisations use a [[u5-012]] to assess new members. Official confirmation of qualifications is called [[u5-013]]. The unit's [[u5-007]] helps organise its activities, and a village unit may serve a [[u5-009]].",
+          "readingTitle": "A new member of a village unit",
+          "reading": "A young adult called Kasia decides to join a volunteer fire unit in her village. She has a full-time job and wants to support the local community in her free time. The unit commander explains that enthusiasm is useful, but a recruit needs appropriate training before undertaking duties that require qualifications. Kasia attends an introductory meeting and learns about the unit's equipment and training programme. She is particularly interested in qualified first aid. Several experienced members offer to help her practise the English vocabulary for equipment during a language club. Kasia asks whether every volunteer has the same availability. The commander explains that members have different work and family commitments, so the unit plans its activities carefully. Kasia leaves the meeting with a clearer idea of the commitment involved.",
+          "tf": [
+            {
+              "prompt": "Kasia wants to volunteer in her village.",
+              "answer": "True",
+              "feedback": "The first sentence describes her decision."
+            },
+            {
+              "prompt": "She has no job.",
+              "answer": "False",
+              "feedback": "She has a full-time job."
+            },
+            {
+              "prompt": "Enthusiasm alone is enough for duties requiring qualifications.",
+              "answer": "False",
+              "feedback": "The commander says training is necessary."
+            },
+            {
+              "prompt": "All volunteers have identical availability.",
+              "answer": "False",
+              "feedback": "Members have different commitments."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why does Kasia want to join?",
+              "answer": "To support her local community",
+              "options": [
+                "To support her local community",
+                "To obtain a full-time firefighting job immediately",
+                "To complete a compulsory work placement"
+              ],
+              "feedback": "She wants to help her community in her free time."
+            },
+            {
+              "prompt": "What topic particularly interests her?",
+              "answer": "Qualified first aid",
+              "options": [
+                "Qualified first aid",
+                "Radio communication",
+                "Equipment maintenance"
+              ],
+              "feedback": "The text names qualified first aid."
+            },
+            {
+              "prompt": "How do experienced members offer to help?",
+              "answer": "Practise English equipment vocabulary",
+              "options": [
+                "Practise English equipment vocabulary",
+                "Arrange a specialist course immediately",
+                "Practise reporting fictional incidents"
+              ],
+              "feedback": "They offer help through a language club."
+            },
+            {
+              "prompt": "Why does the unit plan activities carefully?",
+              "answer": "Members have different commitments",
+              "options": [
+                "Members have different commitments",
+                "Only career firefighters can be on-call",
+                "Members have identical working hours"
+              ],
+              "feedback": "Work and family commitments affect availability."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Receiving a call",
+          "cloze": "An [[u5-015]] notifies available members when a call is received. A [[u5-016]] receives information and sends resources. A [[u5-027]] can alert an individual member, while a [[u5-024]] allows spoken communication. Members who are [[u5-005]] may prepare to [[u5-018]]. When another unit is unavailable, the local crew may be asked to [[u5-022]]. The [[u5-020]] directs the overall response at the incident.",
+          "readingTitle": "An evening exercise for volunteers",
+          "reading": "A volunteer fire unit holds an evening communications exercise. The instructor sends a simulated message through an alerting system. Members practise reporting their availability, and the dispatcher records which teams can take part. The scenario involves a fictional incident in a neighbouring village. During the exercise, a radio message contains an unclear location. One member asks for clarification rather than assuming that the message refers to the village centre. The instructor provides the missing detail, and the team updates its fictional incident record. Afterwards, the instructor explains why accurate messages matter when several units provide cover across an area. The volunteers check the radio sets and compare their notes. No actual emergency calls are used for the exercise. Its purpose is to practise clear communication while respecting the members' different availability.",
+          "tf": [
+            {
+              "prompt": "The exercise takes place in the evening.",
+              "answer": "True",
+              "feedback": "The opening sentence gives the time."
+            },
+            {
+              "prompt": "A real emergency call is used.",
+              "answer": "False",
+              "feedback": "The text states that no actual emergency calls are used."
+            },
+            {
+              "prompt": "A member asks for clarification about the location.",
+              "answer": "True",
+              "feedback": "The member avoids making an assumption."
+            },
+            {
+              "prompt": "The exercise ignores members' availability.",
+              "answer": "False",
+              "feedback": "The exercise explicitly records availability."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What does the dispatcher record?",
+              "answer": "Which teams can take part",
+              "options": [
+                "Which teams can take part",
+                "The actual response time of each team",
+                "The exact location of every member's workplace"
+              ],
+              "feedback": "The dispatcher records available teams."
+            },
+            {
+              "prompt": "Where does the fictional incident take place?",
+              "answer": "In a neighbouring village",
+              "options": [
+                "In a neighbouring village",
+                "At the volunteer station itself",
+                "In the centre of their own village"
+              ],
+              "feedback": "The scenario is in a neighbouring village."
+            },
+            {
+              "prompt": "What does the team update after clarification?",
+              "answer": "Its fictional incident record",
+              "options": [
+                "Its fictional incident record",
+                "Its list of available radios",
+                "The next training timetable"
+              ],
+              "feedback": "The team updates the incident record."
+            },
+            {
+              "prompt": "What is the main purpose of the exercise?",
+              "answer": "Practising accurate communication",
+              "options": [
+                "Practising accurate communication",
+                "Practising equipment maintenance",
+                "Testing the speed of a real turnout"
+              ],
+              "feedback": "The last sentence describes the purpose."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Equipment and community support",
+          "cloze": "The unit keeps [[u5-025]] to reduce members' exposure to hazards. An AED, or [[u5-026]], is one device discussed in medical training. A [[u5-028]] contains items for medical assistance, while [[u5-029]] protects the breathing system. The unit operates within a [[u5-032]] of laws and rules. The [[u5-035]] is the elected local decision-making body. A [[u5-036]] can help meet costs, while [[u5-045]] includes help from local residents.",
+          "readingTitle": "An open day at a volunteer station",
+          "reading": "A volunteer station organises an open day for its community. Members display a rescue and firefighting vehicle, personal protective equipment and a training AED. Visitors are invited to ask about the equipment, but only trained staff demonstrate its use. A representative of the municipal council attends a discussion about the station's needs. The commander explains that the unit has requested a subsidy to replace some worn equipment. The request has not yet been approved, so the station has not purchased the replacements. Local residents also offer support by helping to organise future community events. A student interviews two volunteers for a university assignment. She learns that community support includes more than financial donations and that purchasing decisions must follow appropriate rules. Her report distinguishes confirmed facts from plans for the future.",
+          "tf": [
+            {
+              "prompt": "Visitors may ask questions about equipment.",
+              "answer": "True",
+              "feedback": "Visitors are invited to ask."
+            },
+            {
+              "prompt": "The subsidy is already approved.",
+              "answer": "False",
+              "feedback": "The request has not yet been approved."
+            },
+            {
+              "prompt": "Local residents offer help with future events.",
+              "answer": "True",
+              "feedback": "They offer to help organise events."
+            },
+            {
+              "prompt": "The student treats all future plans as completed facts.",
+              "answer": "False",
+              "feedback": "Her report distinguishes plans from confirmed facts."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What device is displayed?",
+              "answer": "A training AED",
+              "options": [
+                "A training AED",
+                "A portable fire pump",
+                "An actual medical monitoring system"
+              ],
+              "feedback": "The equipment display includes a training AED."
+            },
+            {
+              "prompt": "Who demonstrates equipment use?",
+              "answer": "Trained staff",
+              "options": [
+                "Trained staff",
+                "The municipal representative",
+                "Local residents who attend the open day"
+              ],
+              "feedback": "Only trained staff demonstrate use."
+            },
+            {
+              "prompt": "Why has the unit requested a subsidy?",
+              "answer": "To replace worn equipment",
+              "options": [
+                "To replace worn equipment",
+                "To purchase a second rescue vehicle",
+                "To organise the student's interview"
+              ],
+              "feedback": "The commander explains the purpose of the request."
+            },
+            {
+              "prompt": "What does the student learn about support?",
+              "answer": "It includes more than financial donations",
+              "options": [
+                "It includes more than financial donations",
+                "It is limited to replacing equipment",
+                "It removes the need to request funding"
+              ],
+              "feedback": "The report notes different forms of support and appropriate rules."
+            }
+          ]
+        }
+      ]
+    },
+    "6": {
+      "gaps": [
+        {
+          "termId": "u6-001",
+          "prompt": "Being honest and following moral principles even in private shows ___."
+        },
+        {
+          "termId": "u6-002",
+          "prompt": "A person's ability to be believed by others is their ___."
+        },
+        {
+          "termId": "u6-003",
+          "prompt": "Making decisions without unjust preference demonstrates ___."
+        },
+        {
+          "termId": "u6-004",
+          "prompt": "Competent and appropriate conduct at work demonstrates ___."
+        },
+        {
+          "termId": "u6-005",
+          "prompt": "People's confidence in the service is known as ___."
+        },
+        {
+          "termId": "u6-006",
+          "prompt": "Treating colleagues with dignity shows them ___."
+        },
+        {
+          "termId": "u6-007",
+          "prompt": "Being accountable for your own duties and decisions means accepting ___."
+        },
+        {
+          "termId": "u6-008",
+          "prompt": "A written set of moral principles is a ___."
+        },
+        {
+          "termId": "u6-009",
+          "prompt": "A document specifying expected standards of behaviour is a ___."
+        },
+        {
+          "termId": "u6-010",
+          "prompt": "The general opinion people have of an organisation is its ___."
+        },
+        {
+          "termId": "u6-011",
+          "prompt": "Giving people the same fair consideration regardless of personal preference is ___."
+        },
+        {
+          "termId": "u6-012",
+          "prompt": "When completing an official report, officers must ___ rather than invent details."
+        },
+        {
+          "termId": "u6-013",
+          "prompt": "A professional who has made a mistake should ___ for it."
+        },
+        {
+          "termId": "u6-017",
+          "prompt": "Information intended only for authorised people is ___."
+        },
+        {
+          "termId": "u6-018",
+          "prompt": "A situation in which private interests may influence official duties is a ___."
+        },
+        {
+          "termId": "u6-019",
+          "prompt": "Behaviour that violates professional standards is ___."
+        },
+        {
+          "termId": "u6-021",
+          "prompt": "An officer must not ___ against a person on grounds unrelated to their duties."
+        },
+        {
+          "termId": "u6-022",
+          "prompt": "Repeatedly subjecting a colleague to unwanted hostile behaviour is to ___ them."
+        },
+        {
+          "termId": "u6-023",
+          "prompt": "Trying to frighten somebody into silence is to ___ them."
+        },
+        {
+          "termId": "u6-025",
+          "prompt": "To accept or tolerate wrongdoing is to ___ it."
+        },
+        {
+          "termId": "u6-026",
+          "prompt": "When a colleague violates standards, the appropriate process may require you to ___."
+        },
+        {
+          "termId": "u6-027",
+          "prompt": "Publishing protected personal details without permission would ___ ."
+        },
+        {
+          "termId": "u6-030",
+          "prompt": "When dealing with sensitive information, a professional must ___."
+        },
+        {
+          "termId": "u6-031",
+          "prompt": "Using one's authority for personal gain is to ___."
+        },
+        {
+          "termId": "u6-035",
+          "prompt": "Using official equipment for unauthorised private purposes is ___ ."
+        },
+        {
+          "termId": "u6-037",
+          "prompt": "At a formal ceremony, new officers may ___ as a promise of service."
+        },
+        {
+          "termId": "u6-038",
+          "prompt": "Employees are expected to follow and ___ throughout their career."
+        },
+        {
+          "termId": "u6-039",
+          "prompt": "Honest and transparent actions help the service to ___ over time."
+        },
+        {
+          "termId": "u6-048",
+          "prompt": "Checking information and protecting private details online are examples of ___."
+        },
+        {
+          "termId": "u6-043",
+          "prompt": "A person's actions outside working hours are their ___."
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "Honest reporting",
+          "cloze": "An officer who follows moral principles even when nobody is watching shows [[u6-001]]. To preserve [[u6-002]], the officer should [[u6-012]] and avoid inventing facts. If a mistake is made, the officer should [[u6-013]]. A written set of moral principles is a [[u6-008]]. Behaviour that violates professional standards is [[u6-019]]. When required by the appropriate reporting procedure, a colleague should [[u6-026]]. Honest actions help [[u6-039]].",
+          "readingTitle": "A difficult report",
+          "reading": "During a fictional training exercise, an officer notices that a colleague has entered an incorrect time in an incident report. The colleague suggests leaving the report unchanged because the difference appears small. The officer explains that accuracy matters even when an error seems minor. Together they check the training record, confirm the correct time and follow the agreed procedure for correcting the document. Their instructor uses the situation to discuss integrity and responsibility. He points out that reporting a mistake does not always mean accusing someone of deliberate misconduct: mistakes and intentional dishonesty are different. The class discusses how to communicate concerns respectfully and how accurate reports help preserve public trust. The students then write two sentences describing what they would do in a similar situation and why.",
+          "tf": [
+            {
+              "prompt": "The incorrect entry concerns the time.",
+              "answer": "True",
+              "feedback": "The first sentence identifies the error."
+            },
+            {
+              "prompt": "The officer agrees to leave the incorrect entry unchanged.",
+              "answer": "False",
+              "feedback": "They check the record and correct it."
+            },
+            {
+              "prompt": "The instructor says every mistake is intentional misconduct.",
+              "answer": "False",
+              "feedback": "The instructor distinguishes mistakes from deliberate dishonesty."
+            },
+            {
+              "prompt": "Students write a short response at the end.",
+              "answer": "True",
+              "feedback": "They write two sentences about a similar situation."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why does the colleague initially suggest leaving the report?",
+              "answer": "The difference seems small",
+              "options": [
+                "The difference seems small",
+                "The original record cannot be checked",
+                "The instructor has approved the error"
+              ],
+              "feedback": "The colleague considers the difference minor."
+            },
+            {
+              "prompt": "How is the correct information confirmed?",
+              "answer": "By checking the training record",
+              "options": [
+                "By checking the training record",
+                "By asking a witness to estimate it",
+                "By comparing the report with a different incident"
+              ],
+              "feedback": "They check the record together."
+            },
+            {
+              "prompt": "Which ethical issue does the instructor discuss?",
+              "answer": "Integrity and responsibility",
+              "options": [
+                "Integrity and responsibility",
+                "Confidentiality and outside employment",
+                "Selection criteria and impartial treatment"
+              ],
+              "feedback": "The instructor explicitly names these principles."
+            },
+            {
+              "prompt": "What is the main lesson?",
+              "answer": "Accurate reporting and respectful correction support trust",
+              "options": [
+                "Accurate reporting and respectful correction support trust",
+                "Only deliberate dishonesty needs to be corrected",
+                "Respectful communication is more important than accuracy"
+              ],
+              "feedback": "The discussion emphasises honesty and respectful communication."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Fair decisions",
+          "cloze": "Making decisions without unjust preference demonstrates [[u6-003]]. Giving people equal consideration is [[u6-011]]. A personal interest that may influence official duties creates a [[u6-018]]. People who make decisions must not [[u6-021]] against applicants. Trying to frighten somebody into silence is to [[u6-023]] them, and to subject them repeatedly to unwanted hostile behaviour is to [[u6-022]] them. A professional should show [[u6-006]] for others and demonstrate [[u6-004]] through appropriate conduct.",
+          "readingTitle": "Selecting a training participant",
+          "reading": "A fictional training centre has one remaining place on a popular specialist course. Three people apply. One of the applicants is a close friend of a member of the selection panel. The panel member informs the others about the friendship before the applications are reviewed. The group agrees to use the published selection criteria and asks another member to evaluate the friend's application. No applicant is promised a place in advance. During a seminar on professional ethics, students compare this situation with an alternative in which personal relationships are hidden. They discuss how a conflict of interest can affect both fairness and public perception, even when nobody intends to act dishonestly. The lecturer asks each group to write a short principle for fair selection and to explain it using an example from the fictional case.",
+          "tf": [
+            {
+              "prompt": "Three people apply for one remaining place.",
+              "answer": "True",
+              "feedback": "The first two sentences establish this."
+            },
+            {
+              "prompt": "The panel member hides the friendship.",
+              "answer": "False",
+              "feedback": "The friendship is disclosed before review."
+            },
+            {
+              "prompt": "The group uses published criteria.",
+              "answer": "True",
+              "feedback": "They agree to use the published criteria."
+            },
+            {
+              "prompt": "A place is promised to the friend in advance.",
+              "answer": "False",
+              "feedback": "No applicant is promised a place."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What creates the possible conflict of interest?",
+              "answer": "A friendship with an applicant",
+              "options": [
+                "A friendship with an applicant",
+                "An applicant's lack of qualifications",
+                "A change in the published criteria"
+              ],
+              "feedback": "A panel member is a close friend of an applicant."
+            },
+            {
+              "prompt": "How is the friend's application handled?",
+              "answer": "Another panel member evaluates it",
+              "options": [
+                "Another panel member evaluates it",
+                "It is rejected without review",
+                "It is evaluated by the friend on the panel"
+              ],
+              "feedback": "The panel assigns evaluation to another member."
+            },
+            {
+              "prompt": "What two effects of a conflict are discussed?",
+              "answer": "Fairness and public perception",
+              "options": [
+                "Fairness and public perception",
+                "Confidentiality and resource management",
+                "Service discipline and equipment safety"
+              ],
+              "feedback": "The seminar explicitly discusses fairness and public perception."
+            },
+            {
+              "prompt": "What do students produce?",
+              "answer": "A principle for fair selection and an example",
+              "options": [
+                "A principle for fair selection and an example",
+                "A final ranking of the three applicants",
+                "A new set of official application requirements"
+              ],
+              "feedback": "The lecturer asks for a principle and an explanation."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Trust and confidentiality",
+          "cloze": "Information intended only for authorised people is [[u6-017]]. Staff must [[u6-030]] when handling sensitive details and must not [[u6-027]] without authority. Using official equipment for unauthorised private purposes is [[u6-035]]. Misusing authority for personal gain is to [[u6-031]]. A document setting expected behaviour is a [[u6-009]]. Actions outside work are [[u6-043]], and careful online conduct is part of the [[u6-048]].",
+          "readingTitle": "A photograph after an exercise",
+          "reading": "After a fictional rescue exercise, a trainee wants to share a photograph on social media. The image shows equipment and a document containing the names of other trainees. A colleague notices the names and suggests checking the organisation's code of conduct before sharing anything. The trainee decides not to publish the photograph and asks the instructor for guidance. In the subsequent ethics lesson, the class discusses confidentiality, permission and the responsible use of social media. The instructor explains that a photograph can reveal information the person posting it did not intend to share. Students consider how behaviour off duty may affect the reputation of a public service. They then write a short checklist for responsible communication, including checking what information an image contains. The exercise is fictional and does not ask students to share any real personal information.",
+          "tf": [
+            {
+              "prompt": "The image contains names of trainees.",
+              "answer": "True",
+              "feedback": "The second sentence describes the document in the image."
+            },
+            {
+              "prompt": "The trainee immediately publishes the photograph.",
+              "answer": "False",
+              "feedback": "The trainee decides not to publish it."
+            },
+            {
+              "prompt": "The class discusses confidentiality and permission.",
+              "answer": "True",
+              "feedback": "These are named lesson topics."
+            },
+            {
+              "prompt": "Students must share real personal information to complete the task.",
+              "answer": "False",
+              "feedback": "The last sentence expressly excludes this."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What does the colleague suggest?",
+              "answer": "Check the code of conduct before sharing",
+              "options": [
+                "Check the code of conduct before sharing",
+                "Ask the other trainees to publish it instead",
+                "Send the photograph to the public relations office"
+              ],
+              "feedback": "The colleague suggests checking the rules."
+            },
+            {
+              "prompt": "Who does the trainee ask for guidance?",
+              "answer": "The instructor",
+              "options": [
+                "The instructor",
+                "The other trainees whose names appear",
+                "The organisation's recruitment panel"
+              ],
+              "feedback": "The trainee asks the instructor."
+            },
+            {
+              "prompt": "Why can photographs create a problem?",
+              "answer": "They may reveal unintended information",
+              "options": [
+                "They may reveal unintended information",
+                "They can only be shared during working hours",
+                "They are never permitted after training"
+              ],
+              "feedback": "The instructor explains the risk of unintended disclosure."
+            },
+            {
+              "prompt": "What do students write?",
+              "answer": "A checklist for responsible communication",
+              "options": [
+                "A checklist for responsible communication",
+                "An incident report naming the people in the photograph",
+                "A new code of conduct for all staff"
+              ],
+              "feedback": "They write a checklist without sharing real personal information."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

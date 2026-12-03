@@ -1,9 +1,9 @@
-# LEXICON — GENESIS EXPANSION 0.2
+# LEXICON — EXAM ENGINE v0.3
 
 English for Fire & Safety Professionals. Independent educational prototype for the Department of Foreign Languages at Fire University. Not an official university website.
 
-Build 001.1 candidate: SCRIPT Semester 1, six units; existing grammar pilot retained. Static PWA for GitHub Pages; no accounts or student data. Content is independently authored and thematically aligned with Fire University Part 1 (Justyna Wieczorek), not a digital copy of the book.
+Build 001.2 candidate: SCRIPT Semester 1, six units; existing grammar pilot retained. Full Unit Test offers three practice papers per unit (40 points, five sections), with original contextual sentences, reading and cloze passages, delayed marking and full review. Quick Essential Unit Test and vocabulary practice remain available. No account, telemetry or persistent student results. Educational self-assessment, not a secure or official exam. The source textbook is not reproduced.
 
-Serve from an HTTP server or GitHub Pages (not file://). Keep paths intact. Run `node tests/engine.test.mjs` (Node 22), `python tests/dom_smoke.py` (Playwright + Chromium), or `python tests/smoke.py` for HTTP/offline testing. See docs/BUILD_REPORT.md.
+Static PWA for GitHub Pages. Serve via HTTP (not file://). Keep paths intact. `node tests/engine.test.mjs` and `node tests/exam.test.mjs` (Node 22); `python tests/dom_smoke.py` and `python tests/exam_dom.py` (Playwright + Chromium; in-memory UI); `python tests/smoke.py` (HTTP/offline; requires local HTTP access). See docs/BUILD_REPORT.md.
 
-Deployment: preserve Build 001 baseline; stage all changed files together, test before merging.
+Deployment: preserve previous builds; stage all changed files together, test before publishing. Final academic review and device/offline verification remain pending.
