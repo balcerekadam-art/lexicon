@@ -1,6 +1,9 @@
-# LEXICON GENESIS 0.1
-Kandydat do testów, nie publikacja dla studentów.
-1. Rozpakuj ZIP. Zachowaj strukturę katalogów.
-2. Do testu lokalnego na komputerze z Pythonem: otwórz terminal w rozpakowanym katalogu i wpisz `python3 -m http.server 8000`. Otwórz http://localhost:8000. Nie otwieraj index.html bezpośrednio z dysku.
-3. GitHub Pages: po akceptacji treści umieść zawartość katalogu (nie sam ZIP) w repozytorium, Settings > Pages > Deploy from a branch > main > / (root). Na iPadzie otwórz adres Pages w Safari, Udostępnij > Dodaj do ekranu początkowego. Nie publikuj skryptów źródłowych.
-4. Testy: `node tests/engine.test.mjs`. Test przeglądarkowy wymaga Playwright i Chromium oraz serwera na porcie 8765.
+# LEXICON — GENESIS EXPANSION 0.2
+
+English for Fire & Safety Professionals. Independent educational prototype for the Department of Foreign Languages at Fire University. Not an official university website.
+
+Build 001.1 candidate: SCRIPT Semester 1, six units; existing grammar pilot retained. Static PWA for GitHub Pages; no accounts or student data. Content is independently authored and thematically aligned with Fire University Part 1 (Justyna Wieczorek), not a digital copy of the book.
+
+Serve from an HTTP server or GitHub Pages (not file://). Keep paths intact. Run `node tests/engine.test.mjs` (Node 22), `python tests/dom_smoke.py` (Playwright + Chromium), or `python tests/smoke.py` for HTTP/offline testing. See docs/BUILD_REPORT.md.
+
+Deployment: preserve Build 001 baseline; stage all changed files together, test before merging.

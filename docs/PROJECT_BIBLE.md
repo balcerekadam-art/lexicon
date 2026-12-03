@@ -1,11 +1,11 @@
 # LEXICON | Project Bible
-**v0.2 · 2026-12-01 · Zatwierdzona baza projektowa GENESIS**
+**v0.3 · 2026-12-03 · GENESIS EXPANSION**
 English for Fire & Safety Professionals
 
 ## 01. Wizja i tożsamość
 *Fundament projektu*
 
-LEXICON to samodzielna platforma do nauki angielskiego specjalistycznego dla studentów Akademii Pożarniczej. Łączy pełne, uporządkowane zasoby leksykalne, praktyczną gramatykę oraz ćwiczenia z informacją zwrotną. Ma służyć studentom przez cały tok studiów, także poza zajęciami.
+LEXICON to wewnętrzne narzędzie dydaktyczne dla Studium Języków Obcych Akademii Pożarniczej (publicznie hostowany, niezależny prototyp; nie oznacza oficjalnego patronatu ani ograniczenia dostępu). LEXICON to samodzielna platforma do nauki angielskiego specjalistycznego dla studentów Akademii Pożarniczej. Łączy pełne, uporządkowane zasoby leksykalne, praktyczną gramatykę oraz ćwiczenia z informacją zwrotną. Ma służyć studentom przez cały tok studiów, także poza zajęciami.
 
 ### Misja
 
@@ -25,11 +25,11 @@ Uczyć słownictwa i gramatyki jako narzędzi komunikacji zawodowej i codziennej
 
 ### Status dokumentu
 
-Project Bible v0.2 | 1 grudnia 2026. Założyciel zatwierdził siedem decyzji koncepcyjnych GENESIS oraz ograniczył zakres dydaktyczny do słownictwa i gramatyki. Zatwierdzona koncepcja nie jest raportem wdrożenia. Implementacja, testy i publikacja jeszcze nie nastąpiły.
+Project Bible v0.3 | 3 grudnia 2026. GENESIS 0.1 działa na GitHub Pages według relacji założyciela (7/9 testów funkcjonalnych potwierdzonych; instalacja i offline niepotwierdzone). GENESIS EXPANSION 0.2 to oddzielny kandydat do wdrożenia, bez zmian w publicznym repozytorium.
 
 ### Identyfikacja wizualna — ACADEMIC COMMAND (zatwierdzona)
 
-Niezależna marka edukacyjna: znak otwartej książki z literami L/X, napis LEXICON i podtytuł English for Fire & Safety Professionals. Bez oficjalnego godła ani deklaracji patronatu APoż. Zatwierdzony kierunek: akademicka czytelność, profesjonalny charakter, cztery kafelki modułów, jasna wersja domyślna. Typografia Inter lub systemowy krój bezszeryfowy; tryb ciemny jako opcja później. Ostateczne zasoby graficzne i ich renderowanie wymagają testów.
+Niezależna marka edukacyjna: znak otwartej książki z literami L/X, napis LEXICON i podtytuł English for Fire & Safety Professionals. Bez oficjalnego godła ani deklaracji patronatu APoż. Zatwierdzony kierunek: akademicka czytelność, profesjonalny charakter, cztery kafelki modułów, ciemna wersja domyślna od Build 001.1. Typografia Inter lub systemowy krój bezszeryfowy. Paleta inspirowana akademicką estetyką: Midnight Navy #101C30, Command Steel #1A2C46, Academic Gold #E4C078, Fire Crimson #B92D40, Signal Rose #EF8590, Smoke White #F1F4F8. Zachowujemy niezależny znak L/X. Ostateczne zasoby graficzne i ich renderowanie wymagają testów.
 
 | Kolor | HEX | Zastosowanie |
 |---|---|---|
@@ -79,7 +79,7 @@ W przyszłości wybór ścieżki SCRIPT / BW / IB / BHP. Gramatyka pozostaje wsp
 | 6 | Tytuł nieustalony | — | W opracowaniu autorki |
 | 7 | The Firefighter: Human Factors, Health & Performance | 8 | Dostępna |
 
-36 rozdziałów, 5 części, 7 plików PDF (5 z kluczem, razem 424 strony; 2 dodatkowe wersje studenckie). Audyt strukturalny nie oznacza zatwierdzenia wszystkich terminów. Numer części i numer semestru są niezależne; przypisanie do semestrów wymaga sylabusów. Części 2 i 6 nie otrzymują fikcyjnej zawartości.
+36 rozdziałów, 5 części, 7 plików PDF (5 z kluczem, razem 424 strony; 2 dodatkowe wersje studenckie). Audyt strukturalny nie oznacza zatwierdzenia wszystkich terminów. D-012: numer części skryptu odpowiada numerowi semestru ścieżki SCRIPT. Zgodność z konkretnymi sylabusami kierunków nadal wymaga weryfikacji. Części 2 i 6 nie otrzymują fikcyjnej zawartości.
 
 
 ---
@@ -264,11 +264,11 @@ Dyspozycja założyciela z 01.12.2026: „lexicon skupia się tylko na słownict
 
 „Kontynuujemy LEXICON na podstawie aktualnej PROJECT_BIBLE.md. Najpierw przeczytaj dokument, CHANGELOG i ostatni raport testów. Odróżnij ustalenia od propozycji oraz status: planowane, zaimplementowane, przetestowane, zaakceptowane, opublikowane. Nie przebudowuj zaakceptowanych funkcji bez zgody. Zachowuj pełny zatwierdzony, niezależnie opracowany zakres słownictwa, autorskie ćwiczenia i wyjaśnienia. Nie publikuj materiałów źródłowych; stosuj decyzję D-011. Zaproponuj najbliższy mały krok i zaktualizuj dokumentację po jego wykonaniu.”
 
-### Stan na 01.12.2026
+### Stan historyczny przed implementacją, 01.12.2026
 
 Koncepcja GENESIS zatwierdzona przez założyciela. Audyt strukturalny wykonany. Build 001: zatwierdzony do rozpoczęcia prac, nie zaimplementowany, nie przetestowany, nie opublikowany. Nie utworzono ani nie zmodyfikowano repozytorium. Nie potwierdzono pełnej poprawności terminologii, mapy sylabusów ani praw do treści wymagających zgody.
 
-### Najbliższy etap — GENESIS / CONTENT FOUNDATION
+### Historyczny plan — GENESIS / CONTENT FOUNDATION
 
 Proponowana nazwa etapu roboczego: przygotowanie samodzielnej bazy PSP/KSRG, rozdzielenie FULL i ESSENTIAL, opracowanie autorskich zadań i pilotażu gramatycznego oraz doprecyzowanie schematu danych. Dopiero na takim fundamencie implementacja i testy zgodne z zatwierdzonym zakresem. Jest to kolejność robocza, nie zmiana roadmapy.
 
@@ -282,3 +282,38 @@ Proponowana nazwa etapu roboczego: przygotowanie samodzielnej bazy PSP/KSRG, roz
 
 ## Addendum v0.3 — 01.12.2026
 D-012: numer części odpowiada semestrowi SCRIPT. D-013: naturalne polskie objaśnienia, krótkie hasła GRAMMAR IN A NUTSHELL. Założyciel zatwierdził implementację. Stan: kandydat GENESIS 0.1, nieopublikowany. Patrz BUILD_REPORT.md.
+
+
+## 09. Aktualizacja 03.12.2026 — GENESIS EXPANSION
+
+| ID | Decyzja | Status |
+|---|---|---|
+| D-012 | Numer części = numer semestru ścieżki SCRIPT | Zatwierdzona |
+| D-013 | Zrozumiałe polskie hasła gramatyczne i GRAMMAR IN A NUTSHELL | Zatwierdzona |
+| D-014 | Pełny zakres tematyczny Part 1, wszystkie sześć rozdziałów | Zatwierdzona |
+| D-015 | Ciemny motyw granatowy jako kierunek główny | Zatwierdzona |
+| D-016 | Inspiracja kolorystyką APoż, bez oficjalnego logo; wewnętrzny cel dydaktyczny Studium Języków Obcych | Zatwierdzona |
+| D-017 | Publiczna widoczność całego repozytorium i dokumentacji na potrzeby GitHub Pages | Zatwierdzona przez właściciela przed pierwszym uruchomieniem |
+
+### Mapa treści Build 001.1, kandydat 0.2
+
+| Jednostka | FULL | ESSENTIAL | Źródło tematyczne, strony drukowane |
+|---|---:|---:|---|
+| 1 Fire University | 71 | 48 | 5–14 |
+| 2 Fire and Rescue | 55 | 40 | 15–23 |
+| 3 The Firefighter’s Job | 45 | 32 | 25–34 |
+| 4 The Structure of the State Fire Service in Poland | 91 | 42 | 35–44 |
+| 5 Volunteer Fire Services | 45 | 31 | 45–54 |
+| 6 Professional Ethics and Integrity | 48 | 38 | 55–62 |
+| Razem (pozycje; możliwe powtórzenia pomiędzy jednostkami) | 355 | 231 | |
+
+FULL = pełny zakres niezależnej bazy LEXICON, nie cały glosariusz podręcznika. Treści wymagają zatwierdzenia wykładowcy. Nazwy instytucji i odpowiedniki stopni PSP mają charakter roboczy. Nie przeprowadzono audytu wszystkich sylabusów ani oficjalnych odpowiedników. WYMOWA, oznaczanie trudnych haseł, właściwe łączenie par, trwały zapis wyników i dodatkowa gramatyka pozostają w planie. Match it nadal jest pojedynczym wyborem.
+
+### Stan wdrożenia i ochrona wersji
+
+- Build 001 v0.1: pierwsza strona i siedem przepływów funkcjonalnych potwierdzonych przez właściciela, bez potwierdzenia PWA/offline. Oryginalny ZIP zachowany.
+- Build 001.1 v0.2: sześć jednostek, wybór zakresu Full/Essential, ciemny motyw, 22 niezmienione zadania gramatyczne. Test silnika: 4800 zestawów, PASS. Test Chromium w pamięci: 48 ścieżek ćwiczeń, 12 pełnych testów jednostek, regresja gramatyczna i szerokość mobilna, PASS. Test HTTP zablokowany przez środowisko. Długi test UI przekroczył limit; test DOM zastępczy zakończył się pozytywnie. Safari, PWA, aktualizacja cache i offline wymagają testów na urządzeniu.
+- Kandydat 001.1 nie został wysłany do GitHub. Nie nadpisywać main przed zabezpieczeniem działającego commitu i akceptacją. Wdrożyć wszystkie zmienione pliki atomowo.
+- GitHub Pages publiczne: nie jest prywatną platformą dostępu. Nie przechowujemy danych studentów ani źródłowych skryptów.
+
+Następny krok: akceptacja wyglądu i zakresu; branch kandydata, weryfikacja wdrożenia i regresji na iPadzie. Potem BUILD 002 ENGINE.

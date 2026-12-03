@@ -1,4 +1,21 @@
-# GENESIS 0.1 — development candidate
-Implemented: static PWA, four modules, seven semester entries, 60 original pilot terms (37 essential), two grammar topics and 22 questions, flashcards, selection-based matching, choice, contextual gaps, typed EN translations, session results and mistakes. Content separated from code. No source PDFs or source exercises included.
-Source scope: Justyna Wieczorek, Fire University Part 1, chapter 4, printed pp. 35–44. Independent pilot selection; individual rank equivalents and official institution names require review; FULL is not yet a certified complete scope. Source contains inconsistent descriptions of number of rank corps; not reproduced. No claim of official operational guidance. Match is sequential selection, not a paired-board game. Polish answer variants limited; grammar feedback in Polish, lexical feedback partly English. No persistent progress or audio yet.
-Tests: JS syntax checks and engine.test.mjs passed. Browser smoke test attempted, blocked by environment Chromium administrator policy (ERR_BLOCKED_BY_ADMINISTRATOR). Safari, offline, install and actual UI interaction not verified. No GitHub changes. Candidate only, not public release.
+# BUILD 001.1 / GENESIS EXPANSION 0.2
+Date: 2026-12-03 · candidate, not deployed
+
+## Scope
+- All six Part 1 themes; 355 entries / 231 essential; independently written example sentences, not a reproduction of the source glossaries.
+- Original PSP IDs preserved; added rank reference and further terminology.
+- Multi-unit URL routing; legacy deep links default to unit 4; practice and tests now support essential and full.
+- Dark navy theme, gold and red accents; independent L/X logo retained. Grammar JSON and icons unchanged.
+- Corrected gap selection and distractor uniqueness; common English alternatives; Polish gap cues. New cache version.
+
+## Tests
+- Node engine.test.mjs: PASS, 4800 generated sets, all 355 gap examples, unique IDs, grammar keys.
+- Chromium in-memory DOM smoke: PASS, 6 units, both vocabulary sets, search, bidirectional flashcards, 48 practice entry paths, 12 completed 15-question tests, grammar regression, mobile width. HTTP imports and service worker deliberately not exercised.
+- HTTP smoke: BLOCKED (ERR_BLOCKED_BY_ADMINISTRATOR). Longer DOM variant timed out; dedicated dom_smoke.py passed. Safari, installed PWA, actual cache upgrade, offline: NOT TESTED.
+- Content review: source themes checked; selected vocabulary, not all source glossary entries. Institutional titles/ranks provisional; IB1 syllabus alignment and academic acceptance pending. No claim of official endorsement.
+
+## Limitations
+Match it is still a sequential multiple-choice exercise. Full test samples from entire unit; not every term tested in a single session. English in Context is example browsing plus gap practice. Pronunciation, difficult-term marking, progress persistence and additional grammar planned.
+
+## Deployment
+Original GENESIS 0.1 ZIP retained unmodified. Candidate is not pushed to GitHub. Preserve current main as baseline and test candidate branch; publish all changed files in a single commit. Do not send students link until accepted.

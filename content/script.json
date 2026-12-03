@@ -1,621 +1,3766 @@
 {
-  "version": "0.1",
-  "title": "State Fire Service & KSRG",
-  "terms": [
+  "version": "0.2",
+  "title": "Foundations of the Fire Service",
+  "units": [
     {
-      "id": "psp-001",
-      "category": "Organisation & Institutions",
-      "en": "State Fire Service",
-      "pl": "Państwowa Straż Pożarna",
-      "example": "The State Fire Service employs professional firefighters.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-002",
-      "category": "Organisation & Institutions",
-      "en": "Volunteer Fire Service",
-      "pl": "Ochotnicza Straż Pożarna",
-      "example": "The Volunteer Fire Service supports local communities.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-003",
-      "category": "Organisation & Institutions",
-      "en": "National Headquarters",
-      "pl": "Komenda Główna PSP",
-      "example": "The document comes from National Headquarters.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-004",
-      "category": "Organisation & Institutions",
-      "en": "Provincial Headquarters",
-      "pl": "Komenda Wojewódzka PSP",
-      "example": "She works at Provincial Headquarters.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-005",
-      "category": "Organisation & Institutions",
-      "en": "District Headquarters",
-      "pl": "Komenda Powiatowa PSP",
-      "example": "The report goes to District Headquarters.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-006",
-      "category": "Organisation & Institutions",
-      "en": "Municipal Headquarters",
-      "pl": "Komenda Miejska PSP",
-      "example": "He visits Municipal Headquarters on Monday.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-007",
-      "category": "Organisation & Institutions",
-      "en": "Fire and Rescue Unit",
-      "pl": "Jednostka Ratowniczo-Gaśnicza",
-      "example": "Our Fire and Rescue Unit has a training room.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-008",
-      "category": "Organisation & Institutions",
-      "en": "Ministry of the Interior and Administration",
-      "pl": "Ministerstwo Spraw Wewnętrznych i Administracji",
-      "example": "The Ministry of the Interior and Administration publishes information online.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-009",
-      "category": "Organisation & Institutions",
-      "en": "voivodeship",
-      "pl": "województwo",
-      "example": "The exercise involves units from one voivodeship.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-010",
-      "category": "Organisation & Institutions",
-      "en": "district",
-      "pl": "powiat",
-      "example": "Several stations operate in this district.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-011",
-      "category": "Command & Hierarchy",
-      "en": "commandant",
-      "pl": "komendant",
-      "example": "The commandant attends a meeting.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": [],
-      "note": "Komendant kieruje jednostką organizacyjną; commander to dowódca."
-    },
-    {
-      "id": "psp-012",
-      "category": "Command & Hierarchy",
-      "en": "commander",
-      "pl": "dowódca",
-      "example": "The commander briefs the crew.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-013",
-      "category": "Command & Hierarchy",
-      "en": "Chief Commandant",
-      "pl": "Komendant Główny PSP",
-      "example": "The Chief Commandant visits the university.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-014",
-      "category": "Command & Hierarchy",
-      "en": "Provincial Commandant",
-      "pl": "Komendant Wojewódzki PSP",
-      "example": "The Provincial Commandant meets the trainees.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-015",
-      "category": "Command & Hierarchy",
-      "en": "shift commander",
-      "pl": "dowódca zmiany",
-      "example": "The shift commander checks the roster.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-016",
-      "category": "Command & Hierarchy",
-      "en": "officer in charge",
-      "pl": "osoba dowodząca",
-      "example": "The officer in charge speaks to the team.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-017",
-      "category": "Command & Hierarchy",
-      "en": "chain of command",
-      "pl": "łańcuch dowodzenia",
-      "example": "The trainees study the chain of command.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-018",
-      "category": "Command & Hierarchy",
-      "en": "command post",
-      "pl": "stanowisko kierowania",
-      "example": "The command post receives a message.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-019",
-      "category": "Command & Hierarchy",
-      "en": "dispatch centre",
-      "pl": "centrum dysponowania",
-      "example": "The dispatch centre receives calls.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-020",
-      "category": "Command & Hierarchy",
-      "en": "command structure",
-      "pl": "struktura dowodzenia",
-      "example": "The diagram shows the command structure.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-021",
-      "category": "Ranks & Personnel",
-      "en": "rank",
-      "pl": "stopień służbowy",
-      "example": "His uniform indicates his rank.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-022",
-      "category": "Ranks & Personnel",
-      "en": "insignia",
-      "pl": "dystynkcje",
-      "example": "The cadets recognise the insignia.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": [
-        "oznaki stopnia"
+      "id": "1",
+      "title": "Fire University",
+      "description": "Academic life, recruitment, university structure and studying.",
+      "icon": "graduation",
+      "source": "Fire University, Part 1, Chapter 1, printed pp. 5–14 (thematic reference)",
+      "terms": [
+        {
+          "id": "u1-001",
+          "category": "Admission & cadet life",
+          "en": "fire service officer",
+          "pl": "oficer pożarnictwa",
+          "example": "A fire service officer visits our faculty each week.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-002",
+          "category": "Admission & cadet life",
+          "en": "safety engineering",
+          "pl": "inżynieria bezpieczeństwa",
+          "example": "My sister studies safety engineering in Warsaw.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-003",
+          "category": "Admission & cadet life",
+          "en": "officer cadet",
+          "pl": "podchorąży",
+          "example": "An officer cadet attends both lectures and practical classes.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-004",
+          "category": "Admission & cadet life",
+          "en": "civilian student",
+          "pl": "student cywilny",
+          "example": "A civilian student can study fire safety too.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-005",
+          "category": "Admission & cadet life",
+          "en": "entry requirements",
+          "pl": "warunki przyjęcia",
+          "example": "Read the entry requirements before applying.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-006",
+          "category": "Admission & cadet life",
+          "en": "recruitment process",
+          "pl": "proces rekrutacji",
+          "example": "The recruitment process begins in spring.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-007",
+          "category": "Admission & cadet life",
+          "en": "school-leaving certificate",
+          "pl": "świadectwo ukończenia szkoły średniej",
+          "example": "The school-leaving certificate is one of the documents requested.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": [],
+          "note": "W polskim kontekście należy odróżniać świadectwo ukończenia szkoły od świadectwa dojrzałości."
+        },
+        {
+          "id": "u1-008",
+          "category": "Admission & cadet life",
+          "en": "fitness test",
+          "pl": "test sprawnościowy",
+          "example": "The candidates prepare for the fitness test.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-009",
+          "category": "Admission & cadet life",
+          "en": "candidate training",
+          "pl": "szkolenie kandydackie",
+          "example": "The timetable includes candidate training.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-010",
+          "category": "Admission & cadet life",
+          "en": "training ground",
+          "pl": "poligon szkoleniowy",
+          "example": "The group meets at the training ground on Friday.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-011",
+          "category": "Admission & cadet life",
+          "en": "oath ceremony",
+          "pl": "uroczystość ślubowania",
+          "example": "Families are invited to the oath ceremony.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-012",
+          "category": "Admission & cadet life",
+          "en": "apply for a place",
+          "pl": "ubiegać się o miejsce na studiach",
+          "example": "I want to apply for a place next year.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-013",
+          "category": "Admission & cadet life",
+          "en": "enrol on a course",
+          "pl": "zapisać się na kurs",
+          "example": "You can enrol on a course in academic English.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "enrol for a course"
+          ]
+        },
+        {
+          "id": "u1-014",
+          "category": "Admission & cadet life",
+          "en": "admissions office",
+          "pl": "biuro rekrutacji",
+          "example": "Contact the admissions office for information.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-015",
+          "category": "Admission & cadet life",
+          "en": "uniformed student",
+          "pl": "student mundurowy",
+          "example": "A uniformed student follows additional training requirements.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-016",
+          "category": "Admission & cadet life",
+          "en": "physical fitness",
+          "pl": "sprawność fizyczna",
+          "example": "Physical fitness is part of the cadets' training.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-017",
+          "category": "University organisation",
+          "en": "Fire University",
+          "pl": "Akademia Pożarnicza",
+          "example": "Fire University offers programmes in Warsaw.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "the Fire University"
+          ]
+        },
+        {
+          "id": "u1-018",
+          "category": "University organisation",
+          "en": "rector",
+          "pl": "rektor",
+          "example": "The rector welcomes the new students.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-019",
+          "category": "University organisation",
+          "en": "vice-rector",
+          "pl": "prorektor",
+          "example": "The vice-rector attends the ceremony.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-020",
+          "category": "University organisation",
+          "en": "dean",
+          "pl": "dziekan",
+          "example": "The dean meets the student representatives.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-021",
+          "category": "University organisation",
+          "en": "dean's office",
+          "pl": "dziekanat",
+          "example": "Ask the dean's office about your timetable.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-022",
+          "category": "University organisation",
+          "en": "faculty",
+          "pl": "wydział",
+          "example": "Our faculty runs several degree programmes.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-023",
+          "category": "University organisation",
+          "en": "department",
+          "pl": "katedra / dział",
+          "example": "The department organises language classes.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": [
+            "katedra",
+            "dział"
+          ]
+        },
+        {
+          "id": "u1-024",
+          "category": "University organisation",
+          "en": "lecturer",
+          "pl": "wykładowca",
+          "example": "The lecturer explains the new terminology.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-025",
+          "category": "University organisation",
+          "en": "academic staff",
+          "pl": "kadra akademicka",
+          "example": "The academic staff meet every Monday.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-026",
+          "category": "University organisation",
+          "en": "student representative",
+          "pl": "przedstawiciel studentów",
+          "example": "The student representative collects questions from the group.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-027",
+          "category": "University organisation",
+          "en": "research institute",
+          "pl": "instytut badawczy",
+          "example": "A research institute participates in the project.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-028",
+          "category": "University organisation",
+          "en": "academic adviser",
+          "pl": "doradca akademicki",
+          "example": "An academic adviser helps students choose a course.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-029",
+          "category": "University organisation",
+          "en": "student union",
+          "pl": "samorząd studencki",
+          "example": "The student union organises a sports event.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-030",
+          "category": "Studying & assessment",
+          "en": "full-time studies",
+          "pl": "studia stacjonarne",
+          "example": "She begins full-time studies in October.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-031",
+          "category": "Studying & assessment",
+          "en": "part-time studies",
+          "pl": "studia niestacjonarne",
+          "example": "He combines part-time studies with employment.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "extramural studies"
+          ]
+        },
+        {
+          "id": "u1-032",
+          "category": "Studying & assessment",
+          "en": "first-year student",
+          "pl": "student pierwszego roku",
+          "example": "A first-year student needs a university ID card.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "first year student"
+          ]
+        },
+        {
+          "id": "u1-033",
+          "category": "Studying & assessment",
+          "en": "lecture",
+          "pl": "wykład",
+          "example": "We have a lecture on fire prevention today.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-034",
+          "category": "Studying & assessment",
+          "en": "seminar",
+          "pl": "seminarium",
+          "example": "The seminar starts after lunch.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-035",
+          "category": "Studying & assessment",
+          "en": "assignment",
+          "pl": "zadanie zaliczeniowe",
+          "example": "The assignment is due on Monday.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-036",
+          "category": "Studying & assessment",
+          "en": "deadline",
+          "pl": "termin oddania pracy",
+          "example": "The deadline is next Friday.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-037",
+          "category": "Studying & assessment",
+          "en": "syllabus",
+          "pl": "sylabus",
+          "example": "The syllabus explains how the course is assessed.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-038",
+          "category": "Studying & assessment",
+          "en": "core subject",
+          "pl": "przedmiot obowiązkowy",
+          "example": "English is a core subject on this programme.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-039",
+          "category": "Studying & assessment",
+          "en": "pass an exam",
+          "pl": "zdać egzamin",
+          "example": "I hope to pass an exam in June.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-040",
+          "category": "Studying & assessment",
+          "en": "fail an exam",
+          "pl": "nie zdać egzaminu",
+          "example": "Nobody wants to fail an exam.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-041",
+          "category": "Studying & assessment",
+          "en": "resit an exam",
+          "pl": "ponownie przystąpić do egzaminu",
+          "example": "You may need to resit an exam in September.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-042",
+          "category": "Studying & assessment",
+          "en": "attendance",
+          "pl": "frekwencja",
+          "example": "The tutor records attendance at each class.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-043",
+          "category": "Studying & assessment",
+          "en": "timetable",
+          "pl": "plan zajęć",
+          "example": "Check the timetable before coming to the university.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-044",
+          "category": "Studying & assessment",
+          "en": "mark",
+          "pl": "ocena",
+          "example": "The student receives a mark for the exercise.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-045",
+          "category": "Studying & assessment",
+          "en": "practical class",
+          "pl": "zajęcia praktyczne",
+          "example": "The practical class takes place in the laboratory.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-046",
+          "category": "Studying & assessment",
+          "en": "exam period",
+          "pl": "sesja egzaminacyjna",
+          "example": "The exam period begins in January.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-047",
+          "category": "Studying & assessment",
+          "en": "elective",
+          "pl": "przedmiot do wyboru",
+          "example": "This elective focuses on technical communication.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-048",
+          "category": "Studying & assessment",
+          "en": "student ID card",
+          "pl": "legitymacja studencka",
+          "example": "Bring your student ID card to the library.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-049",
+          "category": "Studying & assessment",
+          "en": "hall of residence",
+          "pl": "dom studencki",
+          "example": "The hall of residence is near the campus.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-050",
+          "category": "Studying & assessment",
+          "en": "take an exam",
+          "pl": "przystąpić do egzaminu",
+          "example": "We will take an exam next week.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-051",
+          "category": "Studying & assessment",
+          "en": "credit",
+          "pl": "zaliczenie / punkt zaliczeniowy",
+          "example": "You need a credit for this module.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": [
+            "zaliczenie",
+            "punkt zaliczeniowy"
+          ]
+        },
+        {
+          "id": "u1-052",
+          "category": "Degrees & academic work",
+          "en": "Bachelor's degree",
+          "pl": "tytuł licencjata",
+          "example": "A Bachelor's degree is required for this programme.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-053",
+          "category": "Degrees & academic work",
+          "en": "Master's degree",
+          "pl": "tytuł magistra",
+          "example": "She is working towards a Master's degree.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-054",
+          "category": "Degrees & academic work",
+          "en": "engineering degree",
+          "pl": "dyplom inżynierski",
+          "example": "He completed an engineering degree last year.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-055",
+          "category": "Degrees & academic work",
+          "en": "thesis",
+          "pl": "praca dyplomowa",
+          "example": "My thesis focuses on workplace safety.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-056",
+          "category": "Degrees & academic work",
+          "en": "thesis supervisor",
+          "pl": "promotor pracy dyplomowej",
+          "example": "The thesis supervisor reads my first chapter.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-057",
+          "category": "Degrees & academic work",
+          "en": "conduct research",
+          "pl": "prowadzić badania",
+          "example": "Students conduct research in the laboratory.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-058",
+          "category": "Degrees & academic work",
+          "en": "collect data",
+          "pl": "zbierać dane",
+          "example": "The group plans to collect data this month.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-059",
+          "category": "Degrees & academic work",
+          "en": "graduate from",
+          "pl": "ukończyć studia na",
+          "example": "She hopes to graduate from Fire University next year.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-060",
+          "category": "Degrees & academic work",
+          "en": "work placement",
+          "pl": "praktyka zawodowa",
+          "example": "The work placement lasts four weeks.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-061",
+          "category": "Degrees & academic work",
+          "en": "scholarship",
+          "pl": "stypendium",
+          "example": "She applies for a scholarship each year.",
+          "essential": true,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-062",
+          "category": "Degrees & academic work",
+          "en": "postgraduate studies",
+          "pl": "studia podyplomowe",
+          "example": "The university offers postgraduate studies in safety.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-063",
+          "category": "Degrees & academic work",
+          "en": "doctoral student",
+          "pl": "doktorant",
+          "example": "A doctoral student presents their research.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-064",
+          "category": "Degrees & academic work",
+          "en": "research grant",
+          "pl": "grant badawczy",
+          "example": "The laboratory receives a research grant.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-065",
+          "category": "Degrees & academic work",
+          "en": "literature review",
+          "pl": "przegląd literatury",
+          "example": "The literature review comes before the methodology chapter.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-066",
+          "category": "Degrees & academic work",
+          "en": "abstract",
+          "pl": "streszczenie naukowe",
+          "example": "The abstract describes the aim of the study.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-067",
+          "category": "Degrees & academic work",
+          "en": "reference list",
+          "pl": "wykaz źródeł",
+          "example": "Check the reference list before submitting your paper.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-068",
+          "category": "Degrees & academic work",
+          "en": "plagiarism",
+          "pl": "plagiat",
+          "example": "The university explains why plagiarism is unacceptable.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-069",
+          "category": "Degrees & academic work",
+          "en": "thesis defence",
+          "pl": "obrona pracy dyplomowej",
+          "example": "Her thesis defence is scheduled for June.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u1-070",
+          "category": "Degrees & academic work",
+          "en": "Master of Engineering",
+          "pl": "magister inżynier",
+          "example": "The document lists Master of Engineering as an English degree description.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": [],
+          "note": "Nazwy stopni akademickich nie zawsze są ścisłymi odpowiednikami w różnych systemach edukacji.",
+          "variantsEn": [
+            "MEng",
+            "M.Eng."
+          ]
+        },
+        {
+          "id": "u1-071",
+          "category": "Degrees & academic work",
+          "en": "graduation ceremony",
+          "pl": "uroczystość ukończenia studiów",
+          "example": "The graduation ceremony takes place in July.",
+          "essential": false,
+          "source": "Part 1, Chapter 1 (thematic reference)",
+          "variants": []
+        }
       ]
     },
     {
-      "id": "psp-023",
-      "category": "Ranks & Personnel",
-      "en": "professional firefighter",
-      "pl": "strażak zawodowy",
-      "example": "Her sister is a professional firefighter.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-024",
-      "category": "Ranks & Personnel",
-      "en": "volunteer firefighter",
-      "pl": "strażak ochotnik",
-      "example": "A volunteer firefighter joins the exercise.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-025",
-      "category": "Ranks & Personnel",
-      "en": "crew",
-      "pl": "załoga",
-      "example": "The crew is ready for training.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": [
-        "załoga",
-        "zastęp"
+      "id": "2",
+      "title": "Fire and Rescue",
+      "description": "Fire behaviour, extinguishing media, equipment and incident vocabulary.",
+      "icon": "fire",
+      "source": "Fire University, Part 1, Chapter 2, printed pp. 15–23 (thematic reference)",
+      "terms": [
+        {
+          "id": "u2-001",
+          "category": "Fire behaviour",
+          "en": "combustion",
+          "pl": "spalanie",
+          "example": "The lesson explains combustion using a diagram.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-002",
+          "category": "Fire behaviour",
+          "en": "fire triangle",
+          "pl": "trójkąt spalania",
+          "example": "The fire triangle appears on the first slide.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-003",
+          "category": "Fire behaviour",
+          "en": "ignition",
+          "pl": "zapłon",
+          "example": "The experiment records the moment of ignition.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-004",
+          "category": "Fire behaviour",
+          "en": "source of ignition",
+          "pl": "źródło zapłonu",
+          "example": "The report identifies a possible source of ignition.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-005",
+          "category": "Fire behaviour",
+          "en": "fuel",
+          "pl": "paliwo",
+          "example": "The container holds fuel for the training exercise.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-006",
+          "category": "Fire behaviour",
+          "en": "oxygen",
+          "pl": "tlen",
+          "example": "The diagram shows oxygen as one element of combustion.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-007",
+          "category": "Fire behaviour",
+          "en": "heat",
+          "pl": "ciepło",
+          "example": "The sensor detects heat near the ceiling.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-008",
+          "category": "Fire behaviour",
+          "en": "flammable",
+          "pl": "łatwopalny",
+          "example": "The cabinet has a flammable liquid warning label.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-009",
+          "category": "Fire behaviour",
+          "en": "flame",
+          "pl": "płomień",
+          "example": "A flame is visible in the photograph.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-010",
+          "category": "Fire behaviour",
+          "en": "smoke",
+          "pl": "dym",
+          "example": "The camera records smoke above the building.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-011",
+          "category": "Fire behaviour",
+          "en": "spread",
+          "pl": "rozprzestrzeniać się",
+          "example": "Smoke can spread through an open doorway.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-012",
+          "category": "Fire behaviour",
+          "en": "break out",
+          "pl": "wybuchnąć (o pożarze)",
+          "example": "A fire can break out in an empty building.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-013",
+          "category": "Fire behaviour",
+          "en": "spark",
+          "pl": "iskra",
+          "example": "A spark appears during the demonstration.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-014",
+          "category": "Fire behaviour",
+          "en": "blaze",
+          "pl": "duży pożar",
+          "example": "The local news describes a blaze at a warehouse.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-015",
+          "category": "Fire behaviour",
+          "en": "static electricity",
+          "pl": "elektryczność statyczna",
+          "example": "The lecture discusses static electricity as a potential ignition hazard.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-016",
+          "category": "Fire behaviour",
+          "en": "faulty wiring",
+          "pl": "wadliwa instalacja elektryczna",
+          "example": "The investigator examines faulty wiring.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-017",
+          "category": "Fire behaviour",
+          "en": "hot spot",
+          "pl": "miejsce o podwyższonej temperaturze",
+          "example": "The thermal image shows a hot spot near the wall.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-018",
+          "category": "Fire behaviour",
+          "en": "ventilation shaft",
+          "pl": "szyb wentylacyjny",
+          "example": "The building plan includes a ventilation shaft.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-019",
+          "category": "Extinguishing media",
+          "en": "extinguish",
+          "pl": "ugasić",
+          "example": "The trainees learn the verb extinguish in their English class.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-020",
+          "category": "Extinguishing media",
+          "en": "fire extinguisher",
+          "pl": "gaśnica",
+          "example": "A fire extinguisher is mounted beside the exit.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-021",
+          "category": "Extinguishing media",
+          "en": "foam",
+          "pl": "piana gaśnicza",
+          "example": "The class compares foam with other extinguishing media.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-022",
+          "category": "Extinguishing media",
+          "en": "dry powder",
+          "pl": "proszek gaśniczy",
+          "example": "The label identifies dry powder as the extinguishing agent.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-023",
+          "category": "Extinguishing media",
+          "en": "carbon dioxide",
+          "pl": "dwutlenek węgla",
+          "example": "The cylinder contains carbon dioxide.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-024",
+          "category": "Extinguishing media",
+          "en": "fire blanket",
+          "pl": "koc gaśniczy",
+          "example": "The inspection checklist includes a fire blanket.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-025",
+          "category": "Extinguishing media",
+          "en": "extinguishing agent",
+          "pl": "środek gaśniczy",
+          "example": "The label states which extinguishing agent is inside.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-026",
+          "category": "Extinguishing media",
+          "en": "water supply",
+          "pl": "zaopatrzenie wodne",
+          "example": "The exercise report describes the water supply.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-027",
+          "category": "Equipment & protection",
+          "en": "fire engine",
+          "pl": "samochód pożarniczy",
+          "example": "A fire engine is parked outside the station.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "fire appliance",
+            "appliance"
+          ]
+        },
+        {
+          "id": "u2-028",
+          "category": "Equipment & protection",
+          "en": "fire crew",
+          "pl": "zastęp strażacki",
+          "example": "The fire crew attends a training session.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-029",
+          "category": "Equipment & protection",
+          "en": "breathing apparatus",
+          "pl": "aparat oddechowy",
+          "example": "Each trainee learns the English name breathing apparatus.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "BA"
+          ]
+        },
+        {
+          "id": "u2-030",
+          "category": "Equipment & protection",
+          "en": "helmet",
+          "pl": "hełm",
+          "example": "The helmet has a removable visor.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-031",
+          "category": "Equipment & protection",
+          "en": "protective gloves",
+          "pl": "rękawice ochronne",
+          "example": "The locker contains protective gloves in several sizes.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-032",
+          "category": "Equipment & protection",
+          "en": "fire hose",
+          "pl": "wąż gaśniczy",
+          "example": "A fire hose lies on the training ground.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-033",
+          "category": "Equipment & protection",
+          "en": "hose line",
+          "pl": "linia gaśnicza",
+          "example": "The photograph shows a hose line beside the appliance.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-034",
+          "category": "Equipment & protection",
+          "en": "hydrant",
+          "pl": "hydrant",
+          "example": "The site plan indicates a hydrant near the gate.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-035",
+          "category": "Equipment & protection",
+          "en": "pump",
+          "pl": "pompa",
+          "example": "The technician checks the pump during maintenance.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-036",
+          "category": "Equipment & protection",
+          "en": "ladder",
+          "pl": "drabina",
+          "example": "The inventory includes a ladder.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-037",
+          "category": "Equipment & protection",
+          "en": "thermal imaging camera",
+          "pl": "kamera termowizyjna",
+          "example": "The team inspects a thermal imaging camera before training.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-038",
+          "category": "Equipment & protection",
+          "en": "protective clothing",
+          "pl": "odzież ochronna",
+          "example": "The equipment list includes protective clothing.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-039",
+          "category": "Equipment & protection",
+          "en": "visor",
+          "pl": "osłona twarzy / wizjer",
+          "example": "The visor is part of the helmet.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": [
+            "osłona twarzy",
+            "wizjer"
+          ]
+        },
+        {
+          "id": "u2-040",
+          "category": "Equipment & protection",
+          "en": "fire boots",
+          "pl": "buty strażackie",
+          "example": "The cadets store their fire boots in lockers.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-041",
+          "category": "Equipment & protection",
+          "en": "overtrousers",
+          "pl": "spodnie ochronne zakładane na odzież",
+          "example": "The instructor displays the overtrousers.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-042",
+          "category": "Equipment & protection",
+          "en": "fire hook",
+          "pl": "bosak",
+          "example": "The vehicle inventory lists a fire hook.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-043",
+          "category": "Equipment & protection",
+          "en": "torch",
+          "pl": "latarka",
+          "example": "The firefighter checks the torch.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-044",
+          "category": "Equipment & protection",
+          "en": "axe",
+          "pl": "siekiera",
+          "example": "An axe is visible in the equipment photograph.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-045",
+          "category": "Incident vocabulary",
+          "en": "arrive on scene",
+          "pl": "przybyć na miejsce zdarzenia",
+          "example": "The first crew will arrive on scene shortly.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-046",
+          "category": "Incident vocabulary",
+          "en": "raise the alarm",
+          "pl": "wszcząć alarm",
+          "example": "The witness tries to raise the alarm.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-047",
+          "category": "Incident vocabulary",
+          "en": "escape route",
+          "pl": "droga ewakuacyjna",
+          "example": "The diagram shows an escape route on each floor.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-048",
+          "category": "Incident vocabulary",
+          "en": "casualty",
+          "pl": "osoba poszkodowana",
+          "example": "The exercise involves a simulated casualty.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-049",
+          "category": "Incident vocabulary",
+          "en": "smoke inhalation",
+          "pl": "wdychanie dymu",
+          "example": "The case report mentions smoke inhalation.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-050",
+          "category": "Incident vocabulary",
+          "en": "rescue",
+          "pl": "ratować",
+          "example": "The scenario asks students to describe how crews rescue people.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-051",
+          "category": "Incident vocabulary",
+          "en": "injury",
+          "pl": "obrażenie / uraz",
+          "example": "The report records a minor injury.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": [
+            "obrażenie",
+            "uraz"
+          ]
+        },
+        {
+          "id": "u2-052",
+          "category": "Incident vocabulary",
+          "en": "evacuate",
+          "pl": "ewakuować",
+          "example": "The exercise uses the verb evacuate.",
+          "essential": true,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-053",
+          "category": "Incident vocabulary",
+          "en": "burn",
+          "pl": "oparzenie",
+          "example": "The case study describes a burn to the arm.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-054",
+          "category": "Incident vocabulary",
+          "en": "block of flats",
+          "pl": "blok mieszkalny",
+          "example": "The incident takes place in a block of flats.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u2-055",
+          "category": "Incident vocabulary",
+          "en": "fire alarm",
+          "pl": "alarm pożarowy",
+          "example": "The fire alarm is tested every month in the scenario.",
+          "essential": false,
+          "source": "Part 1, Chapter 2 (thematic reference)",
+          "variants": []
+        }
       ]
     },
     {
-      "id": "psp-026",
-      "category": "Ranks & Personnel",
-      "en": "non-commissioned officer",
-      "pl": "podoficer",
-      "example": "A non-commissioned officer leads the lesson.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-027",
-      "category": "Ranks & Personnel",
-      "en": "warrant officer",
-      "pl": "aspirant",
-      "example": "The warrant officer checks the list.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-028",
-      "category": "Ranks & Personnel",
-      "en": "officer corps",
-      "pl": "korpus oficerski",
-      "example": "The lecture covers the officer corps.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-029",
-      "category": "Education & Training",
-      "en": "Fire University",
-      "pl": "Akademia Pożarnicza",
-      "example": "They study at the Fire University.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-030",
-      "category": "Education & Training",
-      "en": "regional training centre",
-      "pl": "regionalny ośrodek szkolenia",
-      "example": "The regional training centre offers courses.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-031",
-      "category": "Education & Training",
-      "en": "specialist course",
-      "pl": "kurs specjalistyczny",
-      "example": "She is attending a specialist course.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-032",
-      "category": "Education & Training",
-      "en": "professional development",
-      "pl": "doskonalenie zawodowe",
-      "example": "Professional development takes time.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-033",
-      "category": "Education & Training",
-      "en": "basic training",
-      "pl": "szkolenie podstawowe",
-      "example": "The recruits begin basic training.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-034",
-      "category": "Education & Training",
-      "en": "Warrant Officers School",
-      "pl": "Szkoła Aspirantów PSP",
-      "example": "He studies at a Warrant Officers School.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-035",
-      "category": "Education & Training",
-      "en": "Non-Commissioned Officers School",
-      "pl": "Szkoła Podoficerska PSP",
-      "example": "The Non-Commissioned Officers School welcomes new trainees.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-036",
-      "category": "National Rescue and Firefighting System",
-      "en": "National Rescue and Firefighting System",
-      "pl": "Krajowy System Ratowniczo-Gaśniczy",
-      "example": "The students learn about the National Rescue and Firefighting System.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-037",
-      "category": "National Rescue and Firefighting System",
-      "en": "operational readiness",
-      "pl": "gotowość operacyjna",
-      "example": "The exercise tests operational readiness.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-038",
-      "category": "National Rescue and Firefighting System",
-      "en": "reinforcements",
-      "pl": "siły wsparcia",
-      "example": "The scenario includes reinforcements from another district.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": [
-        "posiłki",
-        "siły wsparcia"
+      "id": "3",
+      "title": "The Firefighter’s Job",
+      "description": "Operational duties, training, fire prevention and service models.",
+      "icon": "shield",
+      "source": "Fire University, Part 1, Chapter 3, printed pp. 25–34 (thematic reference)",
+      "terms": [
+        {
+          "id": "u3-001",
+          "category": "Operational duties",
+          "en": "respond to an emergency",
+          "pl": "reagować na zdarzenie nagłe",
+          "example": "The team must be ready to respond to an emergency.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-002",
+          "category": "Operational duties",
+          "en": "assess the situation",
+          "pl": "ocenić sytuację",
+          "example": "The exercise asks the officer to assess the situation.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-003",
+          "category": "Operational duties",
+          "en": "course of action",
+          "pl": "sposób działania",
+          "example": "The commander explains the proposed course of action.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-004",
+          "category": "Operational duties",
+          "en": "rescue trapped people",
+          "pl": "ratować uwięzione osoby",
+          "example": "The scenario involves a team trained to rescue trapped people.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-005",
+          "category": "Operational duties",
+          "en": "technical rescue",
+          "pl": "ratownictwo techniczne",
+          "example": "The course includes technical rescue.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-006",
+          "category": "Operational duties",
+          "en": "road traffic collision",
+          "pl": "wypadek drogowy / kolizja drogowa",
+          "example": "The case study describes a road traffic collision.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": [
+            "wypadek drogowy",
+            "kolizja drogowa"
+          ],
+          "variantsEn": [
+            "RTC"
+          ]
+        },
+        {
+          "id": "u3-007",
+          "category": "Operational duties",
+          "en": "building collapse",
+          "pl": "zawalenie się budynku",
+          "example": "The simulation represents a building collapse.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-008",
+          "category": "Operational duties",
+          "en": "chemical spill",
+          "pl": "wyciek substancji chemicznej",
+          "example": "The report describes a chemical spill in a warehouse.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-009",
+          "category": "Operational duties",
+          "en": "hazardous material",
+          "pl": "materiał niebezpieczny",
+          "example": "The container is marked as a hazardous material.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-010",
+          "category": "Operational duties",
+          "en": "flooding",
+          "pl": "zalanie / powódź",
+          "example": "Heavy rain causes flooding in the exercise scenario.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": [
+            "zalanie",
+            "powódź"
+          ]
+        },
+        {
+          "id": "u3-011",
+          "category": "Operational duties",
+          "en": "animal rescue",
+          "pl": "ratowanie zwierząt",
+          "example": "Animal rescue is one topic in the lecture.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-012",
+          "category": "Operational duties",
+          "en": "first aid",
+          "pl": "pierwsza pomoc",
+          "example": "The cadets practise first aid in class.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-013",
+          "category": "Operational duties",
+          "en": "casualty handling",
+          "pl": "postępowanie z poszkodowanymi",
+          "example": "The training timetable includes casualty handling.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-014",
+          "category": "Operational duties",
+          "en": "incident report",
+          "pl": "raport ze zdarzenia",
+          "example": "The officer completes an incident report.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-015",
+          "category": "Operational duties",
+          "en": "medical emergency",
+          "pl": "nagłe zdarzenie medyczne",
+          "example": "The simulation includes a medical emergency.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-016",
+          "category": "Operational duties",
+          "en": "clean-up",
+          "pl": "sprzątanie po zdarzeniu",
+          "example": "The report also mentions the clean-up.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-017",
+          "category": "Operational duties",
+          "en": "search-and-rescue techniques",
+          "pl": "techniki poszukiwawczo-ratownicze",
+          "example": "The lecture introduces search-and-rescue techniques.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-018",
+          "category": "Training & equipment",
+          "en": "drill",
+          "pl": "ćwiczenie szkoleniowe",
+          "example": "The crew takes part in a drill every week.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-019",
+          "category": "Training & equipment",
+          "en": "maintain equipment",
+          "pl": "utrzymywać sprzęt w sprawności",
+          "example": "The firefighters learn to maintain equipment.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-020",
+          "category": "Training & equipment",
+          "en": "inspect",
+          "pl": "kontrolować / dokonywać przeglądu",
+          "example": "The officer will inspect the equipment tomorrow.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": [
+            "kontrolować",
+            "dokonywać przeglądu"
+          ]
+        },
+        {
+          "id": "u3-021",
+          "category": "Training & equipment",
+          "en": "maintenance",
+          "pl": "konserwacja",
+          "example": "The vehicle is unavailable during maintenance.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-022",
+          "category": "Training & equipment",
+          "en": "operate equipment",
+          "pl": "obsługiwać sprzęt",
+          "example": "Cadets learn to operate equipment during training.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-023",
+          "category": "Training & equipment",
+          "en": "physical fitness",
+          "pl": "sprawność fizyczna",
+          "example": "The programme places emphasis on physical fitness.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-024",
+          "category": "Training & equipment",
+          "en": "decision-making under pressure",
+          "pl": "podejmowanie decyzji pod presją",
+          "example": "The workshop focuses on decision-making under pressure.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-025",
+          "category": "Training & equipment",
+          "en": "hydraulic rescue tools",
+          "pl": "hydrauliczne narzędzia ratownicze",
+          "example": "The instructor shows hydraulic rescue tools in the workshop.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-026",
+          "category": "Training & equipment",
+          "en": "simulated scenario",
+          "pl": "symulowany scenariusz",
+          "example": "The group discusses a simulated scenario.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-027",
+          "category": "Training & equipment",
+          "en": "tabletop exercise",
+          "pl": "ćwiczenie sztabowe",
+          "example": "The officers attend a tabletop exercise.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-028",
+          "category": "Training & equipment",
+          "en": "cardiac monitoring",
+          "pl": "monitorowanie pracy serca",
+          "example": "The medical lecture introduces cardiac monitoring.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-029",
+          "category": "Training & equipment",
+          "en": "operational",
+          "pl": "operacyjny",
+          "example": "The report describes operational duties.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-030",
+          "category": "Training & equipment",
+          "en": "inspection",
+          "pl": "kontrola / przegląd",
+          "example": "The inspection is planned for Friday.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": [
+            "kontrola",
+            "przegląd"
+          ]
+        },
+        {
+          "id": "u3-031",
+          "category": "Training & equipment",
+          "en": "unforeseen circumstances",
+          "pl": "nieprzewidziane okoliczności",
+          "example": "The scenario includes unforeseen circumstances.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-032",
+          "category": "Prevention & service models",
+          "en": "fire prevention",
+          "pl": "zapobieganie pożarom",
+          "example": "The station runs a fire prevention campaign.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-033",
+          "category": "Prevention & service models",
+          "en": "promote fire safety",
+          "pl": "propagować bezpieczeństwo pożarowe",
+          "example": "The school invites firefighters to promote fire safety.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-034",
+          "category": "Prevention & service models",
+          "en": "community education",
+          "pl": "edukacja społeczna",
+          "example": "Community education is part of the service's work.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-035",
+          "category": "Prevention & service models",
+          "en": "smoke alarm",
+          "pl": "czujka dymu",
+          "example": "The leaflet describes a smoke alarm.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "smoke detector"
+          ]
+        },
+        {
+          "id": "u3-036",
+          "category": "Prevention & service models",
+          "en": "proactive risk reduction",
+          "pl": "zapobiegawcze ograniczanie ryzyka",
+          "example": "The presentation focuses on proactive risk reduction.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-037",
+          "category": "Prevention & service models",
+          "en": "report to the station",
+          "pl": "stawić się w jednostce",
+          "example": "The trainees must report to the station at eight.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-038",
+          "category": "Prevention & service models",
+          "en": "retained firefighter",
+          "pl": "strażak w systemie służby na wezwanie",
+          "example": "A retained firefighter explains the British system in the interview.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-039",
+          "category": "Prevention & service models",
+          "en": "on-call firefighter",
+          "pl": "strażak dyżurujący na wezwanie",
+          "example": "An on-call firefighter speaks to the class.",
+          "essential": true,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-040",
+          "category": "Prevention & service models",
+          "en": "turnout area",
+          "pl": "rejon operacyjny jednostki",
+          "example": "The map shows the turnout area.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-041",
+          "category": "Prevention & service models",
+          "en": "retainer fee",
+          "pl": "wynagrodzenie za gotowość",
+          "example": "The discussion compares a retainer fee with an hourly wage.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "retaining fee"
+          ]
+        },
+        {
+          "id": "u3-042",
+          "category": "Prevention & service models",
+          "en": "fire safety standards",
+          "pl": "normy bezpieczeństwa pożarowego",
+          "example": "The seminar covers fire safety standards.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-043",
+          "category": "Prevention & service models",
+          "en": "enforcement",
+          "pl": "egzekwowanie przepisów",
+          "example": "The lecture discusses enforcement of safety regulations.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-044",
+          "category": "Prevention & service models",
+          "en": "safeguard",
+          "pl": "chronić",
+          "example": "The measures aim to safeguard people and property.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u3-045",
+          "category": "Prevention & service models",
+          "en": "paramedic",
+          "pl": "ratownik medyczny",
+          "example": "A paramedic takes part in the training scenario.",
+          "essential": false,
+          "source": "Part 1, Chapter 3 (thematic reference)",
+          "variants": []
+        }
       ]
     },
     {
-      "id": "psp-039",
-      "category": "National Rescue and Firefighting System",
-      "en": "specialist rescue group",
-      "pl": "specjalistyczna grupa ratownicza",
-      "example": "A specialist rescue group takes part in the drill.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-040",
-      "category": "National Rescue and Firefighting System",
-      "en": "technical rescue",
-      "pl": "ratownictwo techniczne",
-      "example": "The course includes technical rescue.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-041",
-      "category": "National Rescue and Firefighting System",
-      "en": "water rescue",
-      "pl": "ratownictwo wodne",
-      "example": "Water rescue requires specialist training.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-042",
-      "category": "National Rescue and Firefighting System",
-      "en": "rope rescue",
-      "pl": "ratownictwo wysokościowe",
-      "example": "The trainees practise rope rescue.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-043",
-      "category": "National Rescue and Firefighting System",
-      "en": "hazardous materials",
-      "pl": "materiały niebezpieczne",
-      "example": "The lesson covers hazardous materials.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-044",
-      "category": "National Rescue and Firefighting System",
-      "en": "urban search and rescue",
-      "pl": "poszukiwanie i ratownictwo w terenie zurbanizowanym",
-      "example": "The team trains in urban search and rescue.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-045",
-      "category": "National Rescue and Firefighting System",
-      "en": "fire suppression",
-      "pl": "gaszenie pożarów",
-      "example": "The module introduces fire suppression.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-046",
-      "category": "National Rescue and Firefighting System",
-      "en": "state funding",
-      "pl": "finansowanie państwowe",
-      "example": "The presentation discusses state funding.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-047",
-      "category": "National Rescue and Firefighting System",
-      "en": "readiness standards",
-      "pl": "standardy gotowości",
-      "example": "The report describes readiness standards.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-048",
-      "category": "Operational Language",
-      "en": "assume command",
-      "pl": "przejąć dowodzenie",
-      "example": "In the simulation, a new officer assumes command.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": [
-        "objąć dowodzenie"
-      ],
-      "note": "Assume oznacza tutaj przejąć, a nie zakładać."
-    },
-    {
-      "id": "psp-049",
-      "category": "Operational Language",
-      "en": "hand over command",
-      "pl": "przekazać dowodzenie",
-      "example": "The scenario requires the officer to hand over command.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-050",
-      "category": "Operational Language",
-      "en": "mobilise resources",
-      "pl": "zmobilizować siły i środki",
-      "example": "The exercise tests the ability to mobilise resources.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-051",
-      "category": "Operational Language",
-      "en": "be subordinate to",
-      "pl": "podlegać",
-      "example": "The chart shows which units are subordinate to the headquarters.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-052",
-      "category": "Operational Language",
-      "en": "be incorporated into",
-      "pl": "zostać włączonym do",
-      "example": "The case study describes a unit incorporated into the system.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-053",
-      "category": "Operational Language",
-      "en": "be promoted to",
-      "pl": "awansować na",
-      "example": "She hopes to be promoted to a higher rank.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-054",
-      "category": "Operational Language",
-      "en": "appoint",
-      "pl": "powołać na stanowisko",
-      "example": "The organisation plans to appoint a new director.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-055",
-      "category": "Operational Language",
-      "en": "dispatch",
-      "pl": "dysponować",
-      "example": "The simulation shows how teams are dispatched.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-056",
-      "category": "Operational Language",
-      "en": "co-ordinate resources",
-      "pl": "koordynować siły i środki",
-      "example": "The exercise teaches students to co-ordinate resources.",
-      "essential": true,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": [],
-      "variantsEn": [
-        "coordinate resources"
+      "id": "4",
+      "title": "The Structure of the State Fire Service in Poland",
+      "description": "PSP, KSRG, organisation, command and rescue co-operation.",
+      "icon": "network",
+      "source": "Fire University, Part 1, Chapter 4, printed pp. 35–44 (thematic reference)",
+      "terms": [
+        {
+          "id": "psp-001",
+          "category": "Organisation & Institutions",
+          "en": "State Fire Service",
+          "pl": "Państwowa Straż Pożarna",
+          "example": "The State Fire Service employs professional firefighters.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "PSP"
+          ]
+        },
+        {
+          "id": "psp-002",
+          "category": "Organisation & Institutions",
+          "en": "Volunteer Fire Service",
+          "pl": "Ochotnicza Straż Pożarna",
+          "example": "The Volunteer Fire Service supports local communities.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "OSP"
+          ]
+        },
+        {
+          "id": "psp-003",
+          "category": "Organisation & Institutions",
+          "en": "National Headquarters",
+          "pl": "Komenda Główna PSP",
+          "example": "The document comes from National Headquarters.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Robocza angielska nazwa stosowana dydaktycznie; do weryfikacji instytucjonalnej przed zaliczeniem."
+        },
+        {
+          "id": "psp-004",
+          "category": "Organisation & Institutions",
+          "en": "Provincial Headquarters",
+          "pl": "Komenda Wojewódzka PSP",
+          "example": "She works at Provincial Headquarters.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Robocza angielska nazwa stosowana dydaktycznie; do weryfikacji instytucjonalnej przed zaliczeniem."
+        },
+        {
+          "id": "psp-005",
+          "category": "Organisation & Institutions",
+          "en": "District Headquarters",
+          "pl": "Komenda Powiatowa PSP",
+          "example": "The report goes to District Headquarters.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Robocza angielska nazwa stosowana dydaktycznie; do weryfikacji instytucjonalnej przed zaliczeniem."
+        },
+        {
+          "id": "psp-006",
+          "category": "Organisation & Institutions",
+          "en": "Municipal Headquarters",
+          "pl": "Komenda Miejska PSP",
+          "example": "He visits Municipal Headquarters on Monday.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Robocza angielska nazwa stosowana dydaktycznie; do weryfikacji instytucjonalnej przed zaliczeniem."
+        },
+        {
+          "id": "psp-007",
+          "category": "Organisation & Institutions",
+          "en": "Fire and Rescue Unit",
+          "pl": "Jednostka Ratowniczo-Gaśnicza",
+          "example": "Our Fire and Rescue Unit has a training room.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-008",
+          "category": "Organisation & Institutions",
+          "en": "Ministry of the Interior and Administration",
+          "pl": "Ministerstwo Spraw Wewnętrznych i Administracji",
+          "example": "The Ministry of the Interior and Administration publishes information online.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-009",
+          "category": "Organisation & Institutions",
+          "en": "voivodeship",
+          "pl": "województwo",
+          "example": "The exercise involves units from one voivodeship.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-010",
+          "category": "Organisation & Institutions",
+          "en": "district",
+          "pl": "powiat",
+          "example": "Several stations operate in this district.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-011",
+          "category": "Command & Hierarchy",
+          "en": "commandant",
+          "pl": "komendant",
+          "example": "The commandant attends a meeting.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Komendant kieruje jednostką organizacyjną; commander to dowódca."
+        },
+        {
+          "id": "psp-012",
+          "category": "Command & Hierarchy",
+          "en": "commander",
+          "pl": "dowódca",
+          "example": "The commander briefs the crew.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-013",
+          "category": "Command & Hierarchy",
+          "en": "Chief Commandant",
+          "pl": "Komendant Główny PSP",
+          "example": "The Chief Commandant visits the university.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Robocza angielska nazwa stosowana dydaktycznie; do weryfikacji instytucjonalnej przed zaliczeniem."
+        },
+        {
+          "id": "psp-014",
+          "category": "Command & Hierarchy",
+          "en": "Provincial Commandant",
+          "pl": "Komendant Wojewódzki PSP",
+          "example": "The Provincial Commandant meets the trainees.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Robocza angielska nazwa stosowana dydaktycznie; do weryfikacji instytucjonalnej przed zaliczeniem."
+        },
+        {
+          "id": "psp-015",
+          "category": "Command & Hierarchy",
+          "en": "shift commander",
+          "pl": "dowódca zmiany",
+          "example": "The shift commander checks the roster.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-016",
+          "category": "Command & Hierarchy",
+          "en": "officer in charge",
+          "pl": "osoba dowodząca",
+          "example": "The officer in charge speaks to the team.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-017",
+          "category": "Command & Hierarchy",
+          "en": "chain of command",
+          "pl": "łańcuch dowodzenia",
+          "example": "The trainees study the chain of command.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-018",
+          "category": "Command & Hierarchy",
+          "en": "command post",
+          "pl": "stanowisko kierowania",
+          "example": "The command post receives a message.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-019",
+          "category": "Command & Hierarchy",
+          "en": "dispatch centre",
+          "pl": "centrum dysponowania",
+          "example": "The dispatch centre receives calls.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-020",
+          "category": "Command & Hierarchy",
+          "en": "command structure",
+          "pl": "struktura dowodzenia",
+          "example": "The diagram shows the command structure.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-021",
+          "category": "Ranks & Personnel",
+          "en": "rank",
+          "pl": "stopień służbowy",
+          "example": "His uniform indicates his rank.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-022",
+          "category": "Ranks & Personnel",
+          "en": "insignia",
+          "pl": "dystynkcje",
+          "example": "The cadets recognise the insignia.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [
+            "oznaki stopnia"
+          ]
+        },
+        {
+          "id": "psp-023",
+          "category": "Ranks & Personnel",
+          "en": "professional firefighter",
+          "pl": "strażak zawodowy",
+          "example": "Her sister is a professional firefighter.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-024",
+          "category": "Ranks & Personnel",
+          "en": "volunteer firefighter",
+          "pl": "strażak ochotnik",
+          "example": "A volunteer firefighter joins the exercise.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-025",
+          "category": "Ranks & Personnel",
+          "en": "crew",
+          "pl": "załoga",
+          "example": "The crew is ready for training.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [
+            "załoga",
+            "zastęp"
+          ]
+        },
+        {
+          "id": "psp-026",
+          "category": "Ranks & Personnel",
+          "en": "non-commissioned officer",
+          "pl": "podoficer",
+          "example": "A non-commissioned officer leads the lesson.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-027",
+          "category": "Ranks & Personnel",
+          "en": "warrant officer",
+          "pl": "aspirant",
+          "example": "The warrant officer checks the list.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie dla stopnia aspiranta; nie oznacza formalnej równoważności ze stopniem brytyjskim."
+        },
+        {
+          "id": "psp-028",
+          "category": "Ranks & Personnel",
+          "en": "officer corps",
+          "pl": "korpus oficerski",
+          "example": "The lecture covers the officer corps.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-029",
+          "category": "Education & Training",
+          "en": "Fire University",
+          "pl": "Akademia Pożarnicza",
+          "example": "They study at the Fire University.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "the Fire University"
+          ]
+        },
+        {
+          "id": "psp-030",
+          "category": "Education & Training",
+          "en": "regional training centre",
+          "pl": "regionalny ośrodek szkolenia",
+          "example": "The regional training centre offers courses.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-031",
+          "category": "Education & Training",
+          "en": "specialist course",
+          "pl": "kurs specjalistyczny",
+          "example": "She is attending a specialist course.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-032",
+          "category": "Education & Training",
+          "en": "professional development",
+          "pl": "doskonalenie zawodowe",
+          "example": "Professional development takes time.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-033",
+          "category": "Education & Training",
+          "en": "basic training",
+          "pl": "szkolenie podstawowe",
+          "example": "The recruits begin basic training.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-034",
+          "category": "Education & Training",
+          "en": "Warrant Officers School",
+          "pl": "Szkoła Aspirantów PSP",
+          "example": "He studies at a Warrant Officers School.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Robocza angielska nazwa stosowana dydaktycznie; do weryfikacji instytucjonalnej przed zaliczeniem."
+        },
+        {
+          "id": "psp-035",
+          "category": "Education & Training",
+          "en": "Non-Commissioned Officers School",
+          "pl": "Szkoła Podoficerska PSP",
+          "example": "The Non-Commissioned Officers School welcomes new trainees.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Robocza angielska nazwa stosowana dydaktycznie; do weryfikacji instytucjonalnej przed zaliczeniem."
+        },
+        {
+          "id": "psp-036",
+          "category": "National Rescue and Firefighting System",
+          "en": "National Rescue and Firefighting System",
+          "pl": "Krajowy System Ratowniczo-Gaśniczy",
+          "example": "The students learn about the National Rescue and Firefighting System.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Robocza angielska nazwa stosowana dydaktycznie; do weryfikacji instytucjonalnej przed zaliczeniem.",
+          "variantsEn": [
+            "KSRG"
+          ]
+        },
+        {
+          "id": "psp-037",
+          "category": "National Rescue and Firefighting System",
+          "en": "operational readiness",
+          "pl": "gotowość operacyjna",
+          "example": "The exercise tests operational readiness.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-038",
+          "category": "National Rescue and Firefighting System",
+          "en": "reinforcements",
+          "pl": "siły wsparcia",
+          "example": "The scenario includes reinforcements from another district.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [
+            "posiłki",
+            "siły wsparcia"
+          ]
+        },
+        {
+          "id": "psp-039",
+          "category": "National Rescue and Firefighting System",
+          "en": "specialist rescue group",
+          "pl": "specjalistyczna grupa ratownicza",
+          "example": "A specialist rescue group takes part in the drill.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-040",
+          "category": "National Rescue and Firefighting System",
+          "en": "technical rescue",
+          "pl": "ratownictwo techniczne",
+          "example": "The course includes technical rescue.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-041",
+          "category": "National Rescue and Firefighting System",
+          "en": "water rescue",
+          "pl": "ratownictwo wodne",
+          "example": "Water rescue requires specialist training.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-042",
+          "category": "National Rescue and Firefighting System",
+          "en": "rope rescue",
+          "pl": "ratownictwo wysokościowe",
+          "example": "The trainees practise rope rescue.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-043",
+          "category": "National Rescue and Firefighting System",
+          "en": "hazardous materials",
+          "pl": "materiały niebezpieczne",
+          "example": "The lesson covers hazardous materials.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-044",
+          "category": "National Rescue and Firefighting System",
+          "en": "urban search and rescue",
+          "pl": "poszukiwanie i ratownictwo w terenie zurbanizowanym",
+          "example": "The team trains in urban search and rescue.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-045",
+          "category": "National Rescue and Firefighting System",
+          "en": "fire suppression",
+          "pl": "gaszenie pożarów",
+          "example": "The module introduces fire suppression.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-046",
+          "category": "National Rescue and Firefighting System",
+          "en": "state funding",
+          "pl": "finansowanie państwowe",
+          "example": "The presentation discusses state funding.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-047",
+          "category": "National Rescue and Firefighting System",
+          "en": "readiness standards",
+          "pl": "standardy gotowości",
+          "example": "The report describes readiness standards.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-048",
+          "category": "Operational Language",
+          "en": "assume command",
+          "pl": "przejąć dowodzenie",
+          "example": "The instructor asks the trainee to assume command in the simulation.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [
+            "objąć dowodzenie"
+          ],
+          "note": "Assume oznacza tutaj przejąć, a nie zakładać."
+        },
+        {
+          "id": "psp-049",
+          "category": "Operational Language",
+          "en": "hand over command",
+          "pl": "przekazać dowodzenie",
+          "example": "The scenario requires the officer to hand over command.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-050",
+          "category": "Operational Language",
+          "en": "mobilise resources",
+          "pl": "zmobilizować siły i środki",
+          "example": "The exercise tests the ability to mobilise resources.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-051",
+          "category": "Operational Language",
+          "en": "be subordinate to",
+          "pl": "podlegać",
+          "example": "A unit may be subordinate to a particular headquarters.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-052",
+          "category": "Operational Language",
+          "en": "be incorporated into",
+          "pl": "zostać włączonym do",
+          "example": "The unit must meet requirements to be incorporated into the system.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-053",
+          "category": "Operational Language",
+          "en": "be promoted to",
+          "pl": "awansować na",
+          "example": "She hopes to be promoted to a higher rank.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-054",
+          "category": "Operational Language",
+          "en": "appoint",
+          "pl": "powołać na stanowisko",
+          "example": "The organisation plans to appoint a new director.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-055",
+          "category": "Operational Language",
+          "en": "dispatch",
+          "pl": "dysponować",
+          "example": "The exercise asks the control room to dispatch a team.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-056",
+          "category": "Operational Language",
+          "en": "co-ordinate resources",
+          "pl": "koordynować siły i środki",
+          "example": "The exercise teaches students to co-ordinate resources.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "coordinate resources"
+          ]
+        },
+        {
+          "id": "psp-057",
+          "category": "Operational Language",
+          "en": "escalate an incident",
+          "pl": "przekazać zdarzenie na wyższy szczebel",
+          "example": "The tabletop exercise asks when to escalate an incident.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-058",
+          "category": "Operational Language",
+          "en": "be staffed around the clock",
+          "pl": "być obsadzonym całodobowo",
+          "example": "The exercise requires the centre to be staffed around the clock.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-059",
+          "category": "Operational Language",
+          "en": "request assistance",
+          "pl": "poprosić o wsparcie",
+          "example": "In the exercise, the team can request assistance.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-060",
+          "category": "Operational Language",
+          "en": "respond to an incident",
+          "pl": "reagować na zdarzenie",
+          "example": "The crew is ready to respond to an incident.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-061",
+          "category": "Command & organisation",
+          "en": "District Commandant",
+          "pl": "Komendant Powiatowy PSP",
+          "example": "The District Commandant attends a training meeting.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Roboczy odpowiednik angielski; nazewnictwo instytucjonalne i stopnie PSP wymagają zatwierdzenia przed użyciem na zaliczeniu."
+        },
+        {
+          "id": "psp-062",
+          "category": "Command & organisation",
+          "en": "Deputy Chief Commandant",
+          "pl": "Zastępca Komendanta Głównego PSP",
+          "example": "The Deputy Chief Commandant is mentioned in the organisational chart.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Roboczy odpowiednik angielski; nazewnictwo instytucjonalne i stopnie PSP wymagają zatwierdzenia przed użyciem na zaliczeniu."
+        },
+        {
+          "id": "psp-063",
+          "category": "Command & organisation",
+          "en": "incident commander",
+          "pl": "kierujący działaniem ratowniczym",
+          "example": "The incident commander appears in the exercise report.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-064",
+          "category": "Command & organisation",
+          "en": "operational reserve",
+          "pl": "odwód operacyjny",
+          "example": "The lecture introduces the operational reserve.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-065",
+          "category": "Command & organisation",
+          "en": "national level",
+          "pl": "poziom krajowy",
+          "example": "The diagram shows co-operation at national level.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-066",
+          "category": "Command & organisation",
+          "en": "provincial level",
+          "pl": "poziom wojewódzki",
+          "example": "The class discusses coordination at provincial level.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-067",
+          "category": "Command & organisation",
+          "en": "district level",
+          "pl": "poziom powiatowy",
+          "example": "The document describes responsibilities at district level.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-068",
+          "category": "Rank terminology",
+          "en": "Junior Captain",
+          "pl": "młodszy kapitan",
+          "example": "The glossary uses Junior Captain as an English rendering of the Polish rank.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Roboczy odpowiednik angielski; nazewnictwo instytucjonalne i stopnie PSP wymagają zatwierdzenia przed użyciem na zaliczeniu."
+        },
+        {
+          "id": "psp-069",
+          "category": "Rank terminology",
+          "en": "non-commissioned officer corps",
+          "pl": "korpus podoficerów",
+          "example": "The students compare the non-commissioned officer corps with the officer corps.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Roboczy odpowiednik angielski; nazewnictwo instytucjonalne i stopnie PSP wymagają zatwierdzenia przed użyciem na zaliczeniu."
+        },
+        {
+          "id": "psp-070",
+          "category": "Rank terminology",
+          "en": "warrant officer corps",
+          "pl": "korpus aspirantów",
+          "example": "The chart includes the warrant officer corps.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Roboczy odpowiednik angielski; nazewnictwo instytucjonalne i stopnie PSP wymagają zatwierdzenia przed użyciem na zaliczeniu."
+        },
+        {
+          "id": "psp-071",
+          "category": "Rank terminology",
+          "en": "rank structure",
+          "pl": "hierarchia stopni służbowych",
+          "example": "The lecture illustrates the rank structure.",
+          "essential": true,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Roboczy odpowiednik angielski; nazewnictwo instytucjonalne i stopnie PSP wymagają zatwierdzenia przed użyciem na zaliczeniu."
+        },
+        {
+          "id": "psp-072",
+          "category": "Training",
+          "en": "Central School of the State Fire Service",
+          "pl": "Centralna Szkoła PSP",
+          "example": "The map identifies the Central School of the State Fire Service.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": [],
+          "note": "Roboczy odpowiednik angielski; nazewnictwo instytucjonalne i stopnie PSP wymagają zatwierdzenia przed użyciem na zaliczeniu."
+        },
+        {
+          "id": "psp-073",
+          "category": "Co-operation",
+          "en": "inclusion in the system",
+          "pl": "włączenie do systemu",
+          "example": "The report discusses inclusion in the system.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-074",
+          "category": "Co-operation",
+          "en": "emergency response network",
+          "pl": "system reagowania ratowniczego",
+          "example": "The diagram illustrates an emergency response network.",
+          "essential": false,
+          "source": "Part 1, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "psp-075",
+          "category": "Rank terminology",
+          "en": "Firefighter",
+          "pl": "strażak",
+          "example": "The rank exercise includes the term Firefighter.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-076",
+          "category": "Rank terminology",
+          "en": "Senior Firefighter",
+          "pl": "starszy strażak",
+          "example": "The rank exercise includes the term Senior Firefighter.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-077",
+          "category": "Rank terminology",
+          "en": "Corporal",
+          "pl": "sekcyjny",
+          "example": "The rank exercise includes the term Corporal.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-078",
+          "category": "Rank terminology",
+          "en": "Senior Corporal",
+          "pl": "starszy sekcyjny",
+          "example": "The rank exercise includes the term Senior Corporal.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-079",
+          "category": "Rank terminology",
+          "en": "Junior Sergeant",
+          "pl": "młodszy ogniomistrz",
+          "example": "The rank exercise includes the term Junior Sergeant.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-080",
+          "category": "Rank terminology",
+          "en": "Sergeant",
+          "pl": "ogniomistrz",
+          "example": "The rank exercise includes the term Sergeant.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-081",
+          "category": "Rank terminology",
+          "en": "Senior Sergeant",
+          "pl": "starszy ogniomistrz",
+          "example": "The rank exercise includes the term Senior Sergeant.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-082",
+          "category": "Rank terminology",
+          "en": "Junior Warrant Officer",
+          "pl": "młodszy aspirant",
+          "example": "The rank exercise includes the term Junior Warrant Officer.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-083",
+          "category": "Rank terminology",
+          "en": "Senior Warrant Officer",
+          "pl": "starszy aspirant",
+          "example": "The rank exercise includes the term Senior Warrant Officer.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-084",
+          "category": "Rank terminology",
+          "en": "Senior Staff Warrant Officer",
+          "pl": "aspirant sztabowy",
+          "example": "The rank exercise includes the term Senior Staff Warrant Officer.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-085",
+          "category": "Rank terminology",
+          "en": "Captain",
+          "pl": "kapitan",
+          "example": "The rank exercise includes the term Captain.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-086",
+          "category": "Rank terminology",
+          "en": "Senior Captain",
+          "pl": "starszy kapitan",
+          "example": "The rank exercise includes the term Senior Captain.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-087",
+          "category": "Rank terminology",
+          "en": "Major",
+          "pl": "młodszy brygadier",
+          "example": "The rank exercise includes the term Major.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-088",
+          "category": "Rank terminology",
+          "en": "Lieutenant Colonel",
+          "pl": "brygadier",
+          "example": "The rank exercise includes the term Lieutenant Colonel.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-089",
+          "category": "Rank terminology",
+          "en": "Colonel",
+          "pl": "starszy brygadier",
+          "example": "The rank exercise includes the term Colonel.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-090",
+          "category": "Rank terminology",
+          "en": "Brigadier General",
+          "pl": "nadbrygadier",
+          "example": "The rank exercise includes the term Brigadier General.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        },
+        {
+          "id": "psp-091",
+          "category": "Rank terminology",
+          "en": "Major General",
+          "pl": "generał brygadier",
+          "example": "The rank exercise includes the term Major General.",
+          "essential": false,
+          "source": "Part 1, Chapter 4, pp. 38–40 (rank rendering used in source)",
+          "variants": [],
+          "note": "Odpowiednik stosowany w skrypcie; nie oznacza formalnej równoważności ze stopniem brytyjskim. Do zatwierdzenia przez prowadzącego."
+        }
       ]
     },
     {
-      "id": "psp-057",
-      "category": "Operational Language",
-      "en": "escalate an incident",
-      "pl": "przekazać zdarzenie na wyższy szczebel",
-      "example": "The tabletop exercise asks when to escalate an incident.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
+      "id": "5",
+      "title": "Volunteer Fire Services",
+      "description": "Volunteer and on-call service, mobilisation, co-operation and funding.",
+      "icon": "users",
+      "source": "Fire University, Part 1, Chapter 5, printed pp. 45–54 (thematic reference)",
+      "terms": [
+        {
+          "id": "u5-001",
+          "category": "People & service models",
+          "en": "volunteer firefighter",
+          "pl": "strażak ochotnik",
+          "example": "A volunteer firefighter visits our class.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-002",
+          "category": "People & service models",
+          "en": "career firefighter",
+          "pl": "strażak zawodowy",
+          "example": "A career firefighter describes a typical working day.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-003",
+          "category": "People & service models",
+          "en": "Volunteer Fire Service",
+          "pl": "Ochotnicza Straż Pożarna",
+          "example": "The Volunteer Fire Service is the subject of today's seminar.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "OSP"
+          ]
+        },
+        {
+          "id": "u5-004",
+          "category": "People & service models",
+          "en": "retained firefighter",
+          "pl": "strażak w systemie służby na wezwanie",
+          "example": "A retained firefighter explains how on-call work is organised.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-005",
+          "category": "People & service models",
+          "en": "on-call",
+          "pl": "w gotowości na wezwanie",
+          "example": "The interview describes staff who are on-call.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-006",
+          "category": "People & service models",
+          "en": "combination department",
+          "pl": "jednostka zawodowo-ochotnicza",
+          "example": "The students compare a combination department with a volunteer unit.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-007",
+          "category": "People & service models",
+          "en": "unit commander",
+          "pl": "dowódca jednostki",
+          "example": "The unit commander welcomes the visitors.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-008",
+          "category": "People & service models",
+          "en": "recruit",
+          "pl": "rekrut",
+          "example": "A recruit attends an introductory course.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-009",
+          "category": "People & service models",
+          "en": "rural area",
+          "pl": "obszar wiejski",
+          "example": "The station serves a rural area.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-010",
+          "category": "People & service models",
+          "en": "undergo training",
+          "pl": "przejść szkolenie",
+          "example": "New members must undergo training.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-011",
+          "category": "People & service models",
+          "en": "qualified first aid",
+          "pl": "kwalifikowana pierwsza pomoc",
+          "example": "The programme includes qualified first aid.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-012",
+          "category": "People & service models",
+          "en": "probationary period",
+          "pl": "okres próbny",
+          "example": "The handbook explains the probationary period.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-013",
+          "category": "People & service models",
+          "en": "certification",
+          "pl": "certyfikacja / potwierdzenie kwalifikacji",
+          "example": "The applicant provides evidence of certification.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": [
+            "certyfikacja",
+            "potwierdzenie kwalifikacji"
+          ]
+        },
+        {
+          "id": "u5-014",
+          "category": "People & service models",
+          "en": "qualified rescuer",
+          "pl": "ratownik posiadający wymagane kwalifikacje",
+          "example": "The exercise refers to a qualified rescuer.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-015",
+          "category": "Mobilisation & cooperation",
+          "en": "alerting system",
+          "pl": "system alarmowania",
+          "example": "The lecture describes a local alerting system.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-016",
+          "category": "Mobilisation & cooperation",
+          "en": "dispatcher",
+          "pl": "dyspozytor",
+          "example": "The dispatcher receives an emergency call in the scenario.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-017",
+          "category": "Mobilisation & cooperation",
+          "en": "dispatch",
+          "pl": "zadysponować",
+          "example": "The exercise asks the control room to dispatch a crew.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-018",
+          "category": "Mobilisation & cooperation",
+          "en": "respond to an emergency call",
+          "pl": "reagować na wezwanie alarmowe",
+          "example": "The crew is ready to respond to an emergency call.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-019",
+          "category": "Mobilisation & cooperation",
+          "en": "turnout",
+          "pl": "wyjazd do akcji",
+          "example": "The report records the time of the turnout.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-020",
+          "category": "Mobilisation & cooperation",
+          "en": "incident commander",
+          "pl": "kierujący działaniem ratowniczym",
+          "example": "The incident commander appears in the simulated briefing.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-021",
+          "category": "Mobilisation & cooperation",
+          "en": "handover of command",
+          "pl": "przekazanie dowodzenia",
+          "example": "The tabletop exercise focuses on a handover of command.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-022",
+          "category": "Mobilisation & cooperation",
+          "en": "provide cover",
+          "pl": "zapewnić zabezpieczenie",
+          "example": "The neighbouring unit agrees to provide cover during training.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-023",
+          "category": "Mobilisation & cooperation",
+          "en": "rescue and firefighting vehicle",
+          "pl": "samochód ratowniczo-gaśniczy",
+          "example": "The exhibition includes a rescue and firefighting vehicle.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-024",
+          "category": "Mobilisation & cooperation",
+          "en": "radio set",
+          "pl": "radiostacja",
+          "example": "The inventory lists a radio set.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-025",
+          "category": "Mobilisation & cooperation",
+          "en": "personal protective equipment",
+          "pl": "środki ochrony indywidualnej",
+          "example": "The checklist includes personal protective equipment.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "PPE"
+          ]
+        },
+        {
+          "id": "u5-026",
+          "category": "Mobilisation & cooperation",
+          "en": "automated external defibrillator",
+          "pl": "automatyczny defibrylator zewnętrzny",
+          "example": "The cabinet contains an automated external defibrillator.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "AED"
+          ]
+        },
+        {
+          "id": "u5-027",
+          "category": "Mobilisation & cooperation",
+          "en": "radio pager",
+          "pl": "pager radiowy",
+          "example": "The museum displays a radio pager.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-028",
+          "category": "Mobilisation & cooperation",
+          "en": "medical rescue set",
+          "pl": "zestaw ratownictwa medycznego",
+          "example": "The equipment list contains a medical rescue set.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-029",
+          "category": "Mobilisation & cooperation",
+          "en": "respiratory protection equipment",
+          "pl": "sprzęt ochrony układu oddechowego",
+          "example": "The training room contains respiratory protection equipment.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-030",
+          "category": "Mobilisation & cooperation",
+          "en": "summon",
+          "pl": "wezwać",
+          "example": "The exercise uses the verb summon in an emergency context.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-031",
+          "category": "Mobilisation & cooperation",
+          "en": "command post",
+          "pl": "stanowisko kierowania",
+          "example": "The diagram identifies the command post.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-032",
+          "category": "Organisation & funding",
+          "en": "legal framework",
+          "pl": "ramy prawne",
+          "example": "The seminar compares the legal framework in two countries.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-033",
+          "category": "Organisation & funding",
+          "en": "district rescue plan",
+          "pl": "powiatowy plan ratowniczy",
+          "example": "The students examine a sample district rescue plan.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-034",
+          "category": "Organisation & funding",
+          "en": "inclusion in the KSRG",
+          "pl": "włączenie do KSRG",
+          "example": "The presentation discusses inclusion in the KSRG.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-035",
+          "category": "Organisation & funding",
+          "en": "municipal council",
+          "pl": "rada gminy",
+          "example": "The municipal council discusses local emergency services.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-036",
+          "category": "Organisation & funding",
+          "en": "subsidy",
+          "pl": "dotacja",
+          "example": "The unit applies for a subsidy to purchase equipment.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-037",
+          "category": "Organisation & funding",
+          "en": "equivalent payment",
+          "pl": "ekwiwalent pieniężny",
+          "example": "The Polish case study discusses equivalent payment.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": [],
+          "note": "W kontekście OSP jest to ekwiwalent pieniężny; angielski termin nie oznacza identycznego rozwiązania w innych państwach."
+        },
+        {
+          "id": "u5-038",
+          "category": "Organisation & funding",
+          "en": "compensation",
+          "pl": "rekompensata / odszkodowanie",
+          "example": "The document outlines compensation for eligible members.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": [
+            "rekompensata",
+            "odszkodowanie"
+          ]
+        },
+        {
+          "id": "u5-039",
+          "category": "Organisation & funding",
+          "en": "retainer fee",
+          "pl": "wynagrodzenie za gotowość",
+          "example": "The British case study refers to a retainer fee.",
+          "essential": true,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": [],
+          "variantsEn": [
+            "retaining fee"
+          ]
+        },
+        {
+          "id": "u5-040",
+          "category": "Organisation & funding",
+          "en": "rescue benefit",
+          "pl": "świadczenie ratownicze",
+          "example": "The lecture introduces the term rescue benefit.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-041",
+          "category": "Organisation & funding",
+          "en": "regulatory standard",
+          "pl": "norma wynikająca z przepisów",
+          "example": "The workshop discusses a regulatory standard.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-042",
+          "category": "Organisation & funding",
+          "en": "jurisdiction",
+          "pl": "obszar właściwości",
+          "example": "The map illustrates the jurisdiction of each organisation.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-043",
+          "category": "Organisation & funding",
+          "en": "unpaid member",
+          "pl": "członek niepobierający wynagrodzenia",
+          "example": "The survey includes an unpaid member of the association.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-044",
+          "category": "Organisation & funding",
+          "en": "per-call payment",
+          "pl": "wynagrodzenie za wyjazd",
+          "example": "The class compares per-call payment with a fixed salary.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u5-045",
+          "category": "Organisation & funding",
+          "en": "community support",
+          "pl": "wsparcie społeczności",
+          "example": "The report describes strong community support.",
+          "essential": false,
+          "source": "Part 1, Chapter 5 (thematic reference)",
+          "variants": []
+        }
+      ]
     },
     {
-      "id": "psp-058",
-      "category": "Operational Language",
-      "en": "be staffed around the clock",
-      "pl": "być obsadzonym całodobowo",
-      "example": "The centre is staffed around the clock.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-059",
-      "category": "Operational Language",
-      "en": "request assistance",
-      "pl": "poprosić o wsparcie",
-      "example": "In the exercise, the team can request assistance.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
-    },
-    {
-      "id": "psp-060",
-      "category": "Operational Language",
-      "en": "respond to an incident",
-      "pl": "reagować na zdarzenie",
-      "example": "The students discuss how teams respond to an incident.",
-      "essential": false,
-      "source": "Part 1, Chapter 4 (thematic reference)",
-      "variants": []
+      "id": "6",
+      "title": "Professional Ethics and Integrity",
+      "description": "Professional values, misconduct, public trust and obligations.",
+      "icon": "scale",
+      "source": "Fire University, Part 1, Chapter 6, printed pp. 55–62 (thematic reference)",
+      "terms": [
+        {
+          "id": "u6-001",
+          "category": "Professional values",
+          "en": "integrity",
+          "pl": "uczciwość / prawość",
+          "example": "Integrity matters even when nobody is watching.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": [
+            "uczciwość",
+            "prawość"
+          ]
+        },
+        {
+          "id": "u6-002",
+          "category": "Professional values",
+          "en": "credibility",
+          "pl": "wiarygodność",
+          "example": "Accurate reporting strengthens credibility.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-003",
+          "category": "Professional values",
+          "en": "fairness",
+          "pl": "sprawiedliwość / bezstronność",
+          "example": "The students discuss fairness in assessment.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": [
+            "sprawiedliwość",
+            "bezstronność"
+          ]
+        },
+        {
+          "id": "u6-004",
+          "category": "Professional values",
+          "en": "professionalism",
+          "pl": "profesjonalizm",
+          "example": "Professionalism includes respectful communication.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-005",
+          "category": "Professional values",
+          "en": "public trust",
+          "pl": "zaufanie publiczne",
+          "example": "Honest communication helps preserve public trust.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-006",
+          "category": "Professional values",
+          "en": "respect",
+          "pl": "szacunek",
+          "example": "Every member of the team deserves respect.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-007",
+          "category": "Professional values",
+          "en": "responsibility",
+          "pl": "odpowiedzialność",
+          "example": "Each officer takes responsibility for their decisions.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-008",
+          "category": "Professional values",
+          "en": "code of ethics",
+          "pl": "kodeks etyki",
+          "example": "The class discusses a code of ethics.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-009",
+          "category": "Professional values",
+          "en": "code of conduct",
+          "pl": "kodeks postępowania",
+          "example": "The organisation has a code of conduct.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-010",
+          "category": "Professional values",
+          "en": "reputation",
+          "pl": "reputacja",
+          "example": "Dishonest behaviour can damage a team's reputation.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-011",
+          "category": "Professional values",
+          "en": "impartial treatment",
+          "pl": "bezstronne traktowanie",
+          "example": "The policy promotes impartial treatment of all applicants.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-012",
+          "category": "Professional values",
+          "en": "be truthful",
+          "pl": "być prawdomównym",
+          "example": "An officer should be truthful when writing a report.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-013",
+          "category": "Professional values",
+          "en": "accept responsibility",
+          "pl": "przyjąć odpowiedzialność",
+          "example": "A good leader can accept responsibility for a mistake.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-014",
+          "category": "Professional values",
+          "en": "stewardship",
+          "pl": "odpowiedzialne zarządzanie powierzonymi zasobami",
+          "example": "The lecture explores stewardship of public property.",
+          "essential": false,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-015",
+          "category": "Professional values",
+          "en": "public perception",
+          "pl": "postrzeganie społeczne",
+          "example": "The article examines public perception of the service.",
+          "essential": false,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-016",
+          "category": "Professional values",
+          "en": "moral conduct",
+          "pl": "postępowanie moralne",
+          "example": "The seminar considers moral conduct at work.",
+          "essential": false,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-017",
+          "category": "Boundaries & misconduct",
+          "en": "confidential",
+          "pl": "poufny",
+          "example": "The document is confidential.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-018",
+          "category": "Boundaries & misconduct",
+          "en": "conflict of interest",
+          "pl": "konflikt interesów",
+          "example": "The committee identifies a possible conflict of interest.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-019",
+          "category": "Boundaries & misconduct",
+          "en": "misconduct",
+          "pl": "niewłaściwe postępowanie / uchybienie służbowe",
+          "example": "The supervisor investigates alleged misconduct.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": [
+            "niewłaściwe postępowanie",
+            "uchybienie służbowe"
+          ]
+        },
+        {
+          "id": "u6-020",
+          "category": "Boundaries & misconduct",
+          "en": "impropriety",
+          "pl": "niestosowne postępowanie",
+          "example": "The enquiry finds no evidence of impropriety.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-021",
+          "category": "Boundaries & misconduct",
+          "en": "discriminate",
+          "pl": "dyskryminować",
+          "example": "A recruitment process must not discriminate against applicants.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-022",
+          "category": "Boundaries & misconduct",
+          "en": "harass",
+          "pl": "nękać",
+          "example": "Nobody has the right to harass a colleague.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-023",
+          "category": "Boundaries & misconduct",
+          "en": "intimidate",
+          "pl": "zastraszać",
+          "example": "A senior member must not intimidate a recruit.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-024",
+          "category": "Boundaries & misconduct",
+          "en": "threaten",
+          "pl": "grozić",
+          "example": "It is unacceptable to threaten a colleague.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-025",
+          "category": "Boundaries & misconduct",
+          "en": "condone",
+          "pl": "tolerować niewłaściwe zachowanie",
+          "example": "Silence may appear to condone bullying.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-026",
+          "category": "Boundaries & misconduct",
+          "en": "report misconduct",
+          "pl": "zgłosić niewłaściwe postępowanie",
+          "example": "Staff should know how to report misconduct.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-027",
+          "category": "Boundaries & misconduct",
+          "en": "disclose confidential information",
+          "pl": "ujawnić informacje poufne",
+          "example": "Employees must not disclose confidential information without authorisation.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-028",
+          "category": "Boundaries & misconduct",
+          "en": "avoid a conflict of interest",
+          "pl": "unikać konfliktu interesów",
+          "example": "The rules help officers avoid a conflict of interest.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-029",
+          "category": "Boundaries & misconduct",
+          "en": "breach professional standards",
+          "pl": "naruszyć standardy zawodowe",
+          "example": "Falsifying records may breach professional standards.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-030",
+          "category": "Boundaries & misconduct",
+          "en": "exercise discretion",
+          "pl": "zachować dyskrecję / rozwagę",
+          "example": "The officer must exercise discretion when handling personal information.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": [
+            "zachować dyskrecję",
+            "rozwagę"
+          ]
+        },
+        {
+          "id": "u6-031",
+          "category": "Boundaries & misconduct",
+          "en": "abuse a position of trust",
+          "pl": "nadużyć stanowiska zaufania",
+          "example": "An employee must never abuse a position of trust.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-032",
+          "category": "Boundaries & misconduct",
+          "en": "discredit",
+          "pl": "dyskredytować / godzić w reputację",
+          "example": "Dishonest claims may discredit the service.",
+          "essential": false,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": [
+            "dyskredytować",
+            "godzić w reputację"
+          ]
+        },
+        {
+          "id": "u6-033",
+          "category": "Boundaries & misconduct",
+          "en": "outside employment",
+          "pl": "zatrudnienie poza służbą",
+          "example": "The policy addresses outside employment.",
+          "essential": false,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-034",
+          "category": "Boundaries & misconduct",
+          "en": "special privileges",
+          "pl": "specjalne przywileje",
+          "example": "The applicant refuses special privileges.",
+          "essential": false,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-035",
+          "category": "Boundaries & misconduct",
+          "en": "misuse of resources",
+          "pl": "niewłaściwe wykorzystanie zasobów",
+          "example": "The report examines misuse of resources.",
+          "essential": false,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-036",
+          "category": "Duty & service",
+          "en": "pledge",
+          "pl": "zobowiązanie / przyrzeczenie",
+          "example": "The cadets discuss the meaning of a pledge.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": [
+            "zobowiązanie",
+            "przyrzeczenie"
+          ]
+        },
+        {
+          "id": "u6-037",
+          "category": "Duty & service",
+          "en": "swear an oath",
+          "pl": "złożyć ślubowanie",
+          "example": "The new officers will swear an oath during the ceremony.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-038",
+          "category": "Duty & service",
+          "en": "uphold a code of conduct",
+          "pl": "przestrzegać kodeksu postępowania",
+          "example": "All members agree to uphold a code of conduct.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-039",
+          "category": "Duty & service",
+          "en": "maintain public trust",
+          "pl": "utrzymać zaufanie publiczne",
+          "example": "The service aims to maintain public trust through openness.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-040",
+          "category": "Duty & service",
+          "en": "service discipline",
+          "pl": "dyscyplina służbowa",
+          "example": "The seminar discusses service discipline.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-041",
+          "category": "Duty & service",
+          "en": "statutory obligation",
+          "pl": "obowiązek ustawowy",
+          "example": "The legal lecture explains what a statutory obligation is.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-042",
+          "category": "Duty & service",
+          "en": "orders of superiors",
+          "pl": "polecenia przełożonych",
+          "example": "The discussion examines the phrase orders of superiors.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-043",
+          "category": "Duty & service",
+          "en": "behaviour off duty",
+          "pl": "zachowanie poza służbą",
+          "example": "The policy discusses behaviour off duty.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-044",
+          "category": "Duty & service",
+          "en": "good name of the service",
+          "pl": "dobre imię służby",
+          "example": "Professional conduct protects the good name of the service.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-045",
+          "category": "Duty & service",
+          "en": "member safety and welfare",
+          "pl": "bezpieczeństwo i dobro członków zespołu",
+          "example": "The meeting focuses on member safety and welfare.",
+          "essential": true,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-046",
+          "category": "Duty & service",
+          "en": "at the risk of one's life",
+          "pl": "z narażeniem własnego życia",
+          "example": "The class examines the expression at the risk of one's life.",
+          "essential": false,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-047",
+          "category": "Duty & service",
+          "en": "reflect positively",
+          "pl": "dobrze świadczyć o",
+          "example": "Professional actions can reflect positively on the team.",
+          "essential": false,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "u6-048",
+          "category": "Duty & service",
+          "en": "responsible use of social media",
+          "pl": "odpowiedzialne korzystanie z mediów społecznościowych",
+          "example": "The course includes responsible use of social media.",
+          "essential": false,
+          "source": "Part 1, Chapter 6 (thematic reference)",
+          "variants": []
+        }
+      ]
     }
   ]
 }

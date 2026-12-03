@@ -1,6 +1,57 @@
+"""Run from any directory. Requires Python playwright and Chromium (or playwright install chromium)."""
+import functools, http.server, json, os, pathlib, shutil, threading, sys, re
 from playwright.sync_api import sync_playwright
-with sync_playwright() as p:
- b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']); c=b.new_context(viewport={'width':820,'height':1180}); page=c.new_page(); errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.goto('http://localhost:8765');page.get_by_role('heading',name='SCRIPT',exact=True).wait_for();page.screenshot(path='/mnt/data/LEXICON_GENESIS_preview.png');page.get_by_role('link',name='SCRIPT Professional vocabulary by semester').click();page.get_by_role('link',name='Semester 1 Foundations').click();page.get_by_role('link',name='State Fire Service & KSRG').click();page.get_by_role('link',name='Full vocabulary').click();assert page.locator('.term').count()==60;page.locator('#search').fill('commandant');assert page.locator('.term:visible').count()>0;page.goto('http://localhost:8765/#flash/en');page.locator('.flash').wait_for();before=page.locator('.flash').inner_text();page.locator('.flash').click();assert before!=page.locator('.flash').inner_text();page.goto('http://localhost:8765/#compare');page.get_by_role('button',name='Start mixed test').click();forbidden=False
- for i in range(10):
-  page.locator('[data-answer]').first.click();page.get_by_role('button',name='Continue').click()
- page.get_by_role('heading',name='Session complete').wait_for();page.goto('http://localhost:8765/#practice');page.get_by_role('button',name='Translate it').click();page.locator('#answer').fill('incorrect');page.get_by_role('button',name='Check').click();assert 'Not quite' in page.locator('#feedback').inner_text();page.evaluate('navigator.serviceWorker.ready');page.reload();page.wait_for_function('navigator.serviceWorker.controller !== null');c.set_offline(True);page.reload();page.get_by_role('heading',name='Vocabulary practice').wait_for();assert not errors,errors;print('PASS: navigation, 60 terms, search, flashcards, 10-question grammar test, typed feedback, offline reload; no page errors');b.close()
+root=pathlib.Path(__file__).resolve().parents[1]
+class Quiet(http.server.SimpleHTTPRequestHandler):
+ def log_message(self,*a): pass
+handler=functools.partial(Quiet,directory=str(root))
+server=http.server.ThreadingHTTPServer(('127.0.0.1',0),handler)
+threading.Thread(target=server.serve_forever,daemon=True).start()
+base=f'http://127.0.0.1:{server.server_port}/'
+dom_only='--dom-only' in sys.argv
+units=json.loads((root/'content/script.json').read_text())['units']
+try:
+ with sync_playwright() as p:
+  exe=shutil.which('chromium') or shutil.which('chromium-browser'); b=p.chromium.launch(executable_path=exe,args=['--no-sandbox']); c=b.new_context(viewport={'width':820,'height':1180}); page=c.new_page(); errors=[];page.on('pageerror',lambda e:errors.append(str(e)));
+  if dom_only:
+   # In-memory DOM exercise only: no HTTP, no service-worker test, no claim of deployed parity.
+   html=(root/'index.html').read_text();html=re.sub(r'<link[^>]+>', '', html);html=html.replace('</head>','<style>'+(root/'app/style.css').read_text()+'</style></head>');html=html.replace('<script type="module" src="app/main.js"></script>','');page.set_content(html)
+   engine=(root/'app/engine.js').read_text().replace('export ','');app=(root/'app/main.js').read_text().split('\n',1)[1];app=app.replace("if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)", "void 0")
+   data={name:json.loads((root/'content'/f'{name}.json').read_text()) for name in ['script','grammar']};page.evaluate('(data) => {window.fetch = async path => ({ok:true,json:async()=>data[path.split("/").pop().split(".")[0]]})}',data);page.evaluate('(src)=>{const s=document.createElement("script");s.type="module";s.textContent=src;document.body.appendChild(s)}',engine+'\n'+app)
+  else:page.goto(base)
+  def go(route):
+   if dom_only:page.evaluate('(route)=>location.hash=route',route)
+   else:page.goto(base+'#'+route)
+  page.get_by_role('heading',name='SCRIPT',exact=True).wait_for(timeout=10000)
+  if os.getenv('LEXICON_SCREENSHOT_DIR'):page.screenshot(path=str(pathlib.Path(os.environ['LEXICON_SCREENSHOT_DIR'])/'home.png'))
+  page.get_by_role('link',name='SCRIPT Professional vocabulary by semester').click();page.get_by_role('link',name='Semester 1 Foundations').click();page.get_by_role('heading',name='Semester 1',exact=True).wait_for();assert page.locator('.tile').count()==6
+  if os.getenv('LEXICON_SCREENSHOT_DIR'):page.screenshot(path=str(pathlib.Path(os.environ['LEXICON_SCREENSHOT_DIR'])/'semester.png'),full_page=True)
+  for u in units:
+   i=u['id'];page.locator(f'a[href="#unit/{i}"]').click();page.get_by_role('heading',name=u['title'],exact=True,level=1).wait_for();page.get_by_role('link',name='Full vocabulary').click();page.locator('.term').first.wait_for();assert page.locator('.term').count()==len(u['terms']);page.locator('#search').fill(u['terms'][0]['en']);assert page.locator('.term:visible').count()>=1;page.locator('.back').click();page.get_by_role('link',name='Essential vocabulary').click();page.get_by_role('heading',name='Essential vocabulary',exact=True,level=1).wait_for();assert page.locator('.term').count()==sum(t['essential'] for t in u['terms']);page.locator('.back').click()
+   for direction in ['en','pl']:
+    page.locator(f'a[href="#flash/{direction}/{i}"]').click();before=page.locator('.flash').inner_text();page.locator('.flash').click();assert before!=page.locator('.flash').inner_text();page.get_by_role('button',name='Next').click();page.locator('.back').click()
+   for scope in ['essential','full']:
+    page.locator(f'a[href="#practice/{scope}/{i}"]').click()
+    for mode in ['match','choice','gap','translate']:
+     page.locator(f'button[data-action="start-{mode}"]').click()
+     if mode=='translate':page.locator('#answer').fill('incorrect');page.get_by_role('button',name='Check').click()
+     else:page.locator('[data-answer]').first.click()
+     assert page.locator('#feedback').inner_text();page.locator('.back').click();page.locator(f'a[href="#practice/{scope}/{i}"]').click()
+    page.locator('.back').click()
+   for scope in ['essential','full']:
+    page.locator(f'a[href="#test/{scope}/{i}"]').click()
+    for _ in range(15):
+     if page.locator('#answer').count():page.locator('#answer').fill('incorrect');page.get_by_role('button',name='Check').click()
+     else:page.locator('[data-answer]').first.click()
+     page.get_by_role('button',name='Continue').click()
+    page.get_by_role('heading',name='Session complete').wait_for();page.get_by_role('button',name='Back to learning').click();page.get_by_role('heading',name=u['title'],exact=True,level=1).wait_for()
+   page.locator('.back').click()
+  go('compare');page.get_by_role('button',name='Start mixed test').click()
+  for _ in range(10):page.locator('[data-answer]').first.click();page.get_by_role('button',name='Continue').click()
+  page.get_by_role('heading',name='Session complete').wait_for();page.get_by_role('button',name='Back to learning').click();page.get_by_role('heading',name='The World of Tenses').wait_for()
+  if not dom_only:
+   page.goto(base+'#unit/1');page.evaluate('navigator.serviceWorker.ready');page.reload();page.wait_for_function('navigator.serviceWorker.controller !== null');c.set_offline(True);page.reload();page.get_by_role('heading',name='Fire University',exact=True,level=1).wait_for();page.get_by_role('link',name='Full vocabulary').click();page.locator('.term').first.wait_for();assert page.locator('.term').count()==71;c.set_offline(False)
+  page.set_viewport_size({'width':390,'height':844});go('semester/1');page.get_by_role('heading',name='Semester 1').wait_for();assert page.evaluate('document.documentElement.scrollWidth <= innerWidth');assert not errors,errors
+  if os.getenv('LEXICON_SCREENSHOT_DIR'):page.screenshot(path=str(pathlib.Path(os.environ['LEXICON_SCREENSHOT_DIR'])/'mobile.png'),full_page=True)
+  print('PASS: Chromium '+('in-memory DOM (HTTP/offline NOT tested)' if dom_only else 'HTTP + offline reload')+': six units, both vocabulary sets, search, flashcards, all 48 practice entry paths, 12 complete unit tests, grammar regression, mobile width; no page errors');b.close()
+finally: server.shutdown()
