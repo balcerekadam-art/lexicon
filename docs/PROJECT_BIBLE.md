@@ -1,5 +1,5 @@
 # LEXICON | Project Bible
-**v0.3 · 2026-12-03 · GENESIS EXPANSION**
+**v0.5 · 2026-12-03 · REFINEMENT**
 English for Fire & Safety Professionals
 
 ## 01. Wizja i tożsamość
@@ -333,3 +333,15 @@ Następny krok: akceptacja wyglądu i zakresu; branch kandydata, weryfikacja wdr
 Build 001.1 v0.2 był wdrożony na GitHub Pages; właściciel potwierdził działanie i pozytywnie ocenił motyw. Commit bazowy `981110efb50fdde6624d2472d6e2097e1ee4f65b`; zachowana gałąź `release/genesis-001-1-v0.2`. Build 001.2 v0.3: kandydat lokalny; testy Node 1800 arkuszy i 4800 zestawów wcześniejszego silnika PASS, test Chromium in-memory 18 pełnych ścieżek + regresja 48 ścieżek ćwiczeń, 6 szybkich testów, gramatyka PASS. Test HTTP zablokowany (ERR_BLOCKED_BY_ADMINISTRATOR). Faktyczna aktualizacja PWA, Safari i offline do weryfikacji. Ocena językowa i dydaktyczna przez właściciela pozostaje otwarta. Raport techniczny w `docs/BUILD_REPORT.md`.
 
 Następny krok: chronione wdrożenie jednym commitem; sprawdzenie GitHub Pages i test właściciela. Nie przesuwamy automatycznie statusu do zaakceptowanego. BUILD 002 ENGINE pozostaje kolejnym etapem (prawdziwe łączenie par, wymowa, dalsze rodzaje aktywności); MY PROGRESS i trwałe zapisy wyników w BUILD 003.
+
+
+---
+
+## 11. Aktualizacja 03.12.2026 — BUILD 001.3 / REFINEMENT (Project Bible v0.5)
+
+- D-021 — QUALITY OVER QUANTITY (zatwierdzona: „Streamlining Activated”): jedna funkcjonalność w jednym logicznym miejscu, zakres i kierunek jako filtry zamiast powtarzanych kafelków, błędy jako materiał do dalszej nauki. Numer D-021 zapobiega kolizji z D-018–D-020 z v0.4.
+- D-022 — zatwierdzone cztery etapy jednostki z ikonami i kolorami Academic Command: Vocabulary (Essential/Full, wyszukiwarka, przykłady i uwagi), Flashcards (Essential/Full, EN→PL, PL→EN, Mixed), Vocabulary Practice (Essential/Full, dotychczasowe tryby, Mixed Practice 15 pytań, informacja zwrotna i My Mistakes po sesji), Exam Centre (istniejące pełne kolokwia A/B/C, 40 pkt). English in Context włączone do Vocabulary; szybki Unit Test & My Mistakes przeniesiony do Mixed Practice. Stare bezpośrednie adresy zachowane dla kompatybilności, nie są odrębnymi opcjami menu.
+- D-023 — docelowo MY PROGRESS gromadzi trudne słownictwo i proponuje powtórki; nadal plan BUILD 003, bez trwałego zapisu w 001.3. Match it nadal jest starszym trybem wyboru; prawdziwe łączenie par pozostaje w BUILD 002.
+
+### Stan techniczny
+Bazowy BUILD 001.2 na main: `c9b4ad9f12f5a19d45154256e82f4187bd9e5dbb`. Zachować przed publikacją. Dane SCRIPT (355 / 231), gramatyka (22), bank egzaminów (18 wersji) oraz silniki punktacji niezmienione bajtowo. Zmiany ograniczone do nawigacji, prezentacji, ustawień fiszek, sesji mieszanej, etykiety Exam Centre, cache i dokumentacji/testów. Domyślne zakresy Vocabulary i Practice: Essential; ustawienia fiszek zachowują ostatni zakres podczas sesji aplikacji. Testy Node: 4800 zestawów leksykalnych i 1800 arkuszy PASS. Chromium in-memory: cztery kafelki z ikonami w sześciu jednostkach, 36 konfiguracji fiszek, 48 trybów ćwiczeń, 12 pełnych sesji Mixed Practice, filtr, powroty, gramatyka i szerokość 390 px PASS; 18 pełnych ścieżek kolokwiów PASS. HTTP test zablokowany (ERR_BLOCKED_BY_ADMINISTRATOR). Safari, PWA/offline i akceptacja dydaktyczna nadal otwarte. Kandydat 001.3 v0.4 do chronionego wdrożenia jednym commitem. Nie zmieniono roadmapy.

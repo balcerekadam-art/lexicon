@@ -27,31 +27,34 @@ try:
   page.get_by_role('link',name='SCRIPT Professional vocabulary by semester').click();page.get_by_role('link',name='Semester 1 Foundations').click();page.get_by_role('heading',name='Semester 1',exact=True).wait_for();assert page.locator('.tile').count()==6
   if os.getenv('LEXICON_SCREENSHOT_DIR'):page.screenshot(path=str(pathlib.Path(os.environ['LEXICON_SCREENSHOT_DIR'])/'semester.png'),full_page=True)
   for u in units:
-   i=u['id'];page.locator(f'a[href="#unit/{i}"]').click();page.get_by_role('heading',name=u['title'],exact=True,level=1).wait_for();page.get_by_role('link',name='Full vocabulary').click();page.locator('.term').first.wait_for();assert page.locator('.term').count()==len(u['terms']);page.locator('#search').fill(u['terms'][0]['en']);assert page.locator('.term:visible').count()>=1;page.locator('.back').click();page.get_by_role('link',name='Essential vocabulary').click();page.get_by_role('heading',name='Essential vocabulary',exact=True,level=1).wait_for();assert page.locator('.term').count()==sum(t['essential'] for t in u['terms']);page.locator('.back').click()
-   for direction in ['en','pl']:
-    page.locator(f'a[href="#flash/{direction}/{i}"]').click();before=page.locator('.flash').inner_text();page.locator('.flash').click();assert before!=page.locator('.flash').inner_text();page.get_by_role('button',name='Next').click();page.locator('.back').click()
+   i=u['id'];page.locator(f'a[href="#unit/{i}"]').click();page.get_by_role('heading',name=u['title'],exact=True,level=1).wait_for();assert page.locator('.stage-tile').count()==4
+   page.locator(f'a.stage-tile[href="#vocab/essential/{i}"]').click();page.locator('.term').first.wait_for();assert page.locator('.term').count()==sum(t['essential'] for t in u['terms']);page.get_by_role('link',name='Full',exact=True).click();page.wait_for_function('(n)=>document.querySelectorAll(".term").length===n',arg=len(u['terms']));page.locator('#search').fill(u['terms'][0]['en']);assert page.locator('.term:visible').count()>=1;page.locator('.back').click()
    for scope in ['essential','full']:
-    page.locator(f'a[href="#practice/{scope}/{i}"]').click()
+    page.locator(f'a.stage-tile[href="#flash/setup/{i}"]').click();page.locator('#flash-scope').select_option(scope)
+    for direction in ['en','pl','mixed']:
+     page.locator(f'button[data-action="flash-{direction}"]').click();before=page.locator('.flash').inner_text();page.locator('.flash').click();assert before!=page.locator('.flash').inner_text();page.get_by_role('button',name='Next').click();page.locator('[data-action=flash-settings]').click();assert page.locator('#flash-scope').input_value()==scope
+    page.locator('.back').click()
+   page.locator(f'a.stage-tile[href="#practice/essential/{i}"]').click()
+   for scope in ['essential','full']:
+    if scope=='full':page.get_by_role('link',name='Full',exact=True).click()
     for mode in ['match','choice','gap','translate']:
      page.locator(f'button[data-action="start-{mode}"]').click()
      if mode=='translate':page.locator('#answer').fill('incorrect');page.get_by_role('button',name='Check').click()
      else:page.locator('[data-answer]').first.click()
-     assert page.locator('#feedback').inner_text();page.locator('.back').click();page.locator(f'a[href="#practice/{scope}/{i}"]').click()
-    page.locator('.back').click()
-   for scope in ['essential']:
-    page.locator(f'a[href="#test/{scope}/{i}"]').click()
+     assert page.locator('#feedback').inner_text();page.locator('.back').click()
+    page.locator('[data-action=start-mixed]').click()
     for _ in range(15):
      if page.locator('#answer').count():page.locator('#answer').fill('incorrect');page.get_by_role('button',name='Check').click()
      else:page.locator('[data-answer]').first.click()
      page.get_by_role('button',name='Continue').click()
-    page.get_by_role('heading',name='Session complete').wait_for();page.get_by_role('button',name='Back to learning').click();page.get_by_role('heading',name=u['title'],exact=True,level=1).wait_for()
-   page.locator(f'a[href="#test/full/{i}"]').click();page.locator('[data-exam-action=version-A]').click();assert page.locator('#exam-form [name]').count()==36;page.locator('#exam-submit').click();assert page.locator('#exam-warning').is_visible();page.locator('#exam-submit').click();assert page.locator('.exam-review').count()==36;page.locator('.back').click();page.locator('.back').click()
+    page.get_by_role('heading',name='Session complete').wait_for();page.get_by_role('button',name='Back to learning').click();page.get_by_role('heading',name='Vocabulary Practice',exact=True,level=1).wait_for()
+   page.locator('.back').click();page.locator(f'a[href="#test/full/{i}"]').click();page.locator('[data-exam-action=version-A]').click();assert page.locator('#exam-form [name]').count()==36;page.locator('#exam-submit').click();assert page.locator('#exam-warning').is_visible();page.locator('#exam-submit').click();assert page.locator('.exam-review').count()==36;page.locator('.back').click();page.locator('.back').click()
   go('compare');page.get_by_role('button',name='Start mixed test').click()
   for _ in range(10):page.locator('[data-answer]').first.click();page.get_by_role('button',name='Continue').click()
   page.get_by_role('heading',name='Session complete').wait_for();page.get_by_role('button',name='Back to learning').click();page.get_by_role('heading',name='The World of Tenses').wait_for()
   if not dom_only:
-   page.goto(base+'#unit/1');page.evaluate('navigator.serviceWorker.ready');page.reload();page.wait_for_function('navigator.serviceWorker.controller !== null');c.set_offline(True);page.reload();page.get_by_role('heading',name='Fire University',exact=True,level=1).wait_for();page.get_by_role('link',name='Full vocabulary').click();page.locator('.term').first.wait_for();assert page.locator('.term').count()==71;c.set_offline(False)
+   page.goto(base+'#unit/1');page.evaluate('navigator.serviceWorker.ready');page.reload();page.wait_for_function('navigator.serviceWorker.controller !== null');c.set_offline(True);page.reload();page.get_by_role('heading',name='Fire University',exact=True,level=1).wait_for();page.locator('a.stage-tile[href="#vocab/essential/1"]').click();page.get_by_role('link',name='Full',exact=True).click();page.wait_for_function('document.querySelectorAll(".term").length===71');c.set_offline(False)
   page.set_viewport_size({'width':390,'height':844});go('semester/1');page.get_by_role('heading',name='Semester 1').wait_for();assert page.evaluate('document.documentElement.scrollWidth <= innerWidth');assert not errors,errors
   if os.getenv('LEXICON_SCREENSHOT_DIR'):page.screenshot(path=str(pathlib.Path(os.environ['LEXICON_SCREENSHOT_DIR'])/'mobile.png'),full_page=True)
-  print('PASS: Chromium '+('in-memory DOM (HTTP/offline NOT tested)' if dom_only else 'HTTP + offline reload')+': six units, both vocabulary sets, search, flashcards, all 48 practice entry paths, 6 essential tests and 6 full papers, grammar regression, mobile width; no page errors');b.close()
+  print('PASS: Chromium '+('in-memory DOM (HTTP/offline NOT tested)' if dom_only else 'HTTP + offline reload')+': six units, both vocabulary sets, search, flashcards, all 48 practice entry paths, 12 mixed sessions and 6 full papers, grammar regression, mobile width; no page errors');b.close()
 finally: server.shutdown()

@@ -44,3 +44,15 @@ Build 001.1 v0.2 deployed at 981110efb50fdde6624d2472d6e2097e1ee4f65b; owner con
 
 ## Deployment protocol
 Preserve baseline and candidate branch; publish exact changed files in one non-force fast-forward commit. Verify blob hashes and deployment. No change to public visibility or approved branding. Owner review before student distribution.
+
+
+---
+
+# BUILD 001.3 / REFINEMENT v0.4
+Date: 2026-12-03 · release candidate for owner review
+
+Owner approved streamlining and stage icons. Four unit tiles replace nine. Vocabulary integrates existing examples, translations, notes and scope switch; Flashcards adds scope and mixed directions; Vocabulary Practice integrates the previous quick test as Mixed Practice (15 questions) with mistakes review; Exam Centre retains all 18 existing papers. Older deep links remain functional for compatibility. No persistent progress or true pair matching introduced. No changes to learning data or scoring engines. Cache name bumped; existing colours and L/X logo retained.
+
+Tests run: Node engine 4800 sets PASS; Node exam 1800 papers PASS; Chromium in-memory six unit screens with four icons, 36 flashcard configurations, 48 practice paths, 12 complete mixed sessions and scope-preserving returns, search/filter, grammar and mobile width PASS; Chromium 18 full exam flows at 390 px PASS. HTTP smoke blocked by ERR_BLOCKED_BY_ADMINISTRATOR; real module imports, service worker, offline, Safari and academic acceptance not verified. Legacy Match it remains a multiple-choice exercise pending BUILD 002. Long-term My Progress remains BUILD 003.
+
+Deployment: preserve main c9b4ad9f12f5a19d45154256e82f4187bd9e5dbb, stage candidate, verify hashes, non-force update of main and check Pages workflow. Owner test before student distribution.
