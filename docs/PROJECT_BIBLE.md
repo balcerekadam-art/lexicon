@@ -1,5 +1,5 @@
 # LEXICON | Project Bible
-**v0.5 · 2026-12-03 · REFINEMENT**
+**v0.8 · 2026-12-15 · FOUNDATION / NAVIGATION**
 English for Fire & Safety Professionals
 
 ## 01. Wizja i tożsamość
@@ -369,3 +369,13 @@ Bazowy commit main: `f1e68bafb8d1bc11812bf3d1da86b44f2f23472e` (REFINEMENT 0.4).
 
 ### Stan techniczny
 Bazowy commit main: `9d862e0d732c5b8296b51ce96da732439f9592f8`. Zachować działający SHOWCASE. Dane SCRIPT, GRAMMAR, EXAMS oraz oba silniki punktacji niezmienione. Nowy moduł `app/support.js`; integracja ćwiczeń, arkuszy, menu PL/EN, cache i dokumentacji. Testy Node: 4800 zestawów, 1800 arkuszy oraz test support (symulowany localStorage i synteza) PASS. Chromium in-memory: regresja 48 ścieżek, 12 pełnych sesji mieszanych, 18 arkuszy, sześć jednostek, fiszki, gramatyka, 390 px, PL/EN i zachowanie odpowiedzi PASS. Test Foundation: 3 strony pomocy PL/EN, 71 przycisków audio w Unit 1, symulowana wymowa, błąd z ćwiczenia, powtórka i usunięcie po dwóch poprawnych odpowiedziach, 28 haseł leksykalnych po oddaniu pustego kolokwium, symulowany zapis PASS. Faktyczna synteza, Safari, zapis w rzeczywistym origin, HTTP, PWA i offline pozostają niezweryfikowane. Nie deklarujemy formalnego zatwierdzenia dydaktycznego. Aktualizacja przez pojedynczy commit bez force push.
+
+---
+
+## 14. Aktualizacja 15.12.2026 — BUILD 001.6 / NAVIGATION (Project Bible v0.8)
+
+- D-031 — właściciel zatwierdził FOUNDATION wizualnie i zamówił bezpośredni powrót do głównego menu obok Wróć. Menu główne / Home jest dostępne na podstronach, w fiszkach, ćwiczeniach i arkuszach; złoty przycisk z ikoną domu, zachowany dotychczasowy Wróć / Back. Na ekranie startowym skrót nie występuje.
+- Zabezpieczenie implementacyjne: kliknięcie wewnętrznego Wróć, Menu główne lub logo podczas nieoddanego kolokwium wymaga potwierdzenia po polsku lub angielsku. Anulowanie zachowuje odpowiedzi. Nie obejmuje to zamknięcia karty, odświeżenia ani historii przeglądarki; nie wdrożono trwałego zapisu arkuszy.
+- Zmiany ograniczone do nawigacji, lokalizacji, CSS, numeru buildu, klucza cache, testu i dokumentacji. Wszystkie dane dydaktyczne, punktacja, silnik powtórek i synteza bez zmian. Bazowy commit 8a5febec26a68e7658f81f77018ebefa06586cd5.
+- Testy Node: 4800 zestawów, 1800 arkuszy, support PASS; Chromium in-memory: 16 tras, PL/EN, Back/Home, fiszki, ćwiczenie, wyjście z arkusza (anuluj/potwierdź/po oddaniu), 320/390 px PASS; showcase_dom i foundation_dom PASS. HTTP, rzeczywiste Safari/PWA/offline i akceptacja dydaktyczna nadal otwarte. Wersja 0.6.1, kandydat do chronionego wdrożenia.
+- Następny etap: koncentracja na treściach dydaktycznych, nie dalsza przebudowa interfejsu.
