@@ -47,3 +47,6 @@ World of Grammar now offers six worlds (three active), 10 lessons, 104 questions
 
 ### BUILD 001.16 — GRAMMATICUS EXPANSION v0.16
 23 lessons across five active grammar worlds, 197 questions (44 typed) in 28 groups. Added six tense lessons (including the less frequent Future Perfect Continuous), Third and Mixed Conditionals, two passive lessons, two modal lessons and reported statements. Added mixed passive and modal practice and extended existing tense/conditional reviews. Twelve tense/form lessons have timelines, with reference points for the new past/future forms. World of Structures and further modal/reported topics remain pending. All previous lessons, questions, vocabulary and examinations retained. CSS unchanged. Targeted Node and in-memory Chromium tests passed; academic review, real-device and offline checks remain pending.
+
+### BUILD 001.17 — GRAMMATICUS UNIVERSALIS v0.17
+All six grammar worlds active: 35 lessons, 285 questions (72 typed), 42 practice groups. Added reported questions and requests, modal deduction and past modals, eight structure lessons, and mixed practice. Earlier 23 lessons, 197 grammar questions, all vocabulary and 108 examinations preserved. Targeted Node and in-memory Chromium tests passed; academic review, real-device and offline validation remain open. Grammar results are session-only.

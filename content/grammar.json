@@ -721,6 +721,378 @@
         "The lecturer said that the deadline had changed.",
         "The colleague told me that the documents were ready."
       ]
+    },
+    {
+      "id": "reported-questions",
+      "title": "Reported Speech: questions",
+      "motto": "Pytanie wędruje dalej, ale szyk wraca do normy!",
+      "idea": "Przekazujesz pytanie, zamiast cytować je słowo w słowo. W relacji ustawiasz podmiot przed czasownikiem. Pytania o tak lub nie wprowadzasz przez if lub whether, a pytania szczegółowe zachowują słowo pytające.",
+      "life": "Koleżanka pytała, o której jest koncert. Recepcjonista chciał wiedzieć, czy masz rezerwację. Możesz potem dokładnie opowiedzieć o tej rozmowie.",
+      "forms": [
+        "Direct: “Where do you live?” → She asked where I lived.",
+        "Direct: “Are you ready?” → He asked if I was ready.",
+        "asked + question word + subject + verb",
+        "asked + if/whether + subject + verb"
+      ],
+      "uses": [
+        "Przekazywanie pytań o informacje: She asked when the shop closed.",
+        "Relacjonowanie pytań zamkniętych: He asked whether the lift was working."
+      ],
+      "tips": [
+        "W pytaniu zależnym nie odwracaj szyku: where I lived, nie where did I live.",
+        "Nie zostawiaj do/does/did, jeżeli służyły tylko do zbudowania pytania.",
+        "Cofnięcie czasu zależy od perspektywy; nie jest bezwzględnym obowiązkiem."
+      ],
+      "everyday": [
+        "My friend asked where I had bought my coat.",
+        "The receptionist asked whether I needed a taxi."
+      ],
+      "professional": [
+        "The lecturer asked why the figures differed.",
+        "The inspector asked whether the records were available."
+      ]
+    },
+    {
+      "id": "reported-requests",
+      "title": "Reported Speech: requests and instructions",
+      "motto": "Ktoś Cię o coś prosił? Przekaż to dalej!",
+      "idea": "Kiedy relacjonujesz prośbę lub polecenie, często wystarczy ask lub tell, osoba oraz to z czasownikiem. Zakaz lub prośbę o zaniechanie przekazujesz przez not to.",
+      "life": "Możesz powiedzieć współlokatorowi, o co prosił właściciel mieszkania, albo przypomnieć grupie polecenie prowadzącego.",
+      "forms": [
+        "asked + person + to + verb",
+        "told + person + to + verb",
+        "asked/told + person + not to + verb",
+        "“Please wait.” → She asked me to wait."
+      ],
+      "uses": [
+        "Prośba: He asked us to send a copy.",
+        "Polecenie: The supervisor told us to attend the briefing.",
+        "Zakaz: She told me not to open the parcel."
+      ],
+      "tips": [
+        "Nie pomijaj odbiorcy po tell w tej konstrukcji.",
+        "Nie pisz to not jako domyślnej formy; not to jest neutralnym szykiem.",
+        "Ask może też wprowadzać pytanie; ask me to wait to prośba, ask me if I can wait to pytanie."
+      ],
+      "everyday": [
+        "My neighbour asked me to turn the music down.",
+        "The dentist told me not to cancel the appointment."
+      ],
+      "professional": [
+        "The lecturer asked us to submit the report online.",
+        "The coordinator told the team to check the revised schedule."
+      ]
+    },
+    {
+      "id": "modals-deduction",
+      "title": "Modal deduction: present",
+      "motto": "Detektyw gramatyczny: co wynika z poszlak?",
+      "idea": "Must, might, may, could i can't pozwalają ocenić, co prawdopodobnie dzieje się teraz. Must oznacza mocny wniosek, might/may/could możliwość, a can't mocne przekonanie, że coś nie jest prawdą. To nie dowód ani liczby procentowe.",
+      "life": "Ktoś nie odbiera telefonu, światło w mieszkaniu się pali, a zamówienie zniknęło z listy. Zamiast udawać pewność, wyrażasz stopień przekonania.",
+      "forms": [
+        "must + base verb (strong inference)",
+        "may/might/could + base verb (possibility)",
+        "can't + base verb (strong negative inference)",
+        "must be / might be / can't be"
+      ],
+      "uses": [
+        "Silny wniosek: The lights are on; someone must be inside.",
+        "Możliwość: The shop might be closed.",
+        "Wykluczenie: This can't be my ticket; my name is different."
+      ],
+      "tips": [
+        "Must w dedukcji nie oznacza obowiązku.",
+        "Mustn't oznacza zwykle zakaz, a nie przeciwieństwo dedukcyjnego must.",
+        "Might, may i could często są zamienne przy możliwości; kontekst decyduje."
+      ],
+      "everyday": [
+        "That can't be my parcel; mine is much smaller.",
+        "She might be at the cinema."
+      ],
+      "professional": [
+        "The discrepancy could be a recording error.",
+        "The two entries can't be identical; their reference numbers differ."
+      ]
+    },
+    {
+      "id": "modals-past",
+      "title": "Modals about the past",
+      "motto": "Detektyw cofa się w czasie!",
+      "idea": "Kiedy oceniasz przeszłość, używasz modalnego z have i III formą. Możesz wyrazić przypuszczenie, mocny wniosek, żal z powodu niewłaściwego działania albo niewykorzystaną możliwość.",
+      "life": "Zgubiłeś klucze, przegapiłeś pociąg, kupiłeś coś niepotrzebnie. Możesz zastanowić się, co się stało, i powiedzieć, co należało zrobić inaczej.",
+      "forms": [
+        "must have + past participle (strong inference)",
+        "might/may/could have + past participle (possibility)",
+        "can't/couldn't have + past participle (negative inference)",
+        "should have + past participle (retrospective advice)"
+      ],
+      "uses": [
+        "Wniosek: He must have forgotten the appointment.",
+        "Możliwość: She might have taken the wrong train.",
+        "Żal lub krytyka: I should have read the description."
+      ],
+      "tips": [
+        "Have po modalnym nie zmienia się na has ani had.",
+        "Should have nie oznacza, że czynność na pewno została wykonana.",
+        "Could have może oznaczać możliwość zdarzenia albo niewykorzystaną szansę; kontekst rozstrzyga."
+      ],
+      "everyday": [
+        "I should have kept the receipt.",
+        "They might have left their keys at home."
+      ],
+      "professional": [
+        "The date could have been entered incorrectly.",
+        "We should have included the attachment in the report."
+      ]
+    },
+    {
+      "id": "used-to",
+      "title": "Used to",
+      "motto": "Kiedyś tak było. Dziś już niekoniecznie!",
+      "idea": "Used to opisuje dawny zwyczaj lub stan, który już nie jest aktualny. Nie służy do pojedynczego zdarzenia. To krótki sposób na pokazanie, że życie się zmieniło.",
+      "life": "Opowiesz o dawnych zainteresowaniach, dzieciństwie, starej pracy lub o tym, że kiedyś dojeżdżałeś do szkoły rowerem.",
+      "forms": [
+        "+ subject + used to + base verb",
+        "- subject + didn't use to + base verb",
+        "? Did + subject + use to + base verb?",
+        "I used to live in a small flat."
+      ],
+      "uses": [
+        "Dawne nawyki: We used to play volleyball every weekend.",
+        "Dawne stany: I used to dislike coffee."
+      ],
+      "tips": [
+        "Po did/didn't w neutralnym standardowym zapisie używaj use to.",
+        "Nie myl used to do z be used to doing.",
+        "Pojedyncza wizyta wczoraj to Past Simple, nie used to."
+      ],
+      "everyday": [
+        "I used to collect comics, but I sold them all.",
+        "Did you use to walk to school?"
+      ],
+      "professional": [
+        "We used to keep the records on paper.",
+        "The old timetable used to include evening lectures."
+      ]
+    },
+    {
+      "id": "be-get-used-to",
+      "title": "Be used to & get used to",
+      "motto": "Przyzwyczajenie to nie to samo co przyzwyczajanie!",
+      "idea": "Be used to mówi, że coś jest już dla Ciebie normalne. Get used to opisuje proces przyzwyczajania się. Tutaj to jest przyimkiem, więc po nim dajesz rzeczownik lub formę -ing.",
+      "life": "Nowe mieszkanie, nocne zmiany, mieszkanie za granicą albo głośni sąsiedzi. Możesz powiedzieć, czy nadal się przyzwyczajasz, czy już jest to dla Ciebie codziennością.",
+      "forms": [
+        "be used to + noun / -ing",
+        "get used to + noun / -ing",
+        "I am used to waking up early.",
+        "I am getting used to the new schedule."
+      ],
+      "uses": [
+        "Obecne przyzwyczajenie: She is used to travelling alone.",
+        "Proces adaptacji: He is getting used to working remotely."
+      ],
+      "tips": [
+        "Po be/get used to nie używaj podstawowej formy czasownika.",
+        "Used to work to dawny zwyczaj; be used to working to przyzwyczajenie.",
+        "Czas zmieniasz w be lub get, nie w wyrażeniu po to."
+      ],
+      "everyday": [
+        "I am used to cooking for one person.",
+        "We are getting used to our noisy neighbours."
+      ],
+      "professional": [
+        "The team is used to working in shifts.",
+        "The students are getting used to the new reporting system."
+      ]
+    },
+    {
+      "id": "wish-if-only",
+      "title": "Wish & if only",
+      "motto": "Szkoda, że świat nie działa tak, jak chcę!",
+      "idea": "Wish i if only pozwalają mówić o rzeczach, których brakuje, o żalu za przeszłością lub irytacji związanej z zachowaniem. Forma przeszła po wish może dotyczyć teraźniejszości, a Past Perfect wyraża żal o przeszłość.",
+      "life": "Chcesz mieć więcej czasu, żałujesz zakupu, marzysz o ciszy albo denerwujesz się na sąsiada. Zamiast tylko powiedzieć, że jest źle, pokazujesz, jak chciałbyś, żeby było.",
+      "forms": [
+        "wish/if only + Past Simple (unreal now)",
+        "wish/if only + Past Perfect (regret about past)",
+        "wish + would + base verb (desired change)",
+        "I wish I had more time."
+      ],
+      "uses": [
+        "Niespełnione życzenie teraz: If only I knew the answer.",
+        "Żal: I wish I had saved the file.",
+        "Irytacja: I wish they would stop shouting."
+      ],
+      "tips": [
+        "Wish I had money mówi o teraźniejszości; wish I had saved money o przeszłości.",
+        "Wish + would zwykle dotyczy pożądanej zmiany zachowania lub sytuacji, nie własnej stałej cechy.",
+        "Hope stosujemy przy realnej nadziei: I hope it stops raining."
+      ],
+      "everyday": [
+        "I wish I had a bigger kitchen.",
+        "If only I had read the reviews before buying it."
+      ],
+      "professional": [
+        "I wish we had more time for the presentation.",
+        "If only I had checked the figures before the meeting."
+      ]
+    },
+    {
+      "id": "gerunds-infinitives",
+      "title": "Gerunds & infinitives",
+      "motto": "Lubię robić, chcę zrobić: czasownik wybiera partnera!",
+      "idea": "Niektóre czasowniki łączą się z formą -ing, inne z to + czasownik, a niektóre dopuszczają oba, ale zmieniają znaczenie. Warto zapamiętywać całe połączenia, nie same słówka.",
+      "life": "Przydaje się, kiedy opowiadasz o hobby, proponujesz spotkanie, planujesz wakacje lub wyjaśniasz, dlaczego czegoś nie zrobiłeś.",
+      "forms": [
+        "enjoy / avoid / suggest + -ing",
+        "want / decide / plan + to + base verb",
+        "stop doing = przestać coś robić",
+        "stop to do = zatrzymać się, żeby coś zrobić",
+        "remember doing = pamiętać czynność; remember to do = pamiętać o wykonaniu"
+      ],
+      "uses": [
+        "Upodobania: I enjoy reading.",
+        "Plany: We decided to leave early.",
+        "Różnica znaczeń: I stopped to buy coffee; I stopped drinking coffee."
+      ],
+      "tips": [
+        "Nie każdy czasownik ma tę samą zasadę.",
+        "Suggest doing, a nie suggest to do w tej konstrukcji.",
+        "Po przyimku typowo używamy -ing: interested in learning."
+      ],
+      "everyday": [
+        "I enjoy baking bread at weekends.",
+        "We stopped to buy some milk on the way home."
+      ],
+      "professional": [
+        "The team decided to review the records.",
+        "The lecturer suggested discussing the findings in pairs."
+      ]
+    },
+    {
+      "id": "relative-clauses",
+      "title": "Relative clauses",
+      "motto": "Który? Która? Co dokładnie masz na myśli?",
+      "idea": "Zdania względne pomagają wskazać osobę, rzecz lub miejsce oraz dodać informacje. Jeśli informacja identyfikuje obiekt, zwykle nie oddzielasz jej przecinkami. Jeśli tylko dopowiadasz coś o znanym obiekcie, stosujesz przecinki.",
+      "life": "Możesz opisać osobę, której imienia nie pamiętasz, szukać konkretnego produktu albo wyjaśnić, którego dokumentu dotyczy rozmowa.",
+      "forms": [
+        "who / that: people (defining)",
+        "which / that: things (defining)",
+        "where: places in suitable contexts",
+        "whose: possession",
+        "non-defining: commas + who/which/whose (not that)"
+      ],
+      "uses": [
+        "Identyfikacja: The woman who called me is my neighbour.",
+        "Dodatkowa informacja: My bike, which is ten years old, still works.",
+        "Posiadanie: The student whose bag is here has left."
+      ],
+      "tips": [
+        "Nie używaj that w non-defining relative clauses.",
+        "Możesz pominąć zaimek będący dopełnieniem w defining clause: the book (that) I bought.",
+        "Nie pomijaj zaimka będącego podmiotem: the person who called."
+      ],
+      "everyday": [
+        "This is the café where we first met.",
+        "The jacket that I ordered is too small."
+      ],
+      "professional": [
+        "The document which contains the figures is on the desk.",
+        "The lecturer, whose office is upstairs, will reply later."
+      ]
+    },
+    {
+      "id": "articles",
+      "title": "Articles: a, an, the & no article",
+      "motto": "Jakiś, ten konkretny, czy w ogóle?",
+      "idea": "A/an wprowadza jeden nieokreślony rzeczownik policzalny. The wskazuje coś rozpoznawalnego w danym kontekście. Gdy mówisz ogólnie o liczbie mnogiej lub rzeczowniku niepoliczalnym, często nie używasz przedimka.",
+      "life": "Zamawiasz jedzenie, opisujesz problem w hotelu albo piszesz raport. Przedimek pomaga odbiorcy zrozumieć, czy chodzi o dowolny obiekt, czy o konkretny.",
+      "forms": [
+        "a + consonant sound: a university",
+        "an + vowel sound: an hour",
+        "the + identifiable noun: the room we booked",
+        "no article + general plural/uncountable noun: Books are useful. / Water is essential."
+      ],
+      "uses": [
+        "Pierwsze wspomnienie: I bought a book.",
+        "Konkret: The book was expensive.",
+        "Ogólne stwierdzenie: Books can be expensive."
+      ],
+      "tips": [
+        "A/an zależy od dźwięku, nie litery.",
+        "Nie używaj a/an z niepoliczalnym information ani advice.",
+        "The nie zawsze znaczy, że rzecz była wcześniej wymieniona; może być oczywista z kontekstu."
+      ],
+      "everyday": [
+        "I need an umbrella.",
+        "The umbrella you lent me is broken."
+      ],
+      "professional": [
+        "The report contains useful information.",
+        "We booked a room near the university."
+      ]
+    },
+    {
+      "id": "causative",
+      "title": "Have / get something done",
+      "motto": "Nie robię sam. Zlecam komuś!",
+      "idea": "Have lub get z dopełnieniem i III formą pozwala opowiedzieć o zleceniu usługi. Nie musisz mówić, kto wykonał pracę. Czas wyrażasz przez formę have/get.",
+      "life": "Fryzjer, mechanik, naprawa telefonu, szycie ubrania lub serwis sprzętu. To zdanie powie, że ktoś wykonał usługę dla Ciebie, nie że zrobiłeś to własnoręcznie.",
+      "forms": [
+        "have/get + object + past participle",
+        "I have my hair cut every month.",
+        "I had my phone repaired yesterday.",
+        "I will have my bike serviced tomorrow."
+      ],
+      "uses": [
+        "Regularna usługa: She has her nails done every month.",
+        "Przeszłość: We got the boiler repaired.",
+        "Plan: I am having my glasses repaired tomorrow."
+      ],
+      "tips": [
+        "Nie myl I cut my hair (samodzielnie) z I had my hair cut (ktoś obciął).",
+        "Get jest często bardziej potoczne.",
+        "Have something done może też opisywać niechciane zdarzenie: He had his wallet stolen; nie oznacza wtedy zlecenia kradzieży."
+      ],
+      "everyday": [
+        "I had my coat cleaned before the wedding.",
+        "We are getting the kitchen painted next week."
+      ],
+      "professional": [
+        "The department had the equipment inspected.",
+        "We will have the documents translated by a specialist."
+      ]
+    },
+    {
+      "id": "comparisons",
+      "title": "Comparatives & superlatives",
+      "motto": "Lepsze, większe, najtańsze: porównuj z sensem!",
+      "idea": "Stopniowanie pozwala porównać cechy i wybrać opcję. Krótsze przymiotniki często dostają -er/-est, dłuższe more/most. Są wyjątki i formy nieregularne. As ... as pokazuje równość.",
+      "life": "Porównasz ceny telefonów, hotele, dojazdy, wyniki sportowe oraz różne propozycje na zajęciach.",
+      "forms": [
+        "cheap → cheaper → the cheapest",
+        "reliable → more reliable → the most reliable",
+        "good → better → the best; bad → worse → the worst",
+        "as + adjective + as; not as + adjective + as",
+        "comparative + than"
+      ],
+      "uses": [
+        "Porównanie dwóch opcji: This room is cheaper than that one.",
+        "Najwyższy stopień w grupie: This is the cheapest room in the hotel.",
+        "Równość: The two routes are as long as each other."
+      ],
+      "tips": [
+        "Nie łącz more z -er: more cheaper jest błędne.",
+        "Than służy do porównań; then dotyczy kolejności lub czasu.",
+        "W typowym superlative z rzeczownikiem używamy the."
+      ],
+      "everyday": [
+        "This jacket is more comfortable than my old one.",
+        "That is the best pizza I have ever tasted."
+      ],
+      "professional": [
+        "The revised form is clearer than the previous one.",
+        "This is the most reliable source in our bibliography."
+      ]
     }
   ],
   "questions": [
@@ -3268,6 +3640,1178 @@
         "might to"
       ],
       "feedback": "Możliwość, nie pewność."
+    },
+    {
+      "id": "g-universalis-reported-questions-1",
+      "group": "reported-questions",
+      "prompt": "She asked me where ___ (I / live). Use past reporting.",
+      "answer": "I lived",
+      "options": [
+        "I lived",
+        "did I live",
+        "I did live"
+      ],
+      "feedback": "Szyk zdania oznajmującego po where.",
+      "typed": true,
+      "answers": [
+        "I lived"
+      ]
+    },
+    {
+      "id": "g-universalis-reported-questions-2",
+      "group": "reported-questions",
+      "prompt": "He asked if ___ (we / be) ready at that moment. Use Past Simple.",
+      "answer": "we were",
+      "options": [
+        "we were",
+        "were we",
+        "we was"
+      ],
+      "feedback": "If wprowadza pytanie zamknięte, a szyk pozostaje prosty.",
+      "typed": true,
+      "answers": [
+        "we were"
+      ]
+    },
+    {
+      "id": "g-universalis-reported-questions-3",
+      "group": "reported-questions",
+      "prompt": "Report “What time does the shop close?” using past backshift: She asked ___.",
+      "answer": "what time the shop closed",
+      "options": [
+        "what time the shop closed",
+        "what time did the shop close",
+        "what time the shop closes?"
+      ],
+      "feedback": "Pytanie szczegółowe nie zachowuje szyku pytającego."
+    },
+    {
+      "id": "g-universalis-reported-questions-4",
+      "group": "reported-questions",
+      "prompt": "Report “Did you see the email?” with backshift: He asked whether I ___ the email.",
+      "answer": "had seen",
+      "options": [
+        "had seen",
+        "did see",
+        "have saw"
+      ],
+      "feedback": "Past Simple w cytacie przechodzi tu w Past Perfect."
+    },
+    {
+      "id": "g-universalis-reported-questions-5",
+      "group": "reported-questions",
+      "prompt": "Choose the natural reported question.",
+      "answer": "She asked why the meeting had ended.",
+      "options": [
+        "She asked why the meeting had ended.",
+        "She asked why had the meeting ended.",
+        "She asked why did the meeting end."
+      ],
+      "feedback": "Why + podmiot + czasownik."
+    },
+    {
+      "id": "g-universalis-reported-questions-6",
+      "group": "reported-questions",
+      "prompt": "Report “Is the lift working?” with backshift.",
+      "answer": "He asked if the lift was working.",
+      "options": [
+        "He asked if the lift was working.",
+        "He asked was the lift working.",
+        "He asked if was the lift working."
+      ],
+      "feedback": "If/whether i szyk oznajmujący."
+    },
+    {
+      "id": "g-universalis-reported-requests-1",
+      "group": "reported-requests",
+      "prompt": "She asked me ___ (wait) outside.",
+      "answer": "to wait",
+      "options": [
+        "to wait",
+        "waiting",
+        "wait"
+      ],
+      "feedback": "Ask + osoba + to + czasownik.",
+      "typed": true,
+      "answers": [
+        "to wait"
+      ]
+    },
+    {
+      "id": "g-universalis-reported-requests-2",
+      "group": "reported-requests",
+      "prompt": "He told us ___ (not / delete) the file.",
+      "answer": "not to delete",
+      "options": [
+        "not to delete",
+        "do not delete",
+        "not deleting"
+      ],
+      "feedback": "Przeczenie: not to + forma podstawowa.",
+      "typed": true,
+      "answers": [
+        "not to delete"
+      ]
+    },
+    {
+      "id": "g-universalis-reported-requests-3",
+      "group": "reported-requests",
+      "prompt": "Report “Please send me a copy.”",
+      "answer": "She asked me to send her a copy.",
+      "options": [
+        "She asked me to send her a copy.",
+        "She asked me send her a copy.",
+        "She asked to me sending a copy."
+      ],
+      "feedback": "Ask me to send; zaimek zależy od osoby."
+    },
+    {
+      "id": "g-universalis-reported-requests-4",
+      "group": "reported-requests",
+      "prompt": "Report “Do not touch my cake!”",
+      "answer": "He told me not to touch his cake.",
+      "options": [
+        "He told me not to touch his cake.",
+        "He told me to don't touch his cake.",
+        "He told that not touch his cake."
+      ],
+      "feedback": "Tell + osoba + not to."
+    },
+    {
+      "id": "g-universalis-reported-requests-5",
+      "group": "reported-requests",
+      "prompt": "The tutor ___ us to read the instructions.",
+      "answer": "told",
+      "options": [
+        "told",
+        "said",
+        "spoke"
+      ],
+      "feedback": "Tell łączy się z odbiorcą i bezokolicznikiem."
+    },
+    {
+      "id": "g-universalis-reported-requests-6",
+      "group": "reported-requests",
+      "prompt": "Which sentence reports a request rather than a question?",
+      "answer": "She asked me to close the window.",
+      "options": [
+        "She asked me to close the window.",
+        "She asked whether the window was closed.",
+        "She asked who had closed the window."
+      ],
+      "feedback": "Ask someone to do something relacjonuje prośbę."
+    },
+    {
+      "id": "g-universalis-modals-deduction-1",
+      "group": "modals-deduction",
+      "prompt": "Use must for a strong deduction: The lights are on and I can hear voices. Someone ___ (be) inside.",
+      "answer": "must be",
+      "options": [
+        "must be",
+        "must to be",
+        "must being"
+      ],
+      "feedback": "Must + forma podstawowa.",
+      "typed": true,
+      "answers": [
+        "must be"
+      ]
+    },
+    {
+      "id": "g-universalis-modals-deduction-2",
+      "group": "modals-deduction",
+      "prompt": "Use can't for a strong negative deduction: This ___ (be) my key; it is a completely different shape.",
+      "answer": "can't be",
+      "options": [
+        "can't be",
+        "mustn't to be",
+        "can't being"
+      ],
+      "feedback": "Can't be wyraża silne wykluczenie.",
+      "typed": true,
+      "answers": [
+        "can't be",
+        "cannot be"
+      ]
+    },
+    {
+      "id": "g-universalis-modals-deduction-3",
+      "group": "modals-deduction",
+      "prompt": "I have no idea where Sam is. He ___ be at the library.",
+      "answer": "might",
+      "options": [
+        "might",
+        "must to",
+        "might to"
+      ],
+      "feedback": "Might sygnalizuje możliwość."
+    },
+    {
+      "id": "g-universalis-modals-deduction-4",
+      "group": "modals-deduction",
+      "prompt": "Choose the sentence expressing a strong inference, not an obligation.",
+      "answer": "She must be tired after that long journey.",
+      "options": [
+        "She must be tired after that long journey.",
+        "She must submit the form by Friday.",
+        "She must not enter the room."
+      ],
+      "feedback": "Must be tired to wniosek z okoliczności."
+    },
+    {
+      "id": "g-universalis-modals-deduction-5",
+      "group": "modals-deduction",
+      "prompt": "Choose a strong negative inference.",
+      "answer": "That can't be the correct address.",
+      "options": [
+        "That can't be the correct address.",
+        "You mustn't park here.",
+        "You don't have to call."
+      ],
+      "feedback": "Can't be = to raczej niemożliwe."
+    },
+    {
+      "id": "g-universalis-modals-deduction-6",
+      "group": "modals-deduction",
+      "prompt": "The evidence is incomplete. Which wording expresses uncertainty?",
+      "answer": "It could be a duplicate entry.",
+      "options": [
+        "It could be a duplicate entry.",
+        "It is definitely a duplicate entry.",
+        "It must be deleted."
+      ],
+      "feedback": "Could be pozostawia możliwość."
+    },
+    {
+      "id": "g-universalis-modals-past-1",
+      "group": "modals-past",
+      "prompt": "Use should have: I regret not booking sooner. I ___ (book) sooner.",
+      "answer": "should have booked",
+      "options": [
+        "should have booked",
+        "should had booked",
+        "should have book"
+      ],
+      "feedback": "Should have + III forma.",
+      "typed": true,
+      "answers": [
+        "should have booked"
+      ]
+    },
+    {
+      "id": "g-universalis-modals-past-2",
+      "group": "modals-past",
+      "prompt": "Use might have: I am unsure whether she received it. She ___ (receive) the email.",
+      "answer": "might have received",
+      "options": [
+        "might have received",
+        "might has received",
+        "might have receive"
+      ],
+      "feedback": "Might have + III forma.",
+      "typed": true,
+      "answers": [
+        "might have received"
+      ]
+    },
+    {
+      "id": "g-universalis-modals-past-3",
+      "group": "modals-past",
+      "prompt": "The receipt is dated yesterday, so they ___ bought it yesterday. Choose a strong inference.",
+      "answer": "must have",
+      "options": [
+        "must have",
+        "must had",
+        "must to have"
+      ],
+      "feedback": "Must have + III forma oznacza mocny wniosek."
+    },
+    {
+      "id": "g-universalis-modals-past-4",
+      "group": "modals-past",
+      "prompt": "He was abroad all week. He ___ attended the local meeting in person. Choose a negative inference.",
+      "answer": "can't have",
+      "options": [
+        "can't have",
+        "mustn't to have",
+        "can't had"
+      ],
+      "feedback": "Can't have wyklucza przeszłe zdarzenie."
+    },
+    {
+      "id": "g-universalis-modals-past-5",
+      "group": "modals-past",
+      "prompt": "I had the opportunity but did not take it. I ___ applied for the course.",
+      "answer": "could have",
+      "options": [
+        "could have",
+        "could has",
+        "could to have"
+      ],
+      "feedback": "Could have może wyrażać niewykorzystaną możliwość."
+    },
+    {
+      "id": "g-universalis-modals-past-6",
+      "group": "modals-past",
+      "prompt": "Which sentence expresses retrospective criticism?",
+      "answer": "You should have checked the date.",
+      "options": [
+        "You should have checked the date.",
+        "You should check the date tomorrow.",
+        "You might check the date later."
+      ],
+      "feedback": "Should have wskazuje, co należało zrobić wcześniej."
+    },
+    {
+      "id": "g-universalis-used-to-1",
+      "group": "used-to",
+      "prompt": "I no longer live there. I ___ (live) in that flat. Use used to.",
+      "answer": "used to live",
+      "options": [
+        "used to live",
+        "use to live",
+        "used to living"
+      ],
+      "feedback": "Used to + forma podstawowa.",
+      "typed": true,
+      "answers": [
+        "used to live"
+      ]
+    },
+    {
+      "id": "g-universalis-used-to-2",
+      "group": "used-to",
+      "prompt": "Use the negative: I ___ (not / enjoy) coffee, but now I love it.",
+      "answer": "didn't use to enjoy",
+      "options": [
+        "didn't use to enjoy",
+        "didn't used to enjoy",
+        "didn't use to enjoying"
+      ],
+      "feedback": "Po didn't używamy use to.",
+      "typed": true,
+      "answers": [
+        "didn't use to enjoy",
+        "did not use to enjoy"
+      ]
+    },
+    {
+      "id": "g-universalis-used-to-3",
+      "group": "used-to",
+      "prompt": "___ you use to play tennis as a child?",
+      "answer": "Did",
+      "options": [
+        "Did",
+        "Do",
+        "Were"
+      ],
+      "feedback": "Pytanie o dawny zwyczaj: Did ... use to?"
+    },
+    {
+      "id": "g-universalis-used-to-4",
+      "group": "used-to",
+      "prompt": "Choose a sentence about a former state.",
+      "answer": "I used to be afraid of dogs.",
+      "options": [
+        "I used to be afraid of dogs.",
+        "I used to visit her yesterday once.",
+        "I am used to be afraid of dogs."
+      ],
+      "feedback": "Used to be opisuje dawny stan."
+    },
+    {
+      "id": "g-universalis-used-to-5",
+      "group": "used-to",
+      "prompt": "We used to ___ paper forms every day.",
+      "answer": "complete",
+      "options": [
+        "complete",
+        "completed",
+        "completing"
+      ],
+      "feedback": "Po used to forma podstawowa."
+    },
+    {
+      "id": "g-universalis-used-to-6",
+      "group": "used-to",
+      "prompt": "Choose the sentence that describes one completed visit.",
+      "answer": "I visited the museum yesterday.",
+      "options": [
+        "I visited the museum yesterday.",
+        "I used to visit the museum once yesterday.",
+        "I am used to visit the museum yesterday."
+      ],
+      "feedback": "Jednorazowe zdarzenie: Past Simple."
+    },
+    {
+      "id": "g-universalis-be-get-used-to-1",
+      "group": "be-get-used-to",
+      "prompt": "I find early mornings normal now. I am used to ___ (get) up early.",
+      "answer": "getting",
+      "options": [
+        "getting",
+        "get",
+        "got"
+      ],
+      "feedback": "To jest tu przyimkiem, po nim -ing.",
+      "typed": true,
+      "answers": [
+        "getting"
+      ]
+    },
+    {
+      "id": "g-universalis-be-get-used-to-2",
+      "group": "be-get-used-to",
+      "prompt": "Use get used to in Present Continuous: I ___ (get used to) the new timetable.",
+      "answer": "am getting used to",
+      "options": [
+        "am getting used to",
+        "am get used to",
+        "get used to be"
+      ],
+      "feedback": "Proces adaptacji w toku.",
+      "typed": true,
+      "answers": [
+        "am getting used to",
+        "'m getting used to"
+      ]
+    },
+    {
+      "id": "g-universalis-be-get-used-to-3",
+      "group": "be-get-used-to",
+      "prompt": "She is used to ___ in small flats.",
+      "answer": "living",
+      "options": [
+        "living",
+        "live",
+        "lived"
+      ],
+      "feedback": "Be used to + -ing."
+    },
+    {
+      "id": "g-universalis-be-get-used-to-4",
+      "group": "be-get-used-to",
+      "prompt": "I ___ work nights, but I no longer do. Choose the former habit.",
+      "answer": "used to",
+      "options": [
+        "used to",
+        "am used to",
+        "get used to"
+      ],
+      "feedback": "Used to + base verb = dawniej."
+    },
+    {
+      "id": "g-universalis-be-get-used-to-5",
+      "group": "be-get-used-to",
+      "prompt": "Which sentence describes an adjustment in progress?",
+      "answer": "I am getting used to the noise.",
+      "options": [
+        "I am getting used to the noise.",
+        "I am used to the noise.",
+        "I used to hear the noise."
+      ],
+      "feedback": "Getting used to pokazuje proces."
+    },
+    {
+      "id": "g-universalis-be-get-used-to-6",
+      "group": "be-get-used-to",
+      "prompt": "After several months, he is used to ___ schedule.",
+      "answer": "the new",
+      "options": [
+        "the new",
+        "work the new",
+        "worked the new"
+      ],
+      "feedback": "Po to może stać rzeczownik."
+    },
+    {
+      "id": "g-universalis-wish-if-only-1",
+      "group": "wish-if-only",
+      "prompt": "I do not have enough free time now. I wish I ___ (have) more.",
+      "answer": "had",
+      "options": [
+        "had",
+        "have",
+        "had had"
+      ],
+      "feedback": "Past Simple po wish opisuje nierealną teraźniejszość.",
+      "typed": true,
+      "answers": [
+        "had"
+      ]
+    },
+    {
+      "id": "g-universalis-wish-if-only-2",
+      "group": "wish-if-only",
+      "prompt": "I forgot the deadline yesterday. I wish I ___ (remember) it.",
+      "answer": "had remembered",
+      "options": [
+        "had remembered",
+        "remembered",
+        "have remembered"
+      ],
+      "feedback": "Past Perfect wyraża żal za przeszłością.",
+      "typed": true,
+      "answers": [
+        "had remembered"
+      ]
+    },
+    {
+      "id": "g-universalis-wish-if-only-3",
+      "group": "wish-if-only",
+      "prompt": "The neighbours keep shouting. I wish they ___ stop.",
+      "answer": "would",
+      "options": [
+        "would",
+        "will",
+        "have"
+      ],
+      "feedback": "Wish + would wyraża życzenie zmiany."
+    },
+    {
+      "id": "g-universalis-wish-if-only-4",
+      "group": "wish-if-only",
+      "prompt": "I am not at the seaside now. If only I ___ there.",
+      "answer": "were",
+      "options": [
+        "were",
+        "am",
+        "will be"
+      ],
+      "feedback": "Were w hipotetycznym życzeniu."
+    },
+    {
+      "id": "g-universalis-wish-if-only-5",
+      "group": "wish-if-only",
+      "prompt": "Choose a real hope for tomorrow, not an unreal wish.",
+      "answer": "I hope the weather improves tomorrow.",
+      "options": [
+        "I hope the weather improves tomorrow.",
+        "I wish the weather had improved yesterday.",
+        "If only I lived somewhere warmer."
+      ],
+      "feedback": "Hope dotyczy realnej możliwości."
+    },
+    {
+      "id": "g-universalis-wish-if-only-6",
+      "group": "wish-if-only",
+      "prompt": "Choose the sentence expressing regret about a completed decision.",
+      "answer": "I wish I had kept the receipt.",
+      "options": [
+        "I wish I had kept the receipt.",
+        "I wish I had a receipt now.",
+        "I hope I find the receipt."
+      ],
+      "feedback": "Had kept = żal dotyczący przeszłości."
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-1",
+      "group": "gerunds-infinitives",
+      "prompt": "I enjoy ___ (read) novels.",
+      "answer": "reading",
+      "options": [
+        "reading",
+        "to read",
+        "read"
+      ],
+      "feedback": "Enjoy + -ing.",
+      "typed": true,
+      "answers": [
+        "reading"
+      ]
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-2",
+      "group": "gerunds-infinitives",
+      "prompt": "We decided ___ (book) another hotel.",
+      "answer": "to book",
+      "options": [
+        "to book",
+        "booking",
+        "book"
+      ],
+      "feedback": "Decide + to + forma podstawowa.",
+      "typed": true,
+      "answers": [
+        "to book"
+      ]
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-3",
+      "group": "gerunds-infinitives",
+      "prompt": "She stopped ___ coffee because she could not sleep. She no longer drinks it.",
+      "answer": "drinking",
+      "options": [
+        "drinking",
+        "to drink",
+        "drink"
+      ],
+      "feedback": "Stop doing = przestać wykonywać czynność."
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-4",
+      "group": "gerunds-infinitives",
+      "prompt": "We paused our walk in order to have coffee. We stopped ___ coffee.",
+      "answer": "to have",
+      "options": [
+        "to have",
+        "having",
+        "have"
+      ],
+      "feedback": "Stop to do = zatrzymać się w jakimś celu."
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-5",
+      "group": "gerunds-infinitives",
+      "prompt": "The teacher suggested ___ the report together.",
+      "answer": "reading",
+      "options": [
+        "reading",
+        "to read",
+        "read"
+      ],
+      "feedback": "Suggest + -ing."
+    },
+    {
+      "id": "g-universalis-gerunds-infinitives-6",
+      "group": "gerunds-infinitives",
+      "prompt": "Do not forget your key when leaving. Remember ___ it.",
+      "answer": "to take",
+      "options": [
+        "to take",
+        "taking",
+        "take"
+      ],
+      "feedback": "Remember to do = pamiętać o wykonaniu."
+    },
+    {
+      "id": "g-universalis-relative-clauses-1",
+      "group": "relative-clauses",
+      "prompt": "Use whose: The person ___ (possessive relative pronoun) bicycle is outside has left.",
+      "answer": "whose",
+      "options": [
+        "whose",
+        "who",
+        "which"
+      ],
+      "feedback": "Whose wskazuje posiadanie.",
+      "typed": true,
+      "answers": [
+        "whose"
+      ]
+    },
+    {
+      "id": "g-universalis-relative-clauses-2",
+      "group": "relative-clauses",
+      "prompt": "Use where: This is the room ___ (place relative word) we met yesterday.",
+      "answer": "where",
+      "options": [
+        "where",
+        "who",
+        "whose"
+      ],
+      "feedback": "Where określa miejsce spotkania.",
+      "typed": true,
+      "answers": [
+        "where"
+      ]
+    },
+    {
+      "id": "g-universalis-relative-clauses-3",
+      "group": "relative-clauses",
+      "prompt": "My laptop, ___ I bought last year, has stopped working.",
+      "answer": "which",
+      "options": [
+        "which",
+        "that",
+        "who"
+      ],
+      "feedback": "Po przecinku w zdaniu dopowiadającym nie używamy that."
+    },
+    {
+      "id": "g-universalis-relative-clauses-4",
+      "group": "relative-clauses",
+      "prompt": "The person ___ wrote the report is here.",
+      "answer": "who",
+      "options": [
+        "who",
+        "where",
+        "whose"
+      ],
+      "feedback": "Who odnosi się do osoby będącej podmiotem."
+    },
+    {
+      "id": "g-universalis-relative-clauses-5",
+      "group": "relative-clauses",
+      "prompt": "Which sentence correctly omits the object relative pronoun?",
+      "answer": "The book I bought was expensive.",
+      "options": [
+        "The book I bought was expensive.",
+        "The person called me is here.",
+        "The room is upstairs I met him."
+      ],
+      "feedback": "W the book I bought zaimek that jest dopełnieniem i można go pominąć."
+    },
+    {
+      "id": "g-universalis-relative-clauses-6",
+      "group": "relative-clauses",
+      "prompt": "Which sentence adds extra information about an already identified person?",
+      "answer": "My sister, who lives in Leeds, is visiting.",
+      "options": [
+        "My sister, who lives in Leeds, is visiting.",
+        "The person who lives next door is visiting.",
+        "The person whose car is outside is visiting."
+      ],
+      "feedback": "Przecinki sygnalizują informację dodatkową."
+    },
+    {
+      "id": "g-universalis-articles-1",
+      "group": "articles",
+      "prompt": "Complete with a or an: I waited for ___ hour.",
+      "answer": "an",
+      "options": [
+        "an",
+        "a",
+        "the"
+      ],
+      "feedback": "Hour zaczyna się dźwiękiem samogłoskowym.",
+      "typed": true,
+      "answers": [
+        "an"
+      ]
+    },
+    {
+      "id": "g-universalis-articles-2",
+      "group": "articles",
+      "prompt": "Complete with a or an: She works at ___ university.",
+      "answer": "a",
+      "options": [
+        "a",
+        "an",
+        "the"
+      ],
+      "feedback": "University zaczyna się dźwiękiem /j/.",
+      "typed": true,
+      "answers": [
+        "a"
+      ]
+    },
+    {
+      "id": "g-universalis-articles-3",
+      "group": "articles",
+      "prompt": "I bought a lamp yesterday. ___ lamp is already broken.",
+      "answer": "The",
+      "options": [
+        "The",
+        "A",
+        "An"
+      ],
+      "feedback": "Mowa o tej samej, zidentyfikowanej lampie."
+    },
+    {
+      "id": "g-universalis-articles-4",
+      "group": "articles",
+      "prompt": "Choose the general statement about books.",
+      "answer": "Books are useful.",
+      "options": [
+        "Books are useful.",
+        "A books are useful.",
+        "An books are useful."
+      ],
+      "feedback": "Ogólna liczba mnoga bez przedimka."
+    },
+    {
+      "id": "g-universalis-articles-5",
+      "group": "articles",
+      "prompt": "Choose the correct expression.",
+      "answer": "some useful advice",
+      "options": [
+        "some useful advice",
+        "an useful advice",
+        "a useful advice"
+      ],
+      "feedback": "Advice jest niepoliczalne."
+    },
+    {
+      "id": "g-universalis-articles-6",
+      "group": "articles",
+      "prompt": "We booked one room yesterday. ___ room we booked has a balcony.",
+      "answer": "The",
+      "options": [
+        "The",
+        "A",
+        "An"
+      ],
+      "feedback": "Zdanie względne identyfikuje konkretny pokój."
+    },
+    {
+      "id": "g-universalis-causative-1",
+      "group": "causative",
+      "prompt": "A technician repaired my phone. I had my phone ___ (repair).",
+      "answer": "repaired",
+      "options": [
+        "repaired",
+        "repair",
+        "repairing"
+      ],
+      "feedback": "Dopełnienie + III forma.",
+      "typed": true,
+      "answers": [
+        "repaired"
+      ]
+    },
+    {
+      "id": "g-universalis-causative-2",
+      "group": "causative",
+      "prompt": "Use Past Simple of have: Yesterday I ___ (have) my hair cut.",
+      "answer": "had",
+      "options": [
+        "had",
+        "have",
+        "has"
+      ],
+      "feedback": "Have zmienia się zgodnie z czasem.",
+      "typed": true,
+      "answers": [
+        "had"
+      ]
+    },
+    {
+      "id": "g-universalis-causative-3",
+      "group": "causative",
+      "prompt": "I paid a mechanic to service my car. Choose the equivalent.",
+      "answer": "I had my car serviced.",
+      "options": [
+        "I had my car serviced.",
+        "I serviced my car myself.",
+        "I had serviced my car myself."
+      ],
+      "feedback": "Have + object + III forma opisuje usługę."
+    },
+    {
+      "id": "g-universalis-causative-4",
+      "group": "causative",
+      "prompt": "We will have the windows ___ next week.",
+      "answer": "cleaned",
+      "options": [
+        "cleaned",
+        "clean",
+        "cleaning"
+      ],
+      "feedback": "Po dopełnieniu III forma."
+    },
+    {
+      "id": "g-universalis-causative-5",
+      "group": "causative",
+      "prompt": "Choose the informal equivalent of “I had my laptop repaired”.",
+      "answer": "I got my laptop repaired.",
+      "options": [
+        "I got my laptop repaired.",
+        "I got repaired my laptop.",
+        "I got my laptop repair."
+      ],
+      "feedback": "Get + object + past participle."
+    },
+    {
+      "id": "g-universalis-causative-6",
+      "group": "causative",
+      "prompt": "Which sentence describes an unwanted event rather than an arranged service?",
+      "answer": "He had his wallet stolen on the train.",
+      "options": [
+        "He had his wallet stolen on the train.",
+        "He had his shoes repaired.",
+        "He had his suit cleaned."
+      ],
+      "feedback": "Kontekst wskazuje zdarzenie niechciane."
+    },
+    {
+      "id": "g-universalis-comparisons-1",
+      "group": "comparisons",
+      "prompt": "This ticket costs less. It is ___ (cheap) than the other one.",
+      "answer": "cheaper",
+      "options": [
+        "cheaper",
+        "more cheaper",
+        "cheapest"
+      ],
+      "feedback": "Cheap + -er.",
+      "typed": true,
+      "answers": [
+        "cheaper"
+      ]
+    },
+    {
+      "id": "g-universalis-comparisons-2",
+      "group": "comparisons",
+      "prompt": "Of all three options, this is the ___ (reliable).",
+      "answer": "most reliable",
+      "options": [
+        "most reliable",
+        "more reliable",
+        "reliablest"
+      ],
+      "feedback": "Dłuższy przymiotnik: most reliable.",
+      "typed": true,
+      "answers": [
+        "most reliable"
+      ]
+    },
+    {
+      "id": "g-universalis-comparisons-3",
+      "group": "comparisons",
+      "prompt": "My new phone is ___ than my old one. Use the comparative of good.",
+      "answer": "better",
+      "options": [
+        "better",
+        "gooder",
+        "best"
+      ],
+      "feedback": "Good → better."
+    },
+    {
+      "id": "g-universalis-comparisons-4",
+      "group": "comparisons",
+      "prompt": "The two rooms are equally large. They are ___ each other.",
+      "answer": "as large as",
+      "options": [
+        "as large as",
+        "larger as",
+        "as larger than"
+      ],
+      "feedback": "As + adjective + as."
+    },
+    {
+      "id": "g-universalis-comparisons-5",
+      "group": "comparisons",
+      "prompt": "Which sentence compares exactly two options?",
+      "answer": "The train is faster than the bus.",
+      "options": [
+        "The train is faster than the bus.",
+        "The train is the fastest in the country.",
+        "The train is fast."
+      ],
+      "feedback": "Comparative + than."
+    },
+    {
+      "id": "g-universalis-comparisons-6",
+      "group": "comparisons",
+      "prompt": "Choose the correct superlative of bad.",
+      "answer": "the worst",
+      "options": [
+        "the worst",
+        "the baddest",
+        "the most worse"
+      ],
+      "feedback": "Bad → worse → worst."
+    },
+    {
+      "id": "g-universalis-review-1",
+      "group": "reported-review",
+      "prompt": "Use backshift: “Where are you going?” She asked where I ___.",
+      "answer": "was going",
+      "options": [
+        "was going",
+        "am going",
+        "was I going"
+      ],
+      "feedback": "Pytanie zależne ma szyk oznajmujący."
+    },
+    {
+      "id": "g-universalis-review-2",
+      "group": "reported-review",
+      "prompt": "“Please do not call me tonight.” He asked me ___ him that night.",
+      "answer": "not to call",
+      "options": [
+        "not to call",
+        "to not calling",
+        "not call"
+      ],
+      "feedback": "Ask + osoba + not to."
+    },
+    {
+      "id": "g-universalis-review-3",
+      "group": "reported-review",
+      "prompt": "“I have paid.” She said she ___ paid. Use backshift.",
+      "answer": "had",
+      "options": [
+        "had",
+        "has",
+        "have"
+      ],
+      "feedback": "Present Perfect w cytacie zmienia się tutaj na Past Perfect."
+    },
+    {
+      "id": "g-universalis-review-4",
+      "group": "reported-review",
+      "prompt": "“Are you busy?” He asked ___ I was busy.",
+      "answer": "whether",
+      "options": [
+        "whether",
+        "what",
+        "where"
+      ],
+      "feedback": "Whether wprowadza pytanie zamknięte."
+    },
+    {
+      "id": "g-universalis-review-5",
+      "group": "modals-review",
+      "prompt": "I regret missing the appointment. Use should have: I ___ (attend).",
+      "answer": "should have attended",
+      "options": [
+        "should have attended",
+        "should attend",
+        "should had attended"
+      ],
+      "feedback": "Żal dotyczący przeszłości.",
+      "typed": true,
+      "answers": [
+        "should have attended"
+      ]
+    },
+    {
+      "id": "g-universalis-review-6",
+      "group": "modals-review",
+      "prompt": "Use can't for a strong negative deduction: That ___ (be) my bag; mine is red.",
+      "answer": "can't be",
+      "options": [
+        "can't be",
+        "mustn't to be",
+        "can't being"
+      ],
+      "feedback": "Can't be wyraża wykluczenie.",
+      "typed": true,
+      "answers": [
+        "can't be",
+        "cannot be"
+      ]
+    },
+    {
+      "id": "g-universalis-review-7",
+      "group": "modals-review",
+      "prompt": "The cause is not certain. The figures ___ have been copied incorrectly.",
+      "answer": "might",
+      "options": [
+        "might",
+        "must to",
+        "might to"
+      ],
+      "feedback": "Might have + III forma wyraża możliwość w przeszłości."
+    },
+    {
+      "id": "g-universalis-review-8",
+      "group": "modals-review",
+      "prompt": "Choose a sentence expressing an obligation, not a deduction.",
+      "answer": "You must complete the form.",
+      "options": [
+        "You must complete the form.",
+        "You must be tired.",
+        "You must have forgotten."
+      ],
+      "feedback": "Must complete to obowiązek w kontekście polecenia."
+    },
+    {
+      "id": "g-universalis-review-9",
+      "group": "structures-review",
+      "prompt": "I no longer ride to work. Use used to: I ___ (cycle) every day.",
+      "answer": "used to cycle",
+      "options": [
+        "used to cycle",
+        "am used to cycling",
+        "used to cycling"
+      ],
+      "feedback": "Used to + forma podstawowa opisuje dawny zwyczaj.",
+      "typed": true,
+      "answers": [
+        "used to cycle"
+      ]
+    },
+    {
+      "id": "g-universalis-review-10",
+      "group": "structures-review",
+      "prompt": "My new job is becoming familiar. I am getting used to ___ (work) here.",
+      "answer": "working",
+      "options": [
+        "working",
+        "work",
+        "worked"
+      ],
+      "feedback": "Po przyimku to użyj -ing.",
+      "typed": true,
+      "answers": [
+        "working"
+      ]
+    },
+    {
+      "id": "g-universalis-review-11",
+      "group": "structures-review",
+      "prompt": "I regret buying this coat. I wish I ___ bought it.",
+      "answer": "had not",
+      "options": [
+        "had not",
+        "have not",
+        "did not"
+      ],
+      "feedback": "Past Perfect dla żalu o przeszłość."
+    },
+    {
+      "id": "g-universalis-review-12",
+      "group": "structures-review",
+      "prompt": "We stopped walking because we wanted a snack. We stopped ___ a snack.",
+      "answer": "to buy",
+      "options": [
+        "to buy",
+        "buying",
+        "buy"
+      ],
+      "feedback": "Stop to do oznacza zatrzymać się w celu."
+    },
+    {
+      "id": "g-universalis-review-13",
+      "group": "structures-review",
+      "prompt": "My car, ___ is ten years old, still runs well.",
+      "answer": "which",
+      "options": [
+        "which",
+        "that",
+        "who"
+      ],
+      "feedback": "Non-defining: which, nie that."
+    },
+    {
+      "id": "g-universalis-review-14",
+      "group": "structures-review",
+      "prompt": "Choose the phrase with the correct article.",
+      "answer": "an honest mistake",
+      "options": [
+        "an honest mistake",
+        "a honest mistake",
+        "an university"
+      ],
+      "feedback": "Liczy się dźwięk, nie litera."
+    },
+    {
+      "id": "g-universalis-review-15",
+      "group": "structures-review",
+      "prompt": "A mechanic fixed my bike. I had my bike ___.",
+      "answer": "fixed",
+      "options": [
+        "fixed",
+        "fixing",
+        "fix"
+      ],
+      "feedback": "Have + object + III forma."
+    },
+    {
+      "id": "g-universalis-review-16",
+      "group": "structures-review",
+      "prompt": "This is ___ option of the three. Use the superlative of good.",
+      "answer": "the best",
+      "options": [
+        "the best",
+        "the better",
+        "the goodest"
+      ],
+      "feedback": "Good → better → the best."
     }
   ],
   "worlds": [
@@ -3318,7 +4862,9 @@
       "description": "Advice, permission, obligations and possibility.",
       "topics": [
         "modals-obligation",
-        "modals-possibility"
+        "modals-possibility",
+        "modals-deduction",
+        "modals-past"
       ]
     },
     {
@@ -3326,14 +4872,25 @@
       "title": "World of Reported Speech",
       "description": "Pass on what someone said.",
       "topics": [
-        "reported-statements"
+        "reported-statements",
+        "reported-questions",
+        "reported-requests"
       ]
     },
     {
       "id": "structures",
       "title": "World of Structures",
       "description": "Build more natural and precise sentences.",
-      "topics": []
+      "topics": [
+        "used-to",
+        "be-get-used-to",
+        "wish-if-only",
+        "gerunds-infinitives",
+        "relative-clauses",
+        "articles",
+        "causative",
+        "comparisons"
+      ]
     }
   ]
 }
