@@ -56,3 +56,10 @@ Owner approved streamlining and stage icons. Four unit tiles replace nine. Vocab
 Tests run: Node engine 4800 sets PASS; Node exam 1800 papers PASS; Chromium in-memory six unit screens with four icons, 36 flashcard configurations, 48 practice paths, 12 complete mixed sessions and scope-preserving returns, search/filter, grammar and mobile width PASS; Chromium 18 full exam flows at 390 px PASS. HTTP smoke blocked by ERR_BLOCKED_BY_ADMINISTRATOR; real module imports, service worker, offline, Safari and academic acceptance not verified. Legacy Match it remains a multiple-choice exercise pending BUILD 002. Long-term My Progress remains BUILD 003.
 
 Deployment: preserve main c9b4ad9f12f5a19d45154256e82f4187bd9e5dbb, stage candidate, verify hashes, non-force update of main and check Pages workflow. Owner test before student distribution.
+
+
+# BUILD 001.4 / SHOWCASE v0.5 — 2026-12-15
+
+Scope: premium Academic Command home, icons, source attribution and prototype notice, bordered 46px Back controls, Polish-default bilingual interface (UI only, local preference where supported). Language switch preserves answers and active sessions. Content, engines and exam questions unchanged. Cache updated to include app/interface.js. Baseline f1e68bafb8d1bc11812bf3d1da86b44f2f23472e. Prior build must be retained on a backup branch before updating main.
+
+Tests run: Node engine 4800 sets PASS; Node exam 1800 papers PASS; Chromium in-memory dom_smoke (six units, flashcards, 48 practice paths, 12 mixed sessions, grammar, mobile width) PASS; exam_dom (18 full papers, scoring, unanswered confirmation, review, Check containment) PASS; showcase_dom (PL default, EN toggle, navigation, four icons, unchanged content, answer retention, Back target >=44px, 390px width) PASS. Visual screenshots checked at 390px. HTTP/route-backed Chromium blocked by environment ERR_BLOCKED_BY_ADMINISTRATOR; real origin storage persistence, Safari, PWA and offline not tested. No academic approval or official university endorsement implied. GitHub Pages deployment to be confirmed after commit. No changes to Match It or My Progress roadmap.
