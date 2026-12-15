@@ -1,5 +1,5 @@
 # LEXICON | Project Bible
-**v0.8 · 2026-12-15 · FOUNDATION / NAVIGATION**
+**v0.11 · 2026-12-15 · EXAM FACTORY**
 English for Fire & Safety Professionals
 
 ## 01. Wizja i tożsamość
@@ -400,3 +400,13 @@ Bazowy commit main: `9d862e0d732c5b8296b51ce96da732439f9592f8`. Zachować dział
 - Road Accidents: dodano 35 autorskich zdań kontekstowych, trzy niezależne teksty z lukami, trzy teksty do czytania, po cztery pytania True/False i cztery zamknięte pytania czytania na wersję. A/B/C, 40 pkt, 36 odpowiedzi, losowanie zgodne z istniejącym silnikiem. Teksty dydaktyczne fikcyjne, bez instrukcji prowadzenia działań ratowniczych. Łącznie 21 arkuszy. Inne osiem kolokwiów semestru 3 nadal w opracowaniu (24 warianty docelowo). Nie kopiowano pełnych glosariuszy, tekstów, ćwiczeń ani kluczy źródłowych. Terminy i znaczenia pozostają do weryfikacji dydaktycznej; kompletność sylabusowa niepotwierdzona.
 - Kontrola: porównanie wcześniejszego ZIP, niezmienione dotychczasowe terminy, 18 arkuszy, CSS i oba silniki. Node: 4800 zestawów bazowych, 2400 zestawów rozszerzenia, 2100 arkuszy (300 nowych), support PASS. Chromium in-memory: 21 pełnych arkuszy, 30 rozszerzonych/startowych jednostek, 48 ścieżek i 12 sesji mixed semestru 1, gramatyka, SHOWCASE, FOUNDATION, NAVIGATION PASS. Testy rzeczywistego HTTP, Safari, PWA/offline i syntezy pozostają otwarte. Nie deklarujemy formalnego zatwierdzenia materiałów.
 - Bazowy commit 77472fdf3c327680117f974930f53b12ed20edb0; wydanie lokalne v0.8, do chronionego wdrożenia po zabezpieczeniu poprzedniego buildu. Następny etap: pełne arkusze dla pozostałych ośmiu rozdziałów semestru 3 i dalsza rozbudowa terminologiczna, następnie pozostałe semestry i gramatyka.
+
+---
+
+## 17. Aktualizacja 15.12.2026 — BUILD 001.9 / EXAM FACTORY (Project Bible v0.11)
+
+- D-034 — na prośbę właściciela dodano dokładny podpis „designed by A.Balcerek” w istniejącej stopce. Podpis w O projekcie i inicjały J.W. pozostają bez zmian. Design lock obowiązuje.
+- EXAM FACTORY: 24 nowe autorskie arkusze w rozdziałach 2–9 semestru 3, 27 arkuszy semestru 3 łącznie, 45 w całej aplikacji. Każdy po 40 pkt/36 odpowiedzi, 5 sekcji; zachowane poprzednie 21 wersji. Sekcje B i C zawierają krótkie angielskie wskazówki znaczeniowe ułatwiające rozróżnienie podobnych terminów; teksty fikcyjne, bez procedur operacyjnych. 24 teksty czytania, 24 cloze, 96 T/F, 96 MC, 251 kontekstowych pozycji B na bazie autorskich przykładów. Różne kolejności T/F i losowanie części leksykalnej. Nie kopiowano tekstów, ćwiczeń ani kluczy źródłowych.
+- 935 pozycji słownikowych (615 Essential) bez zmian liczebności. Doprecyzowano uwagę przy railway guard (SOK w skrypcie, możliwe inne rozumienie w UK), odpowiednik roboczy nie jest punktowany w nowych kolokwiach. Pozostałe terminy, ID, gramatyka, CSS i oba silniki niezmienione. Materiały wymagają akceptacji terminologicznej i dydaktycznej, nie są formalnym egzaminem.
+- Testy: Node 4500 arkuszy, 2400 zestawów rozszerzenia i support PASS; Chromium in-memory 45 pełnych arkuszy 390 px, 30 rozszerzonych/startowych jednostek, 27 menu kolokwiów semestru 3, podpis PL/EN PASS. Test 4800 zestawów bazowych nie zakończył się przed limitem czasu połączonego uruchomienia, nie uznajemy za zaliczony w tym buildzie. HTTP/Safari/PWA/offline, głos urządzenia i akceptacja merytoryczna nadal otwarte.
+- Bazowy commit e23323ecb692245ab199735e2464e61af1b7d53e. Następny etap: pogłębienie semestru 4, później semestrów 5 i 7 oraz gramatyki.

@@ -84,3 +84,15 @@ Owner-approved UI freeze and discreet credit on About page. New separate starter
 - Road Accidents: 35 contextual items, three original reading and cloze variants; 21 examinations overall. Remaining eight units in Semester 3 awaiting exams. Vocabulary remains draft pending academic review.
 - Frozen stylesheet and scoring engines unchanged. Node tests: 4800 baseline + 2400 expansion sets, 2100 papers, support PASS. In-memory Chromium: 21 full examination flows, all 30 expansion units, 48 baseline practice paths, 12 baseline mixed sessions, grammar, language and navigation, personal revision PASS. Real device audio, storage, HTTP/PWA/offline and Safari not tested. No official endorsement asserted.
 - Baseline 77472fdf3c327680117f974930f53b12ed20edb0. Preserve before release; no force push.
+
+
+## BUILD 001.9 / EXAM FACTORY v0.9
+Date: 2026-12-15 · release candidate
+
+Owner approved DEPTH and requested a discrete footer signature: `designed by A.Balcerek`. Added exact signature in existing footer in PL/EN; design remains locked. About credit and J.W. initials retained.
+
+Semester 3: 24 new original 40-point papers (A/B/C for eight remaining units), 24 reading passages (123–138 words), 24 cloze passages with eight English meaning cues per passage, 96 true/false statements and 96 multiple-choice reading questions. Section B uses 251 distinct existing original example sentences enhanced with English meaning cues, sampled by the existing engine. This is scaffolded practice, not a secure exam or new source textbook; passages are fictional educational reports, not operational instructions. All 27 semester 3 papers and all 18 semester 1 papers are available; 45 total. No additional terms; 935 vocabulary positions, 615 essential. Railway guard note added to preserve source-specific SOK sense while flagging the British railway staff ambiguity; excluded from automatic exam scoring pending review. ID and translations unchanged. Other vocabulary and previous 21 versions unchanged.
+
+Tests: Node exam 4500 papers PASS; expansion 2400 sets PASS; support mock PASS. Chromium in-memory 45 complete exam flows at 390px PASS; 30 expansion units, all 27 new-semester exam menus and signature PL/EN PASS. Comparison: CSS, all previous 21 versions, original base, 935 term IDs, engines and icons unchanged, one note added. Baseline 4800-set Node test was started but the combined run timed out before it reported a result; not counted as passed for this build. Actual HTTP, Safari, PWA/offline, pronunciation and academic review remain pending. No claim of academic completeness or institutional endorsement.
+
+Base e23323ecb692245ab199735e2464e61af1b7d53e. Preserve backup before fast-forward, update cache, deploy atomically.

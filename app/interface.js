@@ -18,3 +18,5 @@ export function initialiseInterface(){document.querySelector('#language-switch')
 
 labels.set('Expanded vocabulary · Under academic review','Rozbudowana baza słownictwa · do weryfikacji dydaktycznej');
 labels.set('001.8 · Depth — expanded Semester 3 and Road Accidents exams','001.8 · Depth — rozbudowany semestr 3 i kolokwia Road Accidents');
+
+labels.set('001.9 · Exam Factory — all Semester 3 practice exams','001.9 · Exam Factory — wszystkie próbne kolokwia semestru 3');

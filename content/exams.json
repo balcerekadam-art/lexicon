@@ -2369,6 +2369,2762 @@
           ]
         }
       ]
+    },
+    "s3-02": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "Railway incident reporting",
+          "cloze": "The report describes a [[s3-02-001]] (train leaving its rails) involving a [[s3-02-014]] (train carrying goods). A damaged [[s3-02-019]] (rail wagon with a liquid tank) was photographed beside the [[s3-02-002]] (metal rails and supporting structure). The [[s3-02-020]] (organisation responsible for rail infrastructure) supplied a site map showing the [[s3-02-009]] (raised earth structure supporting the line). The operator announced a [[s3-02-033]] (temporary halt to a service), and the [[s3-02-035]] (person coordinating the incident) recorded the update.",
+          "readingTitle": "A disruption without a confirmed cause",
+          "reading": "A railway company published a short statement after a freight train left the track. The statement confirmed that several wagons had been damaged, but it did not identify a cause. An earlier social media post had suggested a signalling failure. The company explained that this suggestion was not part of its verified findings. The local authority arranged replacement buses for passengers whose usual services had been suspended.\n\nAt a subsequent meeting, representatives compared the railway operator's statement with the infrastructure manager's report. The latter described damage to the track and an embankment, whereas the former concentrated on disruption to services. Both documents were relevant, but neither established why the train had derailed. The final public summary separated confirmed facts, arrangements for travellers and questions still under investigation.",
+          "tf": [
+            {
+              "prompt": "A signalling failure was established as the cause.",
+              "answer": "False",
+              "feedback": "It was an unverified suggestion."
+            },
+            {
+              "prompt": "Both documents established the cause.",
+              "answer": "False",
+              "feedback": "Neither document established why the train derailed."
+            },
+            {
+              "prompt": "Replacement buses were arranged.",
+              "answer": "True",
+              "feedback": "The local authority arranged them for passengers."
+            },
+            {
+              "prompt": "The damaged wagons were mentioned in the company statement.",
+              "answer": "True",
+              "feedback": "The opening paragraph confirms damage to wagons."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Which service was involved?",
+              "answer": "A freight train",
+              "options": [
+                "A freight train",
+                "A passenger ferry",
+                "A replacement bus"
+              ],
+              "feedback": "The statement identifies a freight train."
+            },
+            {
+              "prompt": "What did the infrastructure report focus on?",
+              "answer": "Physical damage to railway infrastructure",
+              "options": [
+                "Physical damage to railway infrastructure",
+                "The passengers' ticket prices",
+                "The final cause of the accident"
+              ],
+              "feedback": "It described the track and embankment."
+            },
+            {
+              "prompt": "Why were both documents relevant?",
+              "answer": "They provided different kinds of information",
+              "options": [
+                "They provided different kinds of information",
+                "They contained identical conclusions",
+                "They replaced the investigation"
+              ],
+              "feedback": "One addressed infrastructure and the other service disruption."
+            },
+            {
+              "prompt": "What distinguishes the final summary?",
+              "answer": "It separates facts from unresolved questions",
+              "options": [
+                "It separates facts from unresolved questions",
+                "It presents rumours as conclusions",
+                "It excludes travel arrangements"
+              ],
+              "feedback": "The final sentence describes the three categories."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Railway vocabulary in a technical archive",
+          "cloze": "The diagram labels the [[s3-02-013]] (powered rail vehicle that pulls wagons) and a passenger [[s3-02-015]] (rail vehicle carrying passengers). A separate drawing shows a set of [[s3-02-016]] (movable rail sections that change a train's route) and a [[s3-02-003]] (road and railway intersection at the same level). The glossary defines [[s3-02-022]] (electrical energy for train propulsion) and [[s3-02-021]] (electrical connection to ground). The museum archive also contains a photograph of a [[s3-02-036]] (raised area beside tracks for boarding) and a historic [[s3-02-028]] (train used for assistance or recovery).",
+          "readingTitle": "Two documents with different purposes",
+          "reading": "A railway museum asked a group of language students to prepare captions for its digital collection. The archive included images of passenger carriages, locomotives and signalling equipment. The curator wanted the captions to describe the objects accurately without suggesting that historical equipment was identical to modern equipment. One photograph had been labelled as a locomotive, although it actually showed a passenger coach. The students corrected the caption after comparing it with the original catalogue.\n\nA different image showed railway points. Instead of calling them a crossing, the students consulted a technical glossary. The curator also supplied a modern document about electrical terminology, which was kept separate from the historical captions. By the end of the project, the students had produced a bilingual index that could be searched by object type or by period.",
+          "tf": [
+            {
+              "prompt": "The students prepared digital captions.",
+              "answer": "True",
+              "feedback": "The curator requested captions for the digital collection."
+            },
+            {
+              "prompt": "A technical glossary helped identify railway points.",
+              "answer": "True",
+              "feedback": "The students consulted the glossary."
+            },
+            {
+              "prompt": "Modern electrical information was inserted into historical captions.",
+              "answer": "False",
+              "feedback": "It was kept separate."
+            },
+            {
+              "prompt": "The locomotive label was correct.",
+              "answer": "False",
+              "feedback": "The photograph showed a passenger coach."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the main purpose of the project?",
+              "answer": "Create accurate catalogue captions",
+              "options": [
+                "Create accurate catalogue captions",
+                "Design railway signals",
+                "Determine the cause of a derailment"
+              ],
+              "feedback": "The museum requested captions and an index."
+            },
+            {
+              "prompt": "What helped correct the coach caption?",
+              "answer": "The original catalogue",
+              "options": [
+                "The original catalogue",
+                "A passenger timetable",
+                "A newspaper headline"
+              ],
+              "feedback": "The catalogue identified the object."
+            },
+            {
+              "prompt": "Why was the modern document kept separate?",
+              "answer": "It was not a historical caption",
+              "options": [
+                "It was not a historical caption",
+                "It contained passenger names",
+                "It had no electrical terminology"
+              ],
+              "feedback": "The archive distinguished modern information from historical material."
+            },
+            {
+              "prompt": "How could the finished index be searched?",
+              "answer": "By object type or period",
+              "options": [
+                "By object type or period",
+                "Only by train number",
+                "Only by the students' names"
+              ],
+              "feedback": "The last sentence describes the search categories."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Passenger services and communication",
+          "cloze": "Following a [[s3-02-023]] (collision between vehicles facing each other), the fictional exercise records a [[s3-02-034]] (movement of passengers away from danger). The [[s3-02-006]] (document listing passengers) is available at the [[s3-02-029]] (location for incident coordination). The map identifies an [[s3-02-007]] (way to reach the site), while [[s3-02-031]] (personnel responsible for railway signals) provide updates. The [[s3-02-011]] (company running rail services) explains the resulting [[s3-02-012]] (interruption to normal transport).",
+          "readingTitle": "A notice that travellers can understand",
+          "reading": "During a fictional transport exercise, a station manager received a notice about a serious railway incident. The technical message contained several unfamiliar abbreviations, so the manager asked a communications officer to prepare a second version for travellers. The public notice explained which services were unavailable and where further travel information could be obtained. It did not repeat the technical details, which belonged in a separate incident record.\n\nThe first draft said that all trains in the region were cancelled. A timetable specialist pointed out that only two routes were affected. The revised notice named those routes and distinguished cancellation from delay. A second correction removed a sentence that implied every passenger had been accounted for. The exercise ended with a discussion of how public information can remain both accessible and precise.",
+          "tf": [
+            {
+              "prompt": "The final notice retained an unsupported statement about all passengers.",
+              "answer": "False",
+              "feedback": "The second correction removed it."
+            },
+            {
+              "prompt": "The notice repeated every technical detail.",
+              "answer": "False",
+              "feedback": "Technical details stayed in the incident record."
+            },
+            {
+              "prompt": "The manager requested a version for travellers.",
+              "answer": "True",
+              "feedback": "A second version was requested for the public."
+            },
+            {
+              "prompt": "Only two routes were affected.",
+              "answer": "True",
+              "feedback": "The timetable specialist clarified this."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was the second notice prepared?",
+              "answer": "To make information accessible to travellers",
+              "options": [
+                "To make information accessible to travellers",
+                "To replace the incident record",
+                "To advertise railway equipment"
+              ],
+              "feedback": "The technical message was difficult for travellers."
+            },
+            {
+              "prompt": "What error appeared in the first draft?",
+              "answer": "It said all regional trains were cancelled",
+              "options": [
+                "It said all regional trains were cancelled",
+                "It named the correct routes",
+                "It distinguished delay from cancellation"
+              ],
+              "feedback": "Only two routes were affected."
+            },
+            {
+              "prompt": "Who identified the timetable error?",
+              "answer": "A timetable specialist",
+              "options": [
+                "A timetable specialist",
+                "A museum curator",
+                "A ticket inspector in the passage"
+              ],
+              "feedback": "The second paragraph identifies the specialist."
+            },
+            {
+              "prompt": "What was the overall lesson?",
+              "answer": "Public information must be accessible and precise",
+              "options": [
+                "Public information must be accessible and precise",
+                "Technical terms must never be used anywhere",
+                "Every cancellation is a delay"
+              ],
+              "feedback": "The closing discussion concerns both accessibility and precision."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s3-02-001",
+          "prompt": "The railway operator issued a statement about the ___ (train leaving its rails)."
+        },
+        {
+          "termId": "s3-02-003",
+          "prompt": "A warning sign was missing at the ___ (road and railway intersection at the same level)."
+        },
+        {
+          "termId": "s3-02-004",
+          "prompt": "The inspector examined the damaged ___ (rail vehicles collectively)."
+        },
+        {
+          "termId": "s3-02-005",
+          "prompt": "The operator confirmed the status of the ___ (electrical cable above a railway)."
+        },
+        {
+          "termId": "s3-02-006",
+          "prompt": "The ___ helped staff account for travellers (document listing passengers)."
+        },
+        {
+          "termId": "s3-02-007",
+          "prompt": "The map shows an ___ for emergency vehicles (way to reach the site)."
+        },
+        {
+          "termId": "s3-02-008",
+          "prompt": "The investigation considered a ___ (malfunction in railway signals)."
+        },
+        {
+          "termId": "s3-02-009",
+          "prompt": "The survey included the condition of the ___ (raised earth structure supporting the line)."
+        },
+        {
+          "termId": "s3-02-011",
+          "prompt": "The ___ provided an updated timetable (company running rail services)."
+        },
+        {
+          "termId": "s3-02-012",
+          "prompt": "The ___ affected commuters across the region (interruption to normal transport)."
+        },
+        {
+          "termId": "s3-02-013",
+          "prompt": "The ___ is shown at the front of the train (powered rail vehicle that pulls wagons)."
+        },
+        {
+          "termId": "s3-02-014",
+          "prompt": "The report identifies the affected service as a ___ (train carrying goods)."
+        },
+        {
+          "termId": "s3-02-016",
+          "prompt": "The railway diagram includes a set of ___ (movable rail sections that change a train's route)."
+        },
+        {
+          "termId": "s3-02-018",
+          "prompt": "The course introduces railway ___ (system of railway signals)."
+        },
+        {
+          "termId": "s3-02-019",
+          "prompt": "The manifest lists a ___ carrying industrial material (rail wagon with a liquid tank)."
+        },
+        {
+          "termId": "s3-02-020",
+          "prompt": "The ___ provided a map of the railway (organisation responsible for rail infrastructure)."
+        },
+        {
+          "termId": "s3-02-021",
+          "prompt": "The safety briefing included the concept of ___ (electrical connection to ground)."
+        },
+        {
+          "termId": "s3-02-022",
+          "prompt": "The controller confirmed the status of ___ (electrical energy for train propulsion)."
+        },
+        {
+          "termId": "s3-02-023",
+          "prompt": "The fictional case concerns a ___ between two trains (collision between vehicles facing each other)."
+        },
+        {
+          "termId": "s3-02-024",
+          "prompt": "The investigation considers why a vehicle might ___ (leave the rails)."
+        },
+        {
+          "termId": "s3-02-025",
+          "prompt": "The simulator asks the driver to ___ in response to a signal (reduce speed using the braking system)."
+        },
+        {
+          "termId": "s3-02-027",
+          "prompt": "The operator decided to ___ unaffected services (send along an alternative route)."
+        },
+        {
+          "termId": "s3-02-028",
+          "prompt": "The exercise scenario includes a ___ (train used for assistance or recovery)."
+        },
+        {
+          "termId": "s3-02-029",
+          "prompt": "The ___ received updates from the participating agencies (location for incident coordination)."
+        },
+        {
+          "termId": "s3-02-031",
+          "prompt": "The ___ shared information with the incident coordinator (personnel responsible for railway signals)."
+        },
+        {
+          "termId": "s3-02-032",
+          "prompt": "The briefing explains the term ___ (authorised temporary control of a section of track)."
+        },
+        {
+          "termId": "s3-02-033",
+          "prompt": "The operator announced a temporary ___ (temporary halt to a service)."
+        },
+        {
+          "termId": "s3-02-034",
+          "prompt": "The tabletop exercise focuses on ___ (movement of passengers away from danger)."
+        },
+        {
+          "termId": "s3-02-035",
+          "prompt": "The ___ recorded the latest update (person coordinating the incident)."
+        },
+        {
+          "termId": "s3-02-036",
+          "prompt": "The passengers gathered on the ___ (raised area beside tracks for boarding)."
+        }
+      ]
+    },
+    "s3-03": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "Aviation investigation documents",
+          "cloze": "An [[s3-03-002]] (vehicle capable of flight) was damaged during a [[s3-03-021]] (aircraft leaving the intended runway surface). The [[s3-03-008]] (fire service based at an airport) attended the fictional exercise. The [[s3-03-011]] (person examining the circumstances of an accident) requested records from [[s3-03-010]] (service managing aircraft movements). The [[s3-03-025]] (national authority responsible for investigating accidents) later released an [[s3-03-033]] (report issued before final findings) concerning the [[s3-03-032]] (location of an accident).",
+          "readingTitle": "A preliminary report is not a verdict",
+          "reading": "An aviation safety seminar examined a fictional accident report published shortly after an aircraft left a runway. The preliminary document described the damage to the fuselage and listed the records that investigators had received. It did not establish the reason for the runway excursion. A news article subsequently described the event as a confirmed mechanical failure, although the document had made no such conclusion.\n\nThe lecturer asked students to identify the difference between an observation, an assumption and a finding. The class noted that a damaged component can be described without claiming that it caused the accident. They also compared the roles of the accident investigator and the airline's spokesperson. Their written assignment was a short neutral summary which included the limitations of the preliminary evidence and omitted the unsupported claim from the news article.",
+          "tf": [
+            {
+              "prompt": "The assignment retained the unsupported news claim.",
+              "answer": "False",
+              "feedback": "Students were asked to omit it."
+            },
+            {
+              "prompt": "Students compared two professional roles.",
+              "answer": "True",
+              "feedback": "They compared the investigator and spokesperson."
+            },
+            {
+              "prompt": "The preliminary document described damage to the fuselage.",
+              "answer": "True",
+              "feedback": "This appears in the first paragraph."
+            },
+            {
+              "prompt": "The cause was established as mechanical failure.",
+              "answer": "False",
+              "feedback": "The report did not establish the reason."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Which event did the document describe?",
+              "answer": "A runway excursion",
+              "options": [
+                "A runway excursion",
+                "A railway derailment",
+                "A scheduled landing without damage"
+              ],
+              "feedback": "The first sentence identifies the event."
+            },
+            {
+              "prompt": "What was wrong with the news article?",
+              "answer": "It presented an unconfirmed cause as fact",
+              "options": [
+                "It presented an unconfirmed cause as fact",
+                "It correctly described uncertainty",
+                "It was written by the investigator"
+              ],
+              "feedback": "The article claimed a confirmed failure without evidence."
+            },
+            {
+              "prompt": "What distinction did the class study?",
+              "answer": "Observation, assumption and finding",
+              "options": [
+                "Observation, assumption and finding",
+                "Departure, ticket and luggage",
+                "Airline and airport logos"
+              ],
+              "feedback": "The lecturer explicitly listed these three categories."
+            },
+            {
+              "prompt": "What was the required output?",
+              "answer": "A neutral summary with limitations",
+              "options": [
+                "A neutral summary with limitations",
+                "A final finding of mechanical failure",
+                "An aircraft maintenance manual"
+              ],
+              "feedback": "The assignment was a summary of the available evidence."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Aircraft construction and terminology",
+          "cloze": "The display identifies the [[s3-03-003]] (main body of a plane) and [[s3-03-013]] (materials made from combined constituent materials). Another panel describes [[s3-03-014]] (liquid transmitting force in hydraulic equipment) and the [[s3-03-015]] (system supplying oxygen). The airport model labels the [[s3-03-016]] (airport area used for aircraft take-off, landing and taxiing, excluding aprons) and a [[s3-03-001]] (strip used for take-off and landing). A separate exhibition item explains the purpose of a [[s3-03-006]] (device recording flight information) and includes an example of a [[s3-03-022]] (emergency distress transmission).",
+          "readingTitle": "A technical exhibition",
+          "reading": "At an aviation training exhibition, visitors were given a worksheet about aircraft components. One model showed the fuselage, while another displayed examples of composite materials. The labels did not describe emergency procedures; they explained the names and ordinary functions of the components. A student initially thought that every dark panel was made from the same material. The exhibition guide explained that appearance alone could not establish material composition.\n\nA second display presented the purpose of flight recorders. Visitors learned that a recorder is a source of evidence, not an instant explanation of an accident. An audio exhibit also included a simulated distress message. The final worksheet asked visitors to match components with their descriptions and distinguish physical evidence from conclusions drawn from it. The organisers collected the worksheets anonymously to improve the exhibition.",
+          "tf": [
+            {
+              "prompt": "There was a simulated distress message.",
+              "answer": "True",
+              "feedback": "The audio exhibit included one."
+            },
+            {
+              "prompt": "Appearance was enough to establish the material.",
+              "answer": "False",
+              "feedback": "The guide explained that it was not sufficient."
+            },
+            {
+              "prompt": "The labels explained component names and functions.",
+              "answer": "True",
+              "feedback": "The first paragraph describes their educational purpose."
+            },
+            {
+              "prompt": "The organisers required named worksheets.",
+              "answer": "False",
+              "feedback": "They collected them anonymously."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did the first display focus on?",
+              "answer": "Aircraft components",
+              "options": [
+                "Aircraft components",
+                "Passenger ticketing",
+                "Airport catering"
+              ],
+              "feedback": "The display showed fuselage and materials."
+            },
+            {
+              "prompt": "Why was the student's assumption corrected?",
+              "answer": "Similar appearance does not establish composition",
+              "options": [
+                "Similar appearance does not establish composition",
+                "All dark panels are necessarily metal",
+                "The student had correctly identified every component"
+              ],
+              "feedback": "The guide emphasised the limits of appearance."
+            },
+            {
+              "prompt": "How was a flight recorder described?",
+              "answer": "A source of evidence",
+              "options": [
+                "A source of evidence",
+                "An automatic final verdict",
+                "A public announcement system"
+              ],
+              "feedback": "The second paragraph makes the distinction."
+            },
+            {
+              "prompt": "Why were worksheets collected?",
+              "answer": "To improve the exhibition",
+              "options": [
+                "To improve the exhibition",
+                "To identify individual visitors",
+                "To determine a real accident cause"
+              ],
+              "feedback": "The final sentence explains their purpose."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Evidence and family assistance",
+          "cloze": "The archive records an [[s3-03-020]] (forceful contact or collision) and a [[s3-03-005]] (area containing scattered wreckage). Investigators prepared a record of the [[s3-03-031]] (documented history of evidence handling). The [[s3-03-034]] (record of passengers on board) was consulted during formal [[s3-03-009]] (establishing identity). The authorities arranged [[s3-03-035]] (support provided to affected relatives). A later summary described the [[s3-03-012]] (activity to recover people or materials) and the role of an [[s3-03-023]] (officially appointed representative in an investigation).",
+          "readingTitle": "Keeping two responsibilities distinct",
+          "reading": "A fictional aviation inquiry included two separate workstreams: the investigation of physical evidence and assistance for affected families. The investigation team maintained a documented record of who had handled each item of evidence. A family assistance team communicated with relatives and helped them obtain verified information. The two teams exchanged relevant updates, but access to personal information was restricted to authorised staff.\n\nA communications student was asked to review a draft public statement. The draft used technical investigation terminology accurately but also contained details that were not appropriate for publication. The student removed the personal information and replaced an unsupported statement about survivability with a reference to the ongoing inquiry. The reviewer concluded that respectful communication does not require abandoning precision. It requires knowing which information is verified, relevant and appropriate for the intended audience.",
+          "tf": [
+            {
+              "prompt": "The reviewer argued that respectful communication must be imprecise.",
+              "answer": "False",
+              "feedback": "Respect and precision were presented as compatible."
+            },
+            {
+              "prompt": "Personal information was available to every member of the public.",
+              "answer": "False",
+              "feedback": "Access was restricted."
+            },
+            {
+              "prompt": "The draft contained details unsuitable for publication.",
+              "answer": "True",
+              "feedback": "The communications student identified them."
+            },
+            {
+              "prompt": "The inquiry had separate investigation and family assistance workstreams.",
+              "answer": "True",
+              "feedback": "The first sentence describes two workstreams."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was the evidence record maintained?",
+              "answer": "To document who handled evidence",
+              "options": [
+                "To document who handled evidence",
+                "To publish relatives' contact details",
+                "To replace family assistance"
+              ],
+              "feedback": "The investigation team documented evidence handling."
+            },
+            {
+              "prompt": "What was the family team's role?",
+              "answer": "Communicate verified information to relatives",
+              "options": [
+                "Communicate verified information to relatives",
+                "Determine aircraft material composition",
+                "Issue an instant final verdict"
+              ],
+              "feedback": "The first paragraph explains its purpose."
+            },
+            {
+              "prompt": "What was done to the unsupported survivability claim?",
+              "answer": "It was replaced with a reference to the inquiry",
+              "options": [
+                "It was replaced with a reference to the inquiry",
+                "It was presented as a proven fact",
+                "It was used to identify a relative"
+              ],
+              "feedback": "The student changed the statement."
+            },
+            {
+              "prompt": "What principle guided the revision?",
+              "answer": "Information must be verified, relevant and appropriate",
+              "options": [
+                "Information must be verified, relevant and appropriate",
+                "Every detail must be published",
+                "Professional terms should be avoided entirely"
+              ],
+              "feedback": "The final sentence gives the principle."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s3-03-001",
+          "prompt": "The airport closed its ___ after the incident (strip used for take-off and landing)."
+        },
+        {
+          "termId": "s3-03-002",
+          "prompt": "The ___ was examined by investigators (vehicle capable of flight)."
+        },
+        {
+          "termId": "s3-03-003",
+          "prompt": "The report contains a diagram of the ___ (main body of a plane)."
+        },
+        {
+          "termId": "s3-03-004",
+          "prompt": "The safety lesson included vocabulary relating to ___ (fuel intended for aircraft)."
+        },
+        {
+          "termId": "s3-03-005",
+          "prompt": "The investigation team documented the ___ (area containing scattered wreckage)."
+        },
+        {
+          "termId": "s3-03-006",
+          "prompt": "The ___ was examined by specialists (device recording flight information)."
+        },
+        {
+          "termId": "s3-03-007",
+          "prompt": "The research paper examines factors affecting ___ (likelihood of surviving an accident)."
+        },
+        {
+          "termId": "s3-03-008",
+          "prompt": "The ___ took part in the exercise (fire service based at an airport)."
+        },
+        {
+          "termId": "s3-03-009",
+          "prompt": "The authorities arranged a formal ___ process (establishing identity)."
+        },
+        {
+          "termId": "s3-03-010",
+          "prompt": "___ supplied information to the inquiry (service managing aircraft movements)."
+        },
+        {
+          "termId": "s3-03-011",
+          "prompt": "An ___ interviewed witnesses (person examining the circumstances of an accident)."
+        },
+        {
+          "termId": "s3-03-012",
+          "prompt": "The ___ was described in the official report (activity to recover people or materials)."
+        },
+        {
+          "termId": "s3-03-013",
+          "prompt": "The aircraft construction lecture covers ___ (materials made from combined constituent materials)."
+        },
+        {
+          "termId": "s3-03-014",
+          "prompt": "The maintenance document lists the specified ___ (liquid transmitting force in hydraulic equipment)."
+        },
+        {
+          "termId": "s3-03-015",
+          "prompt": "The technical diagram identifies the ___ (system supplying oxygen)."
+        },
+        {
+          "termId": "s3-03-016",
+          "prompt": "The airport map shows the ___ (airport area used for aircraft take-off, landing and taxiing, excluding aprons)."
+        },
+        {
+          "termId": "s3-03-017",
+          "prompt": "Pilots must receive clearance before they ___ (move on the ground under own power)."
+        },
+        {
+          "termId": "s3-03-018",
+          "prompt": "The airport exercise map identifies the ___ (airport access gate designated for emergency vehicles)."
+        },
+        {
+          "termId": "s3-03-019",
+          "prompt": "The training photograph shows a ___ on a test surface (layer of firefighting foam)."
+        },
+        {
+          "termId": "s3-03-021",
+          "prompt": "The course distinguishes a ___ from other aviation incidents (aircraft leaving the intended runway surface)."
+        },
+        {
+          "termId": "s3-03-022",
+          "prompt": "The recording used in the classroom includes a ___ (emergency distress transmission)."
+        },
+        {
+          "termId": "s3-03-023",
+          "prompt": "The case study explains the role of an ___ (officially appointed representative in an investigation)."
+        },
+        {
+          "termId": "s3-03-024",
+          "prompt": "The form contains a field for the ___ (country in which the aircraft is registered)."
+        },
+        {
+          "termId": "s3-03-025",
+          "prompt": "The ___ issued an interim report (national authority responsible for investigating accidents)."
+        },
+        {
+          "termId": "s3-03-026",
+          "prompt": "The fictional case records correspondence from the ___ (public official responsible for criminal prosecution)."
+        },
+        {
+          "termId": "s3-03-027",
+          "prompt": "The report uses respectful language when referring to human ___ (body or body parts of a deceased person)."
+        },
+        {
+          "termId": "s3-03-028",
+          "prompt": "The glossary explains the term ___ (medical examination after death)."
+        },
+        {
+          "termId": "s3-03-029",
+          "prompt": "The exercise map divides the area into each numbered ___ (defined subdivision of an area)."
+        },
+        {
+          "termId": "s3-03-030",
+          "prompt": "The students discussed the meaning of ___ in a classroom exercise (systematic search using a grid)."
+        },
+        {
+          "termId": "s3-03-031",
+          "prompt": "The evidence record documents the ___ (documented history of evidence handling)."
+        },
+        {
+          "termId": "s3-03-033",
+          "prompt": "The ___ does not establish a final cause (report issued before final findings)."
+        },
+        {
+          "termId": "s3-03-034",
+          "prompt": "The exercise coordinator consulted the ___ (record of passengers on board)."
+        },
+        {
+          "termId": "s3-03-035",
+          "prompt": "The airport exercise includes a ___ team (support provided to affected relatives)."
+        },
+        {
+          "termId": "s3-03-036",
+          "prompt": "The investigators consider ___ as well as technical issues (human capabilities, limitations and influences on performance)."
+        }
+      ]
+    },
+    "s3-04": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "Multi-agency communication",
+          "cloze": "The [[s3-04-001]] (organisation with primary responsibility) coordinated the meeting, while each [[s3-04-002]] (organisation assisting the primary body) appointed a [[s3-04-013]] (person responsible for communication between organisations). The review considered [[s3-04-004]] (ability of different services to work together) and [[s3-04-021]] (exchange of relevant facts between organisations). The [[s3-04-030]] (official responsible for communicating with the public) prepared a statement using [[s3-04-022]] (facts checked against reliable sources) to support [[s3-04-023]] (communication intended to reduce public concern).",
+          "readingTitle": "One public message, several responsibilities",
+          "reading": "After a fictional serious public emergency, representatives of several public institutions met to review communication. Each organisation had its own responsibilities and records. The chair asked the representatives to agree on a single public update, because conflicting statements had caused unnecessary confusion. The agreed message described available support and explained that certain facts were still being verified. It did not attempt to assign blame or announce a conclusion before the relevant review.\n\nThe communication team received several questions from residents about the availability of support services. Instead of issuing separate replies from every institution, it published a common answer through the designated spokesperson. At the end of the meeting, the participants agreed to document unresolved questions and review their information-sharing arrangements. The exercise concentrated on public trust, coordination and the responsible use of language.",
+          "tf": [
+            {
+              "prompt": "Several institutions participated in the meeting.",
+              "answer": "True",
+              "feedback": "The opening sentence identifies multiple institutions."
+            },
+            {
+              "prompt": "The agreed message assigned blame immediately.",
+              "answer": "False",
+              "feedback": "It deliberately avoided assigning blame prematurely."
+            },
+            {
+              "prompt": "Residents asked about support services.",
+              "answer": "True",
+              "feedback": "The second paragraph mentions their questions."
+            },
+            {
+              "prompt": "Unresolved questions were to be ignored.",
+              "answer": "False",
+              "feedback": "Participants agreed to document them."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was a single update requested?",
+              "answer": "Conflicting statements had caused confusion",
+              "options": [
+                "Conflicting statements had caused confusion",
+                "Every institution had identical records",
+                "There were no public questions"
+              ],
+              "feedback": "The chair wanted to reduce confusion."
+            },
+            {
+              "prompt": "Who published the common answer?",
+              "answer": "The designated spokesperson",
+              "options": [
+                "The designated spokesperson",
+                "Each resident independently",
+                "An anonymous witness"
+              ],
+              "feedback": "The second paragraph identifies the spokesperson."
+            },
+            {
+              "prompt": "What did the meeting participants plan to review?",
+              "answer": "Information-sharing arrangements",
+              "options": [
+                "Information-sharing arrangements",
+                "Ticket prices",
+                "Aircraft design"
+              ],
+              "feedback": "The participants agreed to review information sharing."
+            },
+            {
+              "prompt": "What was the exercise chiefly about?",
+              "answer": "Trust, coordination and responsible language",
+              "options": [
+                "Trust, coordination and responsible language",
+                "Technical equipment operation",
+                "Establishing blame without evidence"
+              ],
+              "feedback": "The final sentence describes its focus."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Support and recovery",
+          "cloze": "The [[s3-04-012]] (period of rebuilding and restoring normal life) included [[s3-04-009]] (communication with affected relatives) and [[s3-04-011]] (help addressing emotional and mental wellbeing). A [[s3-04-025]] (person who lived through an event) and a [[s3-04-026]] (person who observed an event) received information about available services. The plan provided [[s3-04-027]] (assistance following the death of a loved one), recognised [[s3-04-029]] (protection of private information) and discussed [[s3-04-024]] (community ability to recover and adapt).",
+          "readingTitle": "The importance of appropriate language",
+          "reading": "A community support organisation prepared a leaflet for people affected by a fictional public emergency. Its first draft used several technical terms that were familiar to professionals but not necessarily to the general public. A language adviser suggested retaining essential terms with short explanations rather than removing all specialist vocabulary. The leaflet described available psychological support, family liaison and practical assistance. It also explained that people could ask questions privately.\n\nOne reviewer noticed a photograph that could have identified an affected individual. The organisation removed it and replaced it with a neutral illustration. The final leaflet did not promise that every person would recover at the same pace. Instead, it explained that support needs can differ and that qualified services can provide individual advice. The organisation distributed the leaflet in accessible formats and invited feedback from community representatives.",
+          "tf": [
+            {
+              "prompt": "An identifying photograph was removed.",
+              "answer": "True",
+              "feedback": "The second paragraph describes this change."
+            },
+            {
+              "prompt": "The adviser wanted every specialist term removed.",
+              "answer": "False",
+              "feedback": "Essential terms were retained with explanations."
+            },
+            {
+              "prompt": "The leaflet promised identical recovery times.",
+              "answer": "False",
+              "feedback": "It recognised differing support needs."
+            },
+            {
+              "prompt": "The first draft contained technical terms.",
+              "answer": "True",
+              "feedback": "The opening paragraph mentions unfamiliar terms."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Who suggested explaining important technical terms?",
+              "answer": "A language adviser",
+              "options": [
+                "A language adviser",
+                "An equipment technician",
+                "A railway guard"
+              ],
+              "feedback": "The adviser made the suggestion."
+            },
+            {
+              "prompt": "How could people ask questions?",
+              "answer": "Privately",
+              "options": [
+                "Privately",
+                "Only through a public announcement",
+                "Only during a televised inquiry"
+              ],
+              "feedback": "The leaflet explained the private option."
+            },
+            {
+              "prompt": "Why was the photograph replaced?",
+              "answer": "It could identify an affected person",
+              "options": [
+                "It could identify an affected person",
+                "It showed the wrong technical diagram",
+                "It contained a train timetable"
+              ],
+              "feedback": "The reviewer raised a privacy concern."
+            },
+            {
+              "prompt": "What did the organisation seek after distribution?",
+              "answer": "Feedback from community representatives",
+              "options": [
+                "Feedback from community representatives",
+                "Names of every affected person for publication",
+                "A guarantee of identical recovery times"
+              ],
+              "feedback": "The final sentence describes its invitation."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Accountability and institutional learning",
+          "cloze": "A [[s3-04-015]] (formal public investigation) examined institutional responsibilities and [[s3-04-014]] (authority granted by legislation). The seminar discussed [[s3-04-007]] (protection of material that may be used in an investigation), [[s3-04-033]] (obligation to explain and take responsibility for actions) and [[s3-04-008]] (safeguarding the public). An [[s3-04-032]] (structured evaluation after an incident) identified lessons concerning [[s3-04-031]] (assistance exchanged between organisations) and the [[s3-04-036]] (document setting out arrangements for recovery).",
+          "readingTitle": "Learning without speculation",
+          "reading": "A public administration class examined the language of institutional reviews following serious emergencies. The lecturer provided a fictional review summary which distinguished organisational responsibilities from individual allegations. Students noticed that the document described a failure in communication but did not identify a person responsible for it. They were asked to avoid changing that distinction in their written summaries.\n\nThe class then compared the purpose of an internal review with the purpose of a public inquiry. The fictional summary recommended better documentation and regular joint training. One group proposed a headline claiming that a particular institution had deliberately withheld information. The lecturer explained that such a claim was not supported by the summary. The group replaced it with a neutral headline about the recommendation to improve information sharing. The final discussion addressed accountability, public confidence and careful reporting.",
+          "tf": [
+            {
+              "prompt": "The summary distinguished responsibilities from allegations.",
+              "answer": "True",
+              "feedback": "This distinction is described in the first paragraph."
+            },
+            {
+              "prompt": "Better documentation was recommended.",
+              "answer": "True",
+              "feedback": "The second paragraph states this recommendation."
+            },
+            {
+              "prompt": "The unsupported headline was kept.",
+              "answer": "False",
+              "feedback": "It was replaced by a neutral headline."
+            },
+            {
+              "prompt": "It named a person responsible for the communication failure.",
+              "answer": "False",
+              "feedback": "No person was identified."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What material did students examine?",
+              "answer": "A fictional review summary",
+              "options": [
+                "A fictional review summary",
+                "A real suspect's private records",
+                "An equipment instruction manual"
+              ],
+              "feedback": "The lecturer supplied a fictional review."
+            },
+            {
+              "prompt": "What was the reported problem?",
+              "answer": "A failure in communication",
+              "options": [
+                "A failure in communication",
+                "A confirmed deliberate withholding of information",
+                "An absence of all public services"
+              ],
+              "feedback": "The summary described communication failure only."
+            },
+            {
+              "prompt": "What other recommendation appeared?",
+              "answer": "Regular joint training",
+              "options": [
+                "Regular joint training",
+                "Publishing unverified allegations",
+                "Cancelling every review"
+              ],
+              "feedback": "The summary recommended joint training."
+            },
+            {
+              "prompt": "Why was the headline changed?",
+              "answer": "Its claim was unsupported",
+              "options": [
+                "Its claim was unsupported",
+                "The font was too small",
+                "The review had already named the person"
+              ],
+              "feedback": "The lecturer explained the lack of evidence."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s3-04-001",
+          "prompt": "The ___ coordinated the inter-agency meeting (organisation with primary responsibility)."
+        },
+        {
+          "termId": "s3-04-002",
+          "prompt": "Each ___ sent a representative to the meeting (organisation assisting the primary body)."
+        },
+        {
+          "termId": "s3-04-003",
+          "prompt": "The course includes the terminology of a ___ (emergency involving many injured or affected people and substantial medical needs)."
+        },
+        {
+          "termId": "s3-04-004",
+          "prompt": "The exercise evaluated ___ between services (ability of different services to work together)."
+        },
+        {
+          "termId": "s3-04-005",
+          "prompt": "___ was discussed during the classroom simulation (shared command arrangement)."
+        },
+        {
+          "termId": "s3-04-006",
+          "prompt": "The public was advised to remain outside the ___ (boundary restricting entry for security reasons)."
+        },
+        {
+          "termId": "s3-04-007",
+          "prompt": "The lecturer explained the importance of ___ (protection of material that may be used in an investigation)."
+        },
+        {
+          "termId": "s3-04-009",
+          "prompt": "The recovery plan included ___ (communication with affected relatives)."
+        },
+        {
+          "termId": "s3-04-011",
+          "prompt": "___ was offered to affected staff (help addressing emotional and mental wellbeing)."
+        },
+        {
+          "termId": "s3-04-012",
+          "prompt": "The ___ involves several public institutions (period of rebuilding and restoring normal life)."
+        },
+        {
+          "termId": "s3-04-013",
+          "prompt": "The ___ shared information between agencies during the tabletop exercise (person responsible for communication between organisations)."
+        },
+        {
+          "termId": "s3-04-014",
+          "prompt": "The seminar compares the ___ of different public bodies (authority granted by legislation)."
+        },
+        {
+          "termId": "s3-04-015",
+          "prompt": "A ___ examines institutional decisions and lessons learned (formal public investigation)."
+        },
+        {
+          "termId": "s3-04-016",
+          "prompt": "The course introduces ___ terminology used in reports (relating to scientific examination of evidence)."
+        },
+        {
+          "termId": "s3-04-017",
+          "prompt": "The training programme includes an awareness module on ___ (chemical, biological, radiological, nuclear and explosive hazard category)."
+        },
+        {
+          "termId": "s3-04-018",
+          "prompt": "The glossary defines ___ as a specialist term (early stage of removing contamination)."
+        },
+        {
+          "termId": "s3-04-019",
+          "prompt": "The authorities issued a ___ during the fictional exercise (official notice of danger to the community)."
+        },
+        {
+          "termId": "s3-04-020",
+          "prompt": "The seminar focuses on ___ and accountability (management and coordination of an incident)."
+        },
+        {
+          "termId": "s3-04-022",
+          "prompt": "The spokesperson released only ___ (facts checked against reliable sources)."
+        },
+        {
+          "termId": "s3-04-023",
+          "prompt": "The communication plan includes ___ (communication intended to reduce public concern)."
+        },
+        {
+          "termId": "s3-04-024",
+          "prompt": "The seminar examines ___ after emergencies (community ability to recover and adapt)."
+        },
+        {
+          "termId": "s3-04-025",
+          "prompt": "The ___ received support from a trained professional (person who lived through an event)."
+        },
+        {
+          "termId": "s3-04-026",
+          "prompt": "The ___ was offered a quiet place to speak (person who observed an event)."
+        },
+        {
+          "termId": "s3-04-027",
+          "prompt": "The support service provides ___ (assistance following the death of a loved one)."
+        },
+        {
+          "termId": "s3-04-028",
+          "prompt": "The training discusses ___ for affected people (support that recognises the effects of traumatic experiences)."
+        },
+        {
+          "termId": "s3-04-029",
+          "prompt": "The staff respected ___ when handling personal information (protection of private information)."
+        },
+        {
+          "termId": "s3-04-030",
+          "prompt": "The ___ prepared an agreed statement (official responsible for communicating with the public)."
+        },
+        {
+          "termId": "s3-04-031",
+          "prompt": "The agencies reviewed their ___ arrangements (assistance exchanged between organisations)."
+        },
+        {
+          "termId": "s3-04-032",
+          "prompt": "The ___ identifies lessons for future training (structured evaluation after an incident)."
+        },
+        {
+          "termId": "s3-04-033",
+          "prompt": "The report stresses ___ in public institutions (obligation to explain and take responsibility for actions)."
+        },
+        {
+          "termId": "s3-04-035",
+          "prompt": "The communication team checked a ___ before responding (unverified story circulating among people)."
+        },
+        {
+          "termId": "s3-04-036",
+          "prompt": "The ___ includes psychological and social support (document setting out arrangements for recovery)."
+        }
+      ]
+    },
+    "s3-05": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "First-aid documentation",
+          "cloze": "The practice form starts with a [[s3-05-001]] (evaluation of an injured person's condition). It contains fields for [[s3-05-010]] (state of awareness), [[s3-05-028]] (number of breaths per minute) and [[s3-05-030]] (record of past health conditions). A separate section records the [[s3-05-004]] (degree of seriousness) of injury and the [[s3-05-027]] (label recording a patient's priority category). The [[s3-05-036]] (personnel staffing an ambulance) receives the simulated [[s3-05-033]] (transfer of a patient and relevant medical information).",
+          "readingTitle": "A clearer handover record",
+          "reading": "A first-aid tutor gave students three fictional patient records to review. Each contained the same headings, but the amount of information available differed. One record included a patient's medical history, while another explicitly stated that this information was unknown. A student initially left the relevant field blank in the second record. The tutor explained that an empty field and a recorded absence of information do not necessarily convey the same meaning.\n\nThe students then compared two versions of a handover summary. The longer version repeated details several times, whereas the shorter version retained the relevant information without duplication. Neither version was a clinical instruction. The aim was to practise accurate language and distinguish observed information from information reported by another person. The class submitted revised records for feedback.",
+          "tf": [
+            {
+              "prompt": "The exercise provided clinical instructions.",
+              "answer": "False",
+              "feedback": "It focused on accurate documentation."
+            },
+            {
+              "prompt": "The records were fictional.",
+              "answer": "True",
+              "feedback": "The tutor gave three fictional records."
+            },
+            {
+              "prompt": "The class compared two summaries.",
+              "answer": "True",
+              "feedback": "They compared a longer and a shorter version."
+            },
+            {
+              "prompt": "Every record contained a medical history.",
+              "answer": "False",
+              "feedback": "One explicitly recorded that it was unknown."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What differed among the records?",
+              "answer": "The amount of available information",
+              "options": [
+                "The amount of available information",
+                "The headings on every page",
+                "The language of the course"
+              ],
+              "feedback": "The records had identical headings but different information."
+            },
+            {
+              "prompt": "Why did the tutor discuss blank fields?",
+              "answer": "They can have a different meaning from recorded uncertainty",
+              "options": [
+                "They can have a different meaning from recorded uncertainty",
+                "They are always proof of a medical condition",
+                "They make every record invalid"
+              ],
+              "feedback": "The tutor distinguished a blank field from unknown information."
+            },
+            {
+              "prompt": "What did the shorter summary avoid?",
+              "answer": "Unnecessary repetition",
+              "options": [
+                "Unnecessary repetition",
+                "All relevant information",
+                "Any mention of observations"
+              ],
+              "feedback": "It retained important information without duplication."
+            },
+            {
+              "prompt": "What did the assignment practise?",
+              "answer": "Accurate documentation and attribution",
+              "options": [
+                "Accurate documentation and attribution",
+                "Performing an unsupervised medical procedure",
+                "Replacing clinical training"
+              ],
+              "feedback": "The final paragraph explains the language goal."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Training equipment",
+          "cloze": "The training inventory lists a [[s3-05-009]] (collection of basic emergency medical supplies), a [[s3-05-006]] (device intended to restrict bleeding from a limb), a [[s3-05-007]] (device delivering an electrical shock for certain heart rhythms) and a [[s3-05-021]] (dressing designed for certain open chest injuries). The schedule names [[s3-05-015]] (cardiopulmonary resuscitation) and the [[s3-05-017]] (position used in certain first-aid circumstances for an unresponsive breathing person) as supervised topics. Another session covers [[s3-05-014]] (blood loss from an artery) and the terminology of [[s3-05-016]] (Polish category of first aid requiring specific qualifications).",
+          "readingTitle": "An inventory for a supervised course",
+          "reading": "A training centre was preparing a bilingual equipment catalogue for its first-aid courses. The catalogue distinguished demonstration equipment from equipment intended for use in clinical practice. A photograph of a training defibrillator initially appeared without a description. The course coordinator requested a clearer caption so readers would not confuse the demonstration model with equipment used in real emergencies.\n\nThe catalogue also contained a short section listing practical topics, including CPR and casualty assessment. The coordinator emphasised that knowing an English term was not evidence of practical competence. Students could use the catalogue to revise vocabulary before supervised training, but it did not replace instruction or assessment by qualified staff. Following the review, the catalogue included separate headings for equipment, course topics and assessment requirements.",
+          "tf": [
+            {
+              "prompt": "CPR was included among the practical topics.",
+              "answer": "True",
+              "feedback": "The second paragraph lists it."
+            },
+            {
+              "prompt": "The catalogue was bilingual.",
+              "answer": "True",
+              "feedback": "The opening sentence describes it as bilingual."
+            },
+            {
+              "prompt": "Vocabulary knowledge was treated as proof of practical competence.",
+              "answer": "False",
+              "feedback": "The coordinator explicitly rejected this assumption."
+            },
+            {
+              "prompt": "The coordinator wanted the demonstration equipment left unlabelled.",
+              "answer": "False",
+              "feedback": "A clearer caption was requested."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was initially missing from the photograph?",
+              "answer": "A description",
+              "options": [
+                "A description",
+                "A photograph of the training centre",
+                "An assessment score"
+              ],
+              "feedback": "The image appeared without a description."
+            },
+            {
+              "prompt": "Why did the catalogue distinguish equipment types?",
+              "answer": "To avoid confusion about their intended use",
+              "options": [
+                "To avoid confusion about their intended use",
+                "To teach procedures without supervision",
+                "To remove all clinical equipment"
+              ],
+              "feedback": "The coordinator wanted readers to recognise demonstration models."
+            },
+            {
+              "prompt": "How could students use the catalogue?",
+              "answer": "Revise vocabulary before supervised training",
+              "options": [
+                "Revise vocabulary before supervised training",
+                "Replace supervised practice",
+                "Certify their own competence"
+              ],
+              "feedback": "The text explains the intended preparation role."
+            },
+            {
+              "prompt": "What was added after the review?",
+              "answer": "Separate headings for equipment, topics and assessment",
+              "options": [
+                "Separate headings for equipment, topics and assessment",
+                "A claim that no training was necessary",
+                "A list of students' medical histories"
+              ],
+              "feedback": "The final sentence lists the new headings."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Communicating with patients and crews",
+          "cloze": "A [[s3-05-008]] (person present who is not directly involved) reported a [[s3-05-034]] (injury of relatively low seriousness). The practice record also mentioned a [[s3-05-018]] (injury in which an object enters tissue) and a possible [[s3-05-005]] (substantial loss of blood) in another scenario. The class revised [[s3-05-011]] (restriction of movement), [[s3-05-003]] (prioritisation of patients by medical need) and [[s3-05-019]] (oxygen for medical use) terminology before a simulated [[s3-05-012]] (transfer of responsibility or information).",
+          "readingTitle": "The difference between reported and confirmed information",
+          "reading": "A language workshop focused on the communication that accompanies professional first aid. Students received fictional accounts from a bystander and from a healthcare professional. The accounts referred to the same simulated patient, but the descriptions were not identical. The bystander described what they had seen, while the professional recorded information obtained during the training assessment. The lecturer asked students to identify the source of each statement.\n\nOne student rewrote a reported symptom as an established diagnosis. The group discussed why that change was inappropriate. Another student removed a useful observation simply because it came from a bystander. The tutor explained that the observation could remain if its source was made clear. The finished summaries used neutral language, retained relevant details and marked information that had not been confirmed.",
+          "tf": [
+            {
+              "prompt": "A student converted a reported symptom into a diagnosis.",
+              "answer": "True",
+              "feedback": "The second paragraph describes the error."
+            },
+            {
+              "prompt": "The accounts were identical.",
+              "answer": "False",
+              "feedback": "They differed in their descriptions."
+            },
+            {
+              "prompt": "Every bystander observation had to be removed.",
+              "answer": "False",
+              "feedback": "The tutor allowed relevant attributed observations."
+            },
+            {
+              "prompt": "The accounts concerned the same simulated patient.",
+              "answer": "True",
+              "feedback": "The first paragraph establishes this."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the language workshop about?",
+              "answer": "Communication accompanying first aid",
+              "options": [
+                "Communication accompanying first aid",
+                "Operating an ambulance",
+                "Writing a medical textbook"
+              ],
+              "feedback": "The opening sentence identifies its focus."
+            },
+            {
+              "prompt": "What did students identify for each statement?",
+              "answer": "Its source",
+              "options": [
+                "Its source",
+                "Its cost",
+                "Its publication date"
+              ],
+              "feedback": "The lecturer asked them to distinguish sources."
+            },
+            {
+              "prompt": "Why could a bystander's observation remain?",
+              "answer": "It could be relevant if attributed",
+              "options": [
+                "It could be relevant if attributed",
+                "It was always a confirmed diagnosis",
+                "It could replace all professional records"
+              ],
+              "feedback": "The tutor explained the condition for retaining it."
+            },
+            {
+              "prompt": "What characterised the finished summaries?",
+              "answer": "Neutral wording and clear uncertainty",
+              "options": [
+                "Neutral wording and clear uncertainty",
+                "Unsupported diagnoses",
+                "Identical wording for every patient"
+              ],
+              "feedback": "The final sentence describes their qualities."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s3-05-001",
+          "prompt": "The first-aid instructor demonstrated ___ on a manikin (evaluation of an injured person's condition)."
+        },
+        {
+          "termId": "s3-05-002",
+          "prompt": "The diagram labels the ___ (passage through which air travels to and from lungs)."
+        },
+        {
+          "termId": "s3-05-003",
+          "prompt": "The students discussed the purpose of ___ (prioritisation of patients by medical need)."
+        },
+        {
+          "termId": "s3-05-004",
+          "prompt": "The form records the ___ of each injury (degree of seriousness)."
+        },
+        {
+          "termId": "s3-05-005",
+          "prompt": "The simulated patient presented with a ___ (substantial loss of blood)."
+        },
+        {
+          "termId": "s3-05-006",
+          "prompt": "The training kit includes a ___ (device intended to restrict bleeding from a limb)."
+        },
+        {
+          "termId": "s3-05-007",
+          "prompt": "The classroom has a training ___ (device delivering an electrical shock for certain heart rhythms)."
+        },
+        {
+          "termId": "s3-05-008",
+          "prompt": "A ___ gave a statement to the emergency services (person present who is not directly involved)."
+        },
+        {
+          "termId": "s3-05-009",
+          "prompt": "The ___ was checked before the course (collection of basic emergency medical supplies)."
+        },
+        {
+          "termId": "s3-05-011",
+          "prompt": "The students revised the terminology of ___ (restriction of movement)."
+        },
+        {
+          "termId": "s3-05-013",
+          "prompt": "The instructor asked students to ___ a fictional case description (evaluate)."
+        },
+        {
+          "termId": "s3-05-014",
+          "prompt": "The textbook distinguishes ___ from other forms of bleeding (blood loss from an artery)."
+        },
+        {
+          "termId": "s3-05-015",
+          "prompt": "The practical course includes a supervised ___ session (cardiopulmonary resuscitation)."
+        },
+        {
+          "termId": "s3-05-016",
+          "prompt": "The cadets study the scope of ___ (Polish category of first aid requiring specific qualifications)."
+        },
+        {
+          "termId": "s3-05-017",
+          "prompt": "The instructor explained the ___ using a training mannequin (position used in certain first-aid circumstances for an unresponsive breathing person)."
+        },
+        {
+          "termId": "s3-05-018",
+          "prompt": "The terminology exercise includes ___ and other injury types (injury in which an object enters tissue)."
+        },
+        {
+          "termId": "s3-05-019",
+          "prompt": "The inventory records equipment for ___ (oxygen for medical use)."
+        },
+        {
+          "termId": "s3-05-020",
+          "prompt": "The word ___ appears on the training equipment packaging (intended to stop bleeding)."
+        },
+        {
+          "termId": "s3-05-021",
+          "prompt": "The instructor identified a ___ in the demonstration kit (dressing designed for certain open chest injuries)."
+        },
+        {
+          "termId": "s3-05-022",
+          "prompt": "The glossary defines an ___ as a medicine used to relieve pain (medicine relieving pain)."
+        },
+        {
+          "termId": "s3-05-023",
+          "prompt": "The seminar explains the term ___ and the relevant professional responsibilities (insertion of a tube into the airway)."
+        },
+        {
+          "termId": "s3-05-024",
+          "prompt": "The medical handover mentions ___ (access to a vein)."
+        },
+        {
+          "termId": "s3-05-026",
+          "prompt": "The ___ requested a summary of the exercise (person coordinating emergency operations)."
+        },
+        {
+          "termId": "s3-05-027",
+          "prompt": "The simulated patient wore a ___ (label recording a patient's priority category)."
+        },
+        {
+          "termId": "s3-05-028",
+          "prompt": "The assessment form contains a field for ___ (number of breaths per minute)."
+        },
+        {
+          "termId": "s3-05-030",
+          "prompt": "The clinician asked about the patient's ___ (record of past health conditions)."
+        },
+        {
+          "termId": "s3-05-031",
+          "prompt": "The training scenario concerns a simulated ___ (cessation of effective heart function)."
+        },
+        {
+          "termId": "s3-05-032",
+          "prompt": "The instructor demonstrated a ___ on a mannequin (pressure applied to the chest during resuscitation)."
+        },
+        {
+          "termId": "s3-05-034",
+          "prompt": "The fictional report describes a ___ to the hand (injury of relatively low seriousness)."
+        },
+        {
+          "termId": "s3-05-035",
+          "prompt": "The seminar introduces the management of a ___ (emergency requiring exceptional coordination and resources)."
+        }
+      ]
+    },
+    "s3-06": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "Technical rescue equipment",
+          "cloze": "The vehicle register lists a [[s3-06-002]] (hydraulic tool designed to push apart), a [[s3-06-003]] (hydraulic cylinder used in rescue equipment) and a [[s3-06-019]] (hydraulic tool designed to cut). A separate entry describes a [[s3-06-008]] (inflatable device designed to lift a load). The catalogue also includes a [[s3-06-007]] (device drawing a load using a cable or rope), a [[s3-06-015]] (crane designed for rescue tasks) and a [[s3-06-014]] (device that cuts using plasma). Each [[s3-06-028]] (implement intended for rescue tasks) has an inventory number.",
+          "readingTitle": "An equipment register that avoids confusion",
+          "reading": "A technical rescue instructor asked a class to review a bilingual equipment register. Several tools had been listed under a single general heading, making it difficult for trainees to find their English names. The instructor wanted each item to have an individual entry containing its name, a photograph and a short description of its ordinary function. Detailed operating instructions were deliberately excluded from the vocabulary resource.\n\nThe students compared two descriptions that had accidentally been attached to the wrong photographs. One described a spreading tool, while the image belonged to a cutting tool. After checking the manufacturer's catalogue, the class corrected the entries. The revised register could be searched by equipment category or inventory number. The instructor planned to use it as preparation for supervised practical training.",
+          "tf": [
+            {
+              "prompt": "The register was bilingual.",
+              "answer": "True",
+              "feedback": "The first sentence identifies a bilingual register."
+            },
+            {
+              "prompt": "Detailed operating instructions were included.",
+              "answer": "False",
+              "feedback": "They were deliberately excluded."
+            },
+            {
+              "prompt": "Two descriptions were attached to incorrect images.",
+              "answer": "True",
+              "feedback": "The second paragraph describes that error."
+            },
+            {
+              "prompt": "The register replaced supervised training.",
+              "answer": "False",
+              "feedback": "It was preparation for supervised training."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What made the original register difficult to use?",
+              "answer": "Several tools shared a general heading",
+              "options": [
+                "Several tools shared a general heading",
+                "Each tool had a clear individual entry",
+                "All photographs were missing"
+              ],
+              "feedback": "The original heading grouped different tools together."
+            },
+            {
+              "prompt": "What did the instructor want in each entry?",
+              "answer": "Name, photograph and short function description",
+              "options": [
+                "Name, photograph and short function description",
+                "A complete operating procedure",
+                "Only a price"
+              ],
+              "feedback": "The first paragraph specifies these elements."
+            },
+            {
+              "prompt": "Which source helped correct the entries?",
+              "answer": "The manufacturer's catalogue",
+              "options": [
+                "The manufacturer's catalogue",
+                "A passenger list",
+                "A station timetable"
+              ],
+              "feedback": "The class checked the catalogue."
+            },
+            {
+              "prompt": "How could the revised register be searched?",
+              "answer": "By category or inventory number",
+              "options": [
+                "By category or inventory number",
+                "Only by instructor's name",
+                "Only by the colour of the tool"
+              ],
+              "feedback": "The last paragraph states both methods."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Structural terminology",
+          "cloze": "The survey describes a [[s3-06-012]] (part of a building supporting weight) beside a [[s3-06-011]] (long narrow excavation). The [[s3-06-032]] (professional specialising in structural engineering) recorded a possible [[s3-06-033]] (possibility of structural failure). The glossary defines [[s3-06-006]] (temporary support for an unstable structure) and [[s3-06-005]] (stacked supports used to support a load). The classroom case also refers to a [[s3-06-013]] (enclosed area with limited access or ventilation) and a [[s3-06-022]] (failure of a structure causing it to fall).",
+          "readingTitle": "Reading a fictional engineering report",
+          "reading": "An engineering lecturer provided a fictional site survey to a class studying technical English. The survey identified damage to a building and described several features visible in photographs. It also stated that the stability of certain structural elements had not yet been assessed. The lecturer asked students to distinguish descriptive vocabulary from conclusions that would require specialist engineering judgement.\n\nThe first group produced a summary that described a load-bearing structure as safe, although the survey had not reached that conclusion. A second group correctly reported that the relevant assessment remained outstanding. When reviewing the summaries, students also discussed the difference between a damaged structure and a confirmed structural collapse. The lecturer praised accurate reporting of uncertainty rather than rewarding confident but unsupported conclusions.",
+          "tf": [
+            {
+              "prompt": "Confident unsupported conclusions were rewarded.",
+              "answer": "False",
+              "feedback": "The lecturer praised reporting uncertainty."
+            },
+            {
+              "prompt": "The stability of every element had been assessed.",
+              "answer": "False",
+              "feedback": "Some assessments remained outstanding."
+            },
+            {
+              "prompt": "One group made an unsupported safety statement.",
+              "answer": "True",
+              "feedback": "It called a structure safe without evidence."
+            },
+            {
+              "prompt": "The survey was fictional.",
+              "answer": "True",
+              "feedback": "The opening sentence says so."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the material used in class?",
+              "answer": "A site survey",
+              "options": [
+                "A site survey",
+                "A vehicle purchase receipt",
+                "A medical discharge letter"
+              ],
+              "feedback": "The lecturer provided a fictional survey."
+            },
+            {
+              "prompt": "Which judgement required specialist assessment?",
+              "answer": "Structural stability",
+              "options": [
+                "Structural stability",
+                "The spelling of a word",
+                "The title of the class"
+              ],
+              "feedback": "The survey did not establish stability."
+            },
+            {
+              "prompt": "What did the second group report?",
+              "answer": "The assessment remained outstanding",
+              "options": [
+                "The assessment remained outstanding",
+                "The structure was definitely safe",
+                "All damage had been repaired"
+              ],
+              "feedback": "The text identifies this as the accurate statement."
+            },
+            {
+              "prompt": "What was the key learning goal?",
+              "answer": "Distinguish descriptions from justified conclusions",
+              "options": [
+                "Distinguish descriptions from justified conclusions",
+                "Avoid all engineering terminology",
+                "Guess the stability from images alone"
+              ],
+              "feedback": "The first paragraph sets the goal."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Planning and reviewing an exercise",
+          "cloze": "The fictional [[s3-06-036]] (document describing rescue arrangements) included a [[s3-06-031]] (group undertaking rescue tasks) and a specialist resource. A [[s3-06-017]] (dog trained to locate people) appeared in the exercise record, alongside a [[s3-06-016]] (equipment detecting sounds). The debrief discussed [[s3-06-035]] (moving or supporting loads by hand), [[s3-06-034]] (equipment intended to protect users), [[s3-06-029]] (maximum load a device is designed to support) and the documentation of a [[s3-06-030]] (activity involving raising a load).",
+          "readingTitle": "A team debrief",
+          "reading": "Following a supervised technical rescue exercise, the training officer organised a debrief. The participants had been given different roles, including equipment recording and communication. The officer asked each group to describe its responsibilities rather than assess the performance of people whose work it had not observed. One group reported that several messages had been duplicated in the written record. Another noted that an equipment label was difficult to read.\n\nThe team agreed to improve the clarity of its forms and to use consistent equipment terminology in future exercises. No conclusion was drawn about the technical suitability of the equipment, because that was outside the scope of the debrief. The final document contained two recommendations, a list of unresolved questions and a short account of the exercise's learning objectives.",
+          "tf": [
+            {
+              "prompt": "An equipment label was difficult to read.",
+              "answer": "True",
+              "feedback": "One group reported this."
+            },
+            {
+              "prompt": "The exercise was supervised.",
+              "answer": "True",
+              "feedback": "The first sentence establishes this."
+            },
+            {
+              "prompt": "All participants had the same role.",
+              "answer": "False",
+              "feedback": "They had different roles."
+            },
+            {
+              "prompt": "The debrief established technical suitability of equipment.",
+              "answer": "False",
+              "feedback": "This was outside its scope."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Who organised the debrief?",
+              "answer": "The training officer",
+              "options": [
+                "The training officer",
+                "A museum visitor",
+                "A passenger"
+              ],
+              "feedback": "The opening sentence identifies the officer."
+            },
+            {
+              "prompt": "What was duplicated?",
+              "answer": "Several messages",
+              "options": [
+                "Several messages",
+                "The entire training centre",
+                "Every equipment label"
+              ],
+              "feedback": "One group identified duplicated messages."
+            },
+            {
+              "prompt": "What did the team agree to improve?",
+              "answer": "Forms and terminology",
+              "options": [
+                "Forms and terminology",
+                "Unverified technical conclusions",
+                "Passenger timetables"
+              ],
+              "feedback": "The second paragraph specifies both improvements."
+            },
+            {
+              "prompt": "What was included in the final document?",
+              "answer": "Recommendations, questions and learning objectives",
+              "options": [
+                "Recommendations, questions and learning objectives",
+                "A final equipment safety certification",
+                "Only a list of participants"
+              ],
+              "feedback": "The final sentence lists the contents."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s3-06-001",
+          "prompt": "The instructor asked the crew to explain how to ___ a trapped manikin during training (free someone who is trapped)."
+        },
+        {
+          "termId": "s3-06-002",
+          "prompt": "A ___ appears in the equipment inventory (hydraulic tool designed to push apart)."
+        },
+        {
+          "termId": "s3-06-003",
+          "prompt": "The trainees identified a ___ in the workshop (hydraulic cylinder used in rescue equipment)."
+        },
+        {
+          "termId": "s3-06-004",
+          "prompt": "The assessment covered the principles of ___ (process of making something stable)."
+        },
+        {
+          "termId": "s3-06-005",
+          "prompt": "The equipment officer inspected the ___ (stacked supports used to support a load)."
+        },
+        {
+          "termId": "s3-06-006",
+          "prompt": "The course included a classroom discussion about ___ (temporary support for an unstable structure)."
+        },
+        {
+          "termId": "s3-06-007",
+          "prompt": "The vehicle inventory lists a ___ (device drawing a load using a cable or rope)."
+        },
+        {
+          "termId": "s3-06-008",
+          "prompt": "The instructor showed the class a ___ (inflatable device designed to lift a load)."
+        },
+        {
+          "termId": "s3-06-009",
+          "prompt": "Investigators photographed the ___ (damaged remains of a vehicle or structure)."
+        },
+        {
+          "termId": "s3-06-010",
+          "prompt": "The English lesson introduced ___ as an operational expression (initial assessment of an incident)."
+        },
+        {
+          "termId": "s3-06-011",
+          "prompt": "The site plan indicates a deep ___ (long narrow excavation)."
+        },
+        {
+          "termId": "s3-06-012",
+          "prompt": "The engineer examined the ___ (part of a building supporting weight)."
+        },
+        {
+          "termId": "s3-06-013",
+          "prompt": "The safety course includes a ___ module (enclosed area with limited access or ventilation)."
+        },
+        {
+          "termId": "s3-06-014",
+          "prompt": "The inventory distinguishes a ___ from hydraulic equipment (device that cuts using plasma)."
+        },
+        {
+          "termId": "s3-06-015",
+          "prompt": "A ___ appears in the vehicle equipment catalogue (crane designed for rescue tasks)."
+        },
+        {
+          "termId": "s3-06-016",
+          "prompt": "The training display includes a ___ (equipment detecting sounds)."
+        },
+        {
+          "termId": "s3-06-017",
+          "prompt": "A ___ participated in the supervised exercise (dog trained to locate people)."
+        },
+        {
+          "termId": "s3-06-018",
+          "prompt": "The risk assessment records a ___ in the fictional scene (electrically energised wire)."
+        },
+        {
+          "termId": "s3-06-019",
+          "prompt": "The equipment list includes a ___ (hydraulic tool designed to cut)."
+        },
+        {
+          "termId": "s3-06-020",
+          "prompt": "The technical drawing labels the ___ (instrument panel in a vehicle)."
+        },
+        {
+          "termId": "s3-06-021",
+          "prompt": "The transport report describes a damaged ___ (unpowered vehicle drawn by another vehicle)."
+        },
+        {
+          "termId": "s3-06-022",
+          "prompt": "The course includes a case study on ___ (failure of a structure causing it to fall)."
+        },
+        {
+          "termId": "s3-06-023",
+          "prompt": "The report describes a ___ door (stuck and unable to move freely)."
+        },
+        {
+          "termId": "s3-06-024",
+          "prompt": "The training objectives include learning to ___ a simulated load (make steady or secure)."
+        },
+        {
+          "termId": "s3-06-025",
+          "prompt": "The lesson explains the classification of a ___ (emergency classified at a local level)."
+        },
+        {
+          "termId": "s3-06-026",
+          "prompt": "The seminar introduces ___ (searching for and rescuing people in built environments)."
+        },
+        {
+          "termId": "s3-06-029",
+          "prompt": "The equipment label specifies its ___ (maximum load a device is designed to support)."
+        },
+        {
+          "termId": "s3-06-030",
+          "prompt": "The instructor supervised the simulated ___ (activity involving raising a load)."
+        },
+        {
+          "termId": "s3-06-032",
+          "prompt": "A ___ contributed to the case review (professional specialising in structural engineering)."
+        },
+        {
+          "termId": "s3-06-033",
+          "prompt": "The risk register includes ___ (possibility of structural failure)."
+        },
+        {
+          "termId": "s3-06-035",
+          "prompt": "The safety programme includes ___ training (moving or supporting loads by hand)."
+        },
+        {
+          "termId": "s3-06-036",
+          "prompt": "The students evaluated the fictional ___ (document describing rescue arrangements)."
+        }
+      ]
+    },
+    "s3-07": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "Chemical hazard communication",
+          "cloze": "The warehouse inventory identifies a [[s3-07-001]] (material capable of causing harm) stored in a labelled [[s3-07-018]] (cylindrical container). Its [[s3-07-011]] (document detailing product hazards and safety information) describes a [[s3-07-023]] (potential danger arising from a chemical) and an [[s3-07-024]] (specified limit on contact with a substance). The product label states that the liquid is [[s3-07-003]] (capable of damaging tissue or material through chemical action). A transport document records a [[s3-07-020]] (four-digit international identifier for dangerous goods), while the course introduces [[s3-07-022]] (agreement concerning international road transport of dangerous goods) terminology.",
+          "readingTitle": "A label and a safety data sheet",
+          "reading": "A workplace English lesson examined fictional labels and safety data sheets. The students were asked to identify which document contained a short hazard warning and which supplied more detailed information. The lecturer explained that a label alone did not answer every question about a product. In one example, the warning was easy to read, but the corresponding document was missing from the training folder.\n\nThe group prepared a list of vocabulary used across the documents and marked any information that could not be verified. One student assumed that two products with similar names had the same properties. The lecturer reminded the class that product identity and documented hazards must not be inferred from similar wording. The exercise ended with a bilingual summary of document types, not instructions for handling chemicals.",
+          "tf": [
+            {
+              "prompt": "The class produced chemical handling instructions.",
+              "answer": "False",
+              "feedback": "It produced a summary of document types."
+            },
+            {
+              "prompt": "A label answered every possible question.",
+              "answer": "False",
+              "feedback": "The lecturer explained its limitations."
+            },
+            {
+              "prompt": "One document was missing from the folder.",
+              "answer": "True",
+              "feedback": "The first paragraph mentions the missing document."
+            },
+            {
+              "prompt": "The lesson used fictional labels and documents.",
+              "answer": "True",
+              "feedback": "The opening sentence states this."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the main distinction studied?",
+              "answer": "Short warnings and more detailed safety information",
+              "options": [
+                "Short warnings and more detailed safety information",
+                "Two methods of manufacturing a chemical",
+                "Chemical prices in two shops"
+              ],
+              "feedback": "The task compared labels and safety data sheets."
+            },
+            {
+              "prompt": "What did students mark?",
+              "answer": "Information that could not be verified",
+              "options": [
+                "Information that could not be verified",
+                "Every product as safe",
+                "All similar names as identical"
+              ],
+              "feedback": "They marked unverifiable information."
+            },
+            {
+              "prompt": "What assumption did the lecturer correct?",
+              "answer": "Similar product names imply identical properties",
+              "options": [
+                "Similar product names imply identical properties",
+                "Documentation contains different types of information",
+                "A folder can be incomplete"
+              ],
+              "feedback": "The student assumed identical properties."
+            },
+            {
+              "prompt": "What was the final output?",
+              "answer": "A bilingual summary of document types",
+              "options": [
+                "A bilingual summary of document types",
+                "An operational spill response manual",
+                "A chemical experiment"
+              ],
+              "feedback": "The last sentence describes the output."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Environmental reporting",
+          "cloze": "The report records a [[s3-07-002]] (unintentional release of a liquid or other material) and considers possible [[s3-07-012]] (presence of harmful material in the environment). A nearby [[s3-07-010]] (channel through which water flows) and a site [[s3-07-019]] (opening or channel for carrying away water) appear on the map. The review discusses [[s3-07-004]] (restriction of the spread of a substance), [[s3-07-035]] (polluted liquid flowing away over a surface), [[s3-07-009]] (contact with a chemical) and the documentation of [[s3-07-036]] (response to an unintended release).",
+          "readingTitle": "A survey of a fictional spill",
+          "reading": "An environmental reporting class studied a fictional warehouse incident. The initial notification described a liquid on the floor, but the identity of the liquid had not been confirmed. A later document mentioned a nearby watercourse. Some students immediately concluded that the watercourse was contaminated, although neither document contained a sampling result. The lecturer asked them to rewrite their summaries using language that reflected the available evidence.\n\nA separate report described the environmental authority's planned survey. The class distinguished a proposed action from a completed action and noted that a planned survey did not establish its eventual findings. Their final summary retained the reference to possible environmental contamination without presenting it as confirmed. It also included questions that could only be answered when additional verified information became available.",
+          "tf": [
+            {
+              "prompt": "The authority planned a survey.",
+              "answer": "True",
+              "feedback": "A separate report described it."
+            },
+            {
+              "prompt": "The documents contained a confirmed sampling result.",
+              "answer": "False",
+              "feedback": "Neither contained a sampling result."
+            },
+            {
+              "prompt": "A planned survey established its final findings.",
+              "answer": "False",
+              "feedback": "The class distinguished planning from completion."
+            },
+            {
+              "prompt": "The liquid's identity was initially unconfirmed.",
+              "answer": "True",
+              "feedback": "The first paragraph says this."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Which feature was mentioned in the later document?",
+              "answer": "A nearby watercourse",
+              "options": [
+                "A nearby watercourse",
+                "An airport runway",
+                "A passenger platform"
+              ],
+              "feedback": "The first paragraph identifies the watercourse."
+            },
+            {
+              "prompt": "What did some students wrongly conclude?",
+              "answer": "The watercourse was contaminated",
+              "options": [
+                "The watercourse was contaminated",
+                "The liquid's identity was unknown",
+                "A notification had been issued"
+              ],
+              "feedback": "They inferred contamination without results."
+            },
+            {
+              "prompt": "What distinction did the separate report illustrate?",
+              "answer": "A proposed action versus a completed action",
+              "options": [
+                "A proposed action versus a completed action",
+                "A label versus a price tag",
+                "A river versus a railway"
+              ],
+              "feedback": "The second paragraph explains the distinction."
+            },
+            {
+              "prompt": "What remained in the final summary?",
+              "answer": "Possible contamination and unresolved questions",
+              "options": [
+                "Possible contamination and unresolved questions",
+                "A confirmed unsupported finding",
+                "An assertion that no survey was needed"
+              ],
+              "feedback": "The final paragraph specifies both elements."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Specialist equipment and language",
+          "cloze": "The equipment display includes a [[s3-07-006]] (protective garment designed to resist gas penetration), [[s3-07-013]] (equipment supplying breathable air) and a [[s3-07-007]] (device for detecting a substance or condition). A separate panel explains the purpose of [[s3-07-034]] (garments designed to protect the wearer). The classroom glossary contains [[s3-07-005]] (removal or reduction of contamination), [[s3-07-025]] (area where access is restricted due to a hazard), [[s3-07-033]] (ability of materials to be in contact without unacceptable reaction) and [[s3-07-030]] (designated arrangement for removing contamination).",
+          "readingTitle": "A catalogue for training",
+          "reading": "A specialist training centre revised the captions used in its chemical rescue exhibition. The displays showed protective equipment and examples of documentation from classroom exercises. The exhibition was designed to teach terminology, so each caption described the object or concept without giving instructions for use. A reviewer noticed that several captions used the general word equipment where a more specific name was available.\n\nThe revised captions distinguished a detector from protective clothing and separated equipment names from the terminology of designated areas. A second reviewer checked that none of the labels suggested that a particular item was suitable for every chemical incident. The organisers added a short note explaining that equipment selection belongs to qualified professionals. Students were invited to practise identifying the terms and comparing their meanings before further supervised study.",
+          "tf": [
+            {
+              "prompt": "The revised labels claimed universal suitability.",
+              "answer": "False",
+              "feedback": "The second reviewer checked that they did not."
+            },
+            {
+              "prompt": "Some captions were too general.",
+              "answer": "True",
+              "feedback": "The reviewer noticed repeated generic wording."
+            },
+            {
+              "prompt": "The captions supplied operating instructions.",
+              "answer": "False",
+              "feedback": "They were explicitly excluded."
+            },
+            {
+              "prompt": "The exhibition was intended to teach terminology.",
+              "answer": "True",
+              "feedback": "The first paragraph explains its purpose."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did the displays include?",
+              "answer": "Protective equipment and exercise documents",
+              "options": [
+                "Protective equipment and exercise documents",
+                "Only product prices",
+                "Only passenger information"
+              ],
+              "feedback": "The opening paragraph identifies the materials."
+            },
+            {
+              "prompt": "Why were some captions revised?",
+              "answer": "More specific names were available",
+              "options": [
+                "More specific names were available",
+                "Every label already used precise terminology",
+                "The exhibition had no equipment"
+              ],
+              "feedback": "The reviewer requested greater specificity."
+            },
+            {
+              "prompt": "Who is responsible for equipment selection according to the note?",
+              "answer": "Qualified professionals",
+              "options": [
+                "Qualified professionals",
+                "Every exhibition visitor",
+                "Students after reading one caption"
+              ],
+              "feedback": "The note identifies qualified professionals."
+            },
+            {
+              "prompt": "What were students invited to practise?",
+              "answer": "Identifying terms and comparing meanings",
+              "options": [
+                "Identifying terms and comparing meanings",
+                "Choosing equipment for real incidents alone",
+                "Writing chemical recipes"
+              ],
+              "feedback": "The last sentence sets the language task."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s3-07-002",
+          "prompt": "The incident log records a ___ in the storage area (unintentional release of a liquid or other material)."
+        },
+        {
+          "termId": "s3-07-003",
+          "prompt": "The warning label states that the liquid is ___ (capable of damaging tissue or material through chemical action)."
+        },
+        {
+          "termId": "s3-07-004",
+          "prompt": "The seminar discussed ___ in environmental protection (restriction of the spread of a substance)."
+        },
+        {
+          "termId": "s3-07-005",
+          "prompt": "The course includes a module on ___ (removal or reduction of contamination)."
+        },
+        {
+          "termId": "s3-07-006",
+          "prompt": "The equipment list includes a ___ (protective garment designed to resist gas penetration)."
+        },
+        {
+          "termId": "s3-07-007",
+          "prompt": "The technician checked the ___ before the demonstration (device for detecting a substance or condition)."
+        },
+        {
+          "termId": "s3-07-008",
+          "prompt": "The storage room contains an ___ for routine spills (material that takes up liquid)."
+        },
+        {
+          "termId": "s3-07-009",
+          "prompt": "The investigation considered possible ___ (contact with a chemical)."
+        },
+        {
+          "termId": "s3-07-010",
+          "prompt": "The environmental report describes the nearby ___ (channel through which water flows)."
+        },
+        {
+          "termId": "s3-07-011",
+          "prompt": "The ___ provides information about the product (document detailing product hazards and safety information)."
+        },
+        {
+          "termId": "s3-07-012",
+          "prompt": "The authority commissioned a survey of ___ (presence of harmful material in the environment)."
+        },
+        {
+          "termId": "s3-07-013",
+          "prompt": "The equipment register lists ___ (equipment supplying breathable air)."
+        },
+        {
+          "termId": "s3-07-014",
+          "prompt": "The container carries a warning that its contents are ___ (capable of catching fire)."
+        },
+        {
+          "termId": "s3-07-015",
+          "prompt": "The safety data sheet identifies the substance as ___ (poisonous)."
+        },
+        {
+          "termId": "s3-07-017",
+          "prompt": "The fictional incident report mentions a visible ___ (visible or dispersed column of airborne material)."
+        },
+        {
+          "termId": "s3-07-018",
+          "prompt": "A labelled ___ appears in the warehouse inventory (cylindrical container)."
+        },
+        {
+          "termId": "s3-07-019",
+          "prompt": "The site plan shows a ___ near the loading bay (opening or channel for carrying away water)."
+        },
+        {
+          "termId": "s3-07-020",
+          "prompt": "The transport document includes a ___ (four-digit international identifier for dangerous goods)."
+        },
+        {
+          "termId": "s3-07-021",
+          "prompt": "The photograph shows an ___ on a transport vehicle (orange-coloured marking used in dangerous-goods transport)."
+        },
+        {
+          "termId": "s3-07-022",
+          "prompt": "The course introduces the terminology of ___ (agreement concerning international road transport of dangerous goods)."
+        },
+        {
+          "termId": "s3-07-024",
+          "prompt": "The safety documentation refers to an occupational ___ (specified limit on contact with a substance)."
+        },
+        {
+          "termId": "s3-07-027",
+          "prompt": "The instructor labelled the ___ on a fictional diagram (designated transition area between hazardous and cleaner areas)."
+        },
+        {
+          "termId": "s3-07-028",
+          "prompt": "The diagram also identifies the ___ (designated area outside the more hazardous areas)."
+        },
+        {
+          "termId": "s3-07-029",
+          "prompt": "The fictional incident includes an ___ (official instruction to leave a location)."
+        },
+        {
+          "termId": "s3-07-030",
+          "prompt": "The equipment plan includes a ___ (designated arrangement for removing contamination)."
+        },
+        {
+          "termId": "s3-07-031",
+          "prompt": "The chemistry lesson explains what it means to ___ a substance (make chemically neutral)."
+        },
+        {
+          "termId": "s3-07-032",
+          "prompt": "The maintenance technician was asked to ___ a damaged joint (close a gap or joint securely)."
+        },
+        {
+          "termId": "s3-07-033",
+          "prompt": "The safety data sheet addresses ___ (ability of materials to be in contact without unacceptable reaction)."
+        },
+        {
+          "termId": "s3-07-034",
+          "prompt": "The equipment catalogue describes specialist ___ (garments designed to protect the wearer)."
+        },
+        {
+          "termId": "s3-07-035",
+          "prompt": "The environmental report considers ___ (polluted liquid flowing away over a surface)."
+        }
+      ]
+    },
+    "s3-08": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "Water rescue reports",
+          "cloze": "The fictional report describes a strong [[s3-08-001]] (movement of water in a particular direction) and poor [[s3-08-011]] (ability to see through water or air). The map identifies a [[s3-08-021]] (land at the side of a river) and a [[s3-08-012]] (body of water stored in a natural or artificial basin). The monitoring record lists [[s3-08-020]] (height of the water surface relative to a reference) and [[s3-08-023]] (degree of heat or cold of the water). A photograph shows a [[s3-08-002]] (beneath the water surface) object below the [[s3-08-015]] (upper boundary of the water).",
+          "readingTitle": "A record of observations",
+          "reading": "A water safety seminar examined two fictional reports prepared on different dates. Both described conditions near a reservoir, but the measurements were not identical. One report recorded poor underwater visibility and a higher water level. The second report described clearer water, while noting that conditions could change again. The lecturer asked students to identify the date associated with each observation before combining information from the reports.\n\nOne student wrote a summary suggesting that the clearer conditions applied to both dates. After checking the original documents, the student corrected the sentence. The class also discussed the difference between an observation made from the riverbank and a measurement recorded by a monitoring station. Their final summaries attributed each observation to its source and retained the appropriate date.",
+          "tf": [
+            {
+              "prompt": "The reports were prepared on different dates.",
+              "answer": "True",
+              "feedback": "The first sentence establishes this."
+            },
+            {
+              "prompt": "The final summaries removed the dates.",
+              "answer": "False",
+              "feedback": "They retained the appropriate dates."
+            },
+            {
+              "prompt": "One student had to correct a summary.",
+              "answer": "True",
+              "feedback": "The second paragraph describes the correction."
+            },
+            {
+              "prompt": "The measurements were identical.",
+              "answer": "False",
+              "feedback": "The reports differed."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Which location did the reports describe?",
+              "answer": "A reservoir",
+              "options": [
+                "A reservoir",
+                "A railway depot",
+                "A chemical warehouse"
+              ],
+              "feedback": "The opening paragraph names the reservoir."
+            },
+            {
+              "prompt": "What did the first report record?",
+              "answer": "Poor underwater visibility and a higher water level",
+              "options": [
+                "Poor underwater visibility and a higher water level",
+                "A confirmed permanent improvement",
+                "Identical conditions on every date"
+              ],
+              "feedback": "These observations are stated in the first paragraph."
+            },
+            {
+              "prompt": "What did the lecturer ask students to identify?",
+              "answer": "The date associated with each observation",
+              "options": [
+                "The date associated with each observation",
+                "The cost of the monitoring station",
+                "A rescue method"
+              ],
+              "feedback": "The task concerned the timing of observations."
+            },
+            {
+              "prompt": "What was the final reporting principle?",
+              "answer": "Attribute observations to sources and dates",
+              "options": [
+                "Attribute observations to sources and dates",
+                "Treat all observations as timeless",
+                "Remove every measurement"
+              ],
+              "feedback": "The closing sentence gives the principle."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Diving and rescue equipment",
+          "cloze": "The display contains a [[s3-08-005]] (diving garment designed to keep water out), a [[s3-08-025]] (mask covering the whole face) and diving [[s3-08-029]] (heavy objects used to adjust diving buoyancy). Another section introduces [[s3-08-006]] (upward force exerted by a fluid) and [[s3-08-036]] (protection against heat loss or temperature extremes). The catalogue describes a [[s3-08-007]] (garment providing flotation), a [[s3-08-031]] (sled designed for rescue) and an [[s3-08-026]] (air-filled structure providing a path across water or ice).",
+          "readingTitle": "A glossary for an equipment display",
+          "reading": "A water rescue training centre created a small exhibition about the names and purposes of its equipment. A language group helped prepare bilingual captions. The first display concerned diving equipment, while another presented items used in different water rescue contexts. The coordinator explained that the exhibition was not a guide to selecting equipment or performing a rescue. Its purpose was to familiarise visitors with specialist vocabulary.\n\nOne student had placed the caption for a dry suit beside an image of a life jacket. The group checked the inventory and corrected the mismatch. A physics teacher contributed a short explanation of buoyancy, which was kept separate from any practical training instructions. At the end, visitors were given an illustrated vocabulary quiz and invited to suggest clearer descriptions for the next edition.",
+          "tf": [
+            {
+              "prompt": "One caption was placed beside the wrong image.",
+              "answer": "True",
+              "feedback": "The dry suit and life jacket were confused."
+            },
+            {
+              "prompt": "The exhibition had bilingual captions.",
+              "answer": "True",
+              "feedback": "The language group prepared them."
+            },
+            {
+              "prompt": "Visitors were not allowed to suggest improvements.",
+              "answer": "False",
+              "feedback": "They were invited to suggest descriptions."
+            },
+            {
+              "prompt": "It provided guidance for performing a rescue.",
+              "answer": "False",
+              "feedback": "The coordinator excluded this purpose."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the purpose of the exhibition?",
+              "answer": "Familiarise visitors with vocabulary",
+              "options": [
+                "Familiarise visitors with vocabulary",
+                "Certify visitors as rescuers",
+                "Select equipment for a real operation"
+              ],
+              "feedback": "The first paragraph explains the goal."
+            },
+            {
+              "prompt": "What helped correct the image mismatch?",
+              "answer": "The inventory",
+              "options": [
+                "The inventory",
+                "A weather forecast",
+                "A medical chart"
+              ],
+              "feedback": "The group checked the inventory."
+            },
+            {
+              "prompt": "Who contributed an explanation of buoyancy?",
+              "answer": "A physics teacher",
+              "options": [
+                "A physics teacher",
+                "A railway operator",
+                "An accident investigator"
+              ],
+              "feedback": "The second paragraph names the teacher."
+            },
+            {
+              "prompt": "What did visitors receive at the end?",
+              "answer": "An illustrated vocabulary quiz",
+              "options": [
+                "An illustrated vocabulary quiz",
+                "A diving qualification",
+                "An operational rescue plan"
+              ],
+              "feedback": "The final sentence identifies the quiz."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Team communication",
+          "cloze": "The training record describes an [[s3-08-024]] (search conducted below water) with a [[s3-08-004]] (person trained to go underwater) and a [[s3-08-030]] (personnel supporting work from above water). A [[s3-08-035]] (person supervising diving activity) attended the review. The vocabulary list includes [[s3-08-009]] (equipment using sound to detect objects underwater), [[s3-08-027]] (messages conveyed through a line), a [[s3-08-010]] (line used to provide a safety connection) and a [[s3-08-033]] (vessel used for rescue).",
+          "readingTitle": "An exercise review",
+          "reading": "Following a supervised water rescue exercise, the participants reviewed the language used in their fictional records. Each team had recorded observations in a slightly different format. The review chair asked them to compare the headings and identify places where the same concept had been given different names. The aim was to improve the consistency of documentation, not to evaluate rescue techniques.\n\nOne document used the phrase search area without identifying the corresponding map reference. Another record included a map reference but did not explain what had been observed there. The teams agreed that future records should distinguish locations from observations and use a shared glossary of terms. The final exercise report recorded the agreement and assigned the preparation of a revised form to the training coordinator.",
+          "tf": [
+            {
+              "prompt": "The teams used different record formats.",
+              "answer": "True",
+              "feedback": "The first paragraph describes this."
+            },
+            {
+              "prompt": "The review evaluated rescue techniques.",
+              "answer": "False",
+              "feedback": "Its aim was consistent documentation."
+            },
+            {
+              "prompt": "One record lacked a corresponding map reference.",
+              "answer": "True",
+              "feedback": "The second paragraph identifies this omission."
+            },
+            {
+              "prompt": "The coordinator was not given any follow-up task.",
+              "answer": "False",
+              "feedback": "Preparation of a revised form was assigned."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was reviewed?",
+              "answer": "The language in the records",
+              "options": [
+                "The language in the records",
+                "The cost of a new boat",
+                "A swimming competition result"
+              ],
+              "feedback": "The opening sentence explains the subject."
+            },
+            {
+              "prompt": "What problem concerned terminology?",
+              "answer": "Different names for the same concept",
+              "options": [
+                "Different names for the same concept",
+                "Every team used identical wording",
+                "There were no headings"
+              ],
+              "feedback": "The chair asked teams to find inconsistent terms."
+            },
+            {
+              "prompt": "What was missing from the second record?",
+              "answer": "An explanation of the observation",
+              "options": [
+                "An explanation of the observation",
+                "A map reference",
+                "A date in the passage"
+              ],
+              "feedback": "It included the reference but not the observation."
+            },
+            {
+              "prompt": "What did the teams agree to use?",
+              "answer": "A shared glossary",
+              "options": [
+                "A shared glossary",
+                "Separate unexplained codes",
+                "No written records"
+              ],
+              "feedback": "The second paragraph states their agreement."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s3-08-001",
+          "prompt": "The report describes a strong ___ near the bridge (movement of water in a particular direction)."
+        },
+        {
+          "termId": "s3-08-002",
+          "prompt": "The photograph shows a ___ object (beneath the water surface)."
+        },
+        {
+          "termId": "s3-08-003",
+          "prompt": "The safety instructor explained why a small boat can ___ (turn over in the water)."
+        },
+        {
+          "termId": "s3-08-005",
+          "prompt": "The technician examined the ___ (diving garment designed to keep water out)."
+        },
+        {
+          "termId": "s3-08-006",
+          "prompt": "The physics lesson covered ___ (upward force exerted by a fluid)."
+        },
+        {
+          "termId": "s3-08-008",
+          "prompt": "The first-aid lesson covered ___ (dangerously low body temperature)."
+        },
+        {
+          "termId": "s3-08-009",
+          "prompt": "The equipment demonstration included ___ (equipment using sound to detect objects underwater)."
+        },
+        {
+          "termId": "s3-08-010",
+          "prompt": "The inventory includes a ___ (line used to provide a safety connection)."
+        },
+        {
+          "termId": "s3-08-011",
+          "prompt": "The survey recorded poor underwater ___ (ability to see through water or air)."
+        },
+        {
+          "termId": "s3-08-012",
+          "prompt": "The exercise took place near a ___ (body of water stored in a natural or artificial basin)."
+        },
+        {
+          "termId": "s3-08-013",
+          "prompt": "The depth chart shows the shape of the ___ (lowest surface beneath water)."
+        },
+        {
+          "termId": "s3-08-014",
+          "prompt": "The training pool has a ___ section (not deep)."
+        },
+        {
+          "termId": "s3-08-015",
+          "prompt": "The photograph shows an object on the ___ (upper boundary of the water)."
+        },
+        {
+          "termId": "s3-08-016",
+          "prompt": "The report records changes in the ___ (layer of ice over water)."
+        },
+        {
+          "termId": "s3-08-017",
+          "prompt": "The map identifies an abandoned ___ (excavation created to extract gravel)."
+        },
+        {
+          "termId": "s3-08-018",
+          "prompt": "The safety campaign explains that anyone can ___ (die as a result of submersion or immersion)."
+        },
+        {
+          "termId": "s3-08-019",
+          "prompt": "The training exercise asks the team to ___ a marked object (recover an object)."
+        },
+        {
+          "termId": "s3-08-020",
+          "prompt": "The monitoring station records the ___ (height of the water surface relative to a reference)."
+        },
+        {
+          "termId": "s3-08-021",
+          "prompt": "The map shows an access path along the ___ (land at the side of a river)."
+        },
+        {
+          "termId": "s3-08-022",
+          "prompt": "The safety notice warns the public about ___ (water covering normally dry land)."
+        },
+        {
+          "termId": "s3-08-023",
+          "prompt": "The exercise report records the ___ (degree of heat or cold of the water)."
+        },
+        {
+          "termId": "s3-08-024",
+          "prompt": "The course introduces the vocabulary of ___ (search conducted below water)."
+        },
+        {
+          "termId": "s3-08-025",
+          "prompt": "The equipment display includes a ___ (mask covering the whole face)."
+        },
+        {
+          "termId": "s3-08-026",
+          "prompt": "The inventory includes an ___ (air-filled structure providing a path across water or ice)."
+        },
+        {
+          "termId": "s3-08-027",
+          "prompt": "The trainees discussed ___ in the classroom (messages conveyed through a line)."
+        },
+        {
+          "termId": "s3-08-029",
+          "prompt": "The diving equipment register includes ___ (heavy objects used to adjust diving buoyancy)."
+        },
+        {
+          "termId": "s3-08-030",
+          "prompt": "The ___ recorded information during the simulation (personnel supporting work from above water)."
+        },
+        {
+          "termId": "s3-08-031",
+          "prompt": "The equipment catalogue contains a ___ (sled designed for rescue)."
+        },
+        {
+          "termId": "s3-08-032",
+          "prompt": "The lesson discusses the role of a ___ (specialist water and diving rescue team designation)."
+        },
+        {
+          "termId": "s3-08-033",
+          "prompt": "The inventory records a ___ (vessel used for rescue)."
+        },
+        {
+          "termId": "s3-08-035",
+          "prompt": "The ___ reviewed the training documentation (person supervising diving activity)."
+        },
+        {
+          "termId": "s3-08-036",
+          "prompt": "The equipment specification describes ___ (protection against heat loss or temperature extremes)."
+        }
+      ]
+    },
+    "s3-09": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "Work at height terminology",
+          "cloze": "The site plan shows a [[s3-09-023]] (outer boundary of a roof), [[s3-09-006]] (temporary platform and supporting framework) and a [[s3-09-007]] (vertical passage through a structure). A separate drawing identifies a narrow [[s3-09-009]] (narrow projecting shelf or platform). The report discusses [[s3-09-008]] (tasks performed where a person could fall), a [[s3-09-022]] (possibility of falling), [[s3-09-024]] (limitation on entry to a location) and the documentation of [[s3-09-011]] (measures intended to prevent or limit harm from falls).",
+          "readingTitle": "A building survey with unresolved questions",
+          "reading": "A building safety class received a fictional survey describing several areas where work at height had been planned. The accompanying drawings identified scaffolding, roof edges and a service shaft. The survey did not confirm that every area had been assessed by a qualified specialist. The lecturer asked students to write a description that did not confuse the presence of equipment with evidence that a site was safe.\n\nOne student described the scaffolding as approved, although the document only confirmed its location. Another group correctly distinguished a reported fall hazard from a completed assessment of that hazard. The class revised its summaries to identify outstanding information. The final exercise focused on vocabulary, accurate statements and the importance of referring questions about technical safety to competent professionals.",
+          "tf": [
+            {
+              "prompt": "A student incorrectly described scaffolding as approved.",
+              "answer": "True",
+              "feedback": "Only its location had been confirmed."
+            },
+            {
+              "prompt": "The survey included drawings.",
+              "answer": "True",
+              "feedback": "The first paragraph describes them."
+            },
+            {
+              "prompt": "Every area had a confirmed specialist assessment.",
+              "answer": "False",
+              "feedback": "The survey did not confirm this."
+            },
+            {
+              "prompt": "The summaries omitted all outstanding information.",
+              "answer": "False",
+              "feedback": "They identified outstanding information."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the classroom material?",
+              "answer": "A fictional building survey",
+              "options": [
+                "A fictional building survey",
+                "A passenger ticket",
+                "An aircraft recorder"
+              ],
+              "feedback": "The opening sentence identifies the survey."
+            },
+            {
+              "prompt": "What did the presence of equipment not establish?",
+              "answer": "That the site was safe",
+              "options": [
+                "That the site was safe",
+                "That the equipment was mentioned",
+                "That there were drawings"
+              ],
+              "feedback": "The lecturer distinguished equipment presence from safety evidence."
+            },
+            {
+              "prompt": "Which distinction did the second group make?",
+              "answer": "A reported hazard and a completed assessment",
+              "options": [
+                "A reported hazard and a completed assessment",
+                "A roof and a train",
+                "A confirmed approval and an identical approval"
+              ],
+              "feedback": "The group separated the hazard from its assessment."
+            },
+            {
+              "prompt": "Who should address technical safety questions?",
+              "answer": "Competent professionals",
+              "options": [
+                "Competent professionals",
+                "Every reader of the glossary",
+                "An anonymous online commentator"
+              ],
+              "feedback": "The final sentence specifies the appropriate specialists."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Rope rescue equipment",
+          "cloze": "The equipment catalogue identifies a [[s3-09-001]] (straps worn around the body for attachment or support), a [[s3-09-003]] (metal connector with a gate) and a [[s3-09-035]] (item protecting a rope against abrasion). A separate diagram labels an [[s3-09-032]] (device designed for upward rope movement), a [[s3-09-033]] (device designed for controlled downward rope movement) and a [[s3-09-028]] (arrangement of wheels and rope for moving loads). The inventory also distinguishes a [[s3-09-026]] (rope providing a secondary protective connection) from a [[s3-09-027]] (rope used as the main working line).",
+          "readingTitle": "The importance of accurate equipment names",
+          "reading": "A specialist rescue instructor organised a vocabulary exhibition using labelled equipment photographs. The students were asked to prepare concise bilingual descriptions of the items. One pair initially gave the same English name to two different rope devices. Instead of accepting the descriptions on the basis of appearance, the instructor asked the pair to consult the equipment catalogue provided for the lesson.\n\nThe corrected display distinguished equipment names and ordinary functions, without teaching how to assemble or operate a rope system. Another part of the exhibition showed a harness and a stretcher. The instructor reminded visitors that a vocabulary quiz could not certify competence in rescue work. At the end of the session, students completed an identification activity and suggested which equipment terms should receive additional examples in the glossary.",
+          "tf": [
+            {
+              "prompt": "The instructor accepted the names based only on appearance.",
+              "answer": "False",
+              "feedback": "The pair had to consult the catalogue."
+            },
+            {
+              "prompt": "The vocabulary quiz certified practical competence.",
+              "answer": "False",
+              "feedback": "The instructor explicitly rejected this."
+            },
+            {
+              "prompt": "Students prepared bilingual descriptions.",
+              "answer": "True",
+              "feedback": "The first paragraph sets this task."
+            },
+            {
+              "prompt": "The display showed a harness and a stretcher.",
+              "answer": "True",
+              "feedback": "The second paragraph mentions them."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the initial error?",
+              "answer": "Two devices received the same name",
+              "options": [
+                "Two devices received the same name",
+                "A glossary contained no English",
+                "Every photograph was missing"
+              ],
+              "feedback": "One pair confused the two device names."
+            },
+            {
+              "prompt": "Which reference helped correct the error?",
+              "answer": "The equipment catalogue",
+              "options": [
+                "The equipment catalogue",
+                "A railway map",
+                "A passenger manifest"
+              ],
+              "feedback": "The instructor supplied the catalogue."
+            },
+            {
+              "prompt": "What did the revised display deliberately omit?",
+              "answer": "Assembly and operating instructions",
+              "options": [
+                "Assembly and operating instructions",
+                "Equipment names",
+                "Ordinary functions"
+              ],
+              "feedback": "The second paragraph explains the limit."
+            },
+            {
+              "prompt": "What feedback did students provide?",
+              "answer": "Terms needing additional examples",
+              "options": [
+                "Terms needing additional examples",
+                "A practical rescue certification",
+                "Names of real casualties"
+              ],
+              "feedback": "The last sentence describes the suggestions."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Specialist environments and reporting",
+          "cloze": "The training archive contains photographs of a [[s3-09-015]] (tall support for electrical transmission lines), a [[s3-09-016]] (tall container for bulk material such as grain), a [[s3-09-017]] (deep hole constructed to obtain water) and a [[s3-09-018]] (tall construction crane with a horizontal jib). Another case concerns a [[s3-09-019]] (machine converting wind energy into electricity) near a [[s3-09-014]] (site excavated to extract stone). The seminar introduces the role of a [[s3-09-029]] (specialist using ropes to reach otherwise difficult locations) and the term [[s3-09-021]] (adverse effects associated with hanging in a harness).",
+          "readingTitle": "Comparing site descriptions",
+          "reading": "A lecturer preparing a professional English course collected photographs of several industrial environments. The photographs showed different types of structures and were accompanied by fictional site descriptions. The lecturer asked students to identify the environment and describe its visible features using the vocabulary from the current unit. They were not asked to design rescue operations for any of the locations.\n\nOne group identified a tower crane correctly but added a claim about its condition that was not supported by the photograph or description. A second group described a silo without confusing it with a pylon. The lecturer asked both groups to distinguish a visible feature from a technical judgement. Their final portfolio included captions, a bilingual glossary and a list of details requiring further specialist information.",
+          "tf": [
+            {
+              "prompt": "The final portfolio contained only photographs.",
+              "answer": "False",
+              "feedback": "It included captions, a glossary and questions."
+            },
+            {
+              "prompt": "The lecturer used photographs and fictional descriptions.",
+              "answer": "True",
+              "feedback": "The first paragraph identifies the materials."
+            },
+            {
+              "prompt": "One group made an unsupported claim about a crane.",
+              "answer": "True",
+              "feedback": "The second paragraph describes the claim."
+            },
+            {
+              "prompt": "Students designed rescue operations for every site.",
+              "answer": "False",
+              "feedback": "They were not asked to do so."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did students identify?",
+              "answer": "The environment and visible features",
+              "options": [
+                "The environment and visible features",
+                "The exact cause of a real accident",
+                "The cost of rescue equipment"
+              ],
+              "feedback": "The first paragraph describes the language task."
+            },
+            {
+              "prompt": "What was unsupported in the crane description?",
+              "answer": "A claim about its condition",
+              "options": [
+                "A claim about its condition",
+                "The identification as a tower crane",
+                "The existence of a photograph"
+              ],
+              "feedback": "The group correctly identified the structure but made a further claim."
+            },
+            {
+              "prompt": "What distinction did the lecturer emphasise?",
+              "answer": "Visible feature versus technical judgement",
+              "options": [
+                "Visible feature versus technical judgement",
+                "English spelling versus Polish spelling",
+                "Two identical photographs"
+              ],
+              "feedback": "The lecturer asked students to separate the two categories."
+            },
+            {
+              "prompt": "What did the portfolio record besides captions and a glossary?",
+              "answer": "Details requiring specialist information",
+              "options": [
+                "Details requiring specialist information",
+                "A final certification of structural safety",
+                "An operational rescue procedure"
+              ],
+              "feedback": "The final sentence gives the third element."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s3-09-002",
+          "prompt": "The training diagram identifies an ___ (designated place for attachment)."
+        },
+        {
+          "termId": "s3-09-003",
+          "prompt": "The instructor inspected the ___ (metal connector with a gate)."
+        },
+        {
+          "termId": "s3-09-004",
+          "prompt": "The crew checked the ___ before the exercise (device for carrying an injured person)."
+        },
+        {
+          "termId": "s3-09-005",
+          "prompt": "The assessment included the vocabulary of a controlled ___ (downward movement)."
+        },
+        {
+          "termId": "s3-09-006",
+          "prompt": "The site inspection covered the ___ (temporary platform and supporting framework)."
+        },
+        {
+          "termId": "s3-09-007",
+          "prompt": "The building plan shows a service ___ (vertical passage through a structure)."
+        },
+        {
+          "termId": "s3-09-008",
+          "prompt": "The safety briefing concerned ___ (tasks performed where a person could fall)."
+        },
+        {
+          "termId": "s3-09-009",
+          "prompt": "The photograph shows a narrow ___ (narrow projecting shelf or platform)."
+        },
+        {
+          "termId": "s3-09-010",
+          "prompt": "___ is a specialist training topic (specialist rescue involving ropes)."
+        },
+        {
+          "termId": "s3-09-013",
+          "prompt": "The fictional scenario concerns a ___ building (tall multi-storey building)."
+        },
+        {
+          "termId": "s3-09-014",
+          "prompt": "The map shows a disused ___ (site excavated to extract stone)."
+        },
+        {
+          "termId": "s3-09-015",
+          "prompt": "The photograph identifies a ___ near the site (tall support for electrical transmission lines)."
+        },
+        {
+          "termId": "s3-09-016",
+          "prompt": "The site inventory lists a grain ___ (tall container for bulk material such as grain)."
+        },
+        {
+          "termId": "s3-09-017",
+          "prompt": "The old site map identifies a ___ (deep hole constructed to obtain water)."
+        },
+        {
+          "termId": "s3-09-018",
+          "prompt": "The construction site uses a ___ (tall construction crane with a horizontal jib)."
+        },
+        {
+          "termId": "s3-09-019",
+          "prompt": "The course includes vocabulary related to a ___ (machine converting wind energy into electricity)."
+        },
+        {
+          "termId": "s3-09-020",
+          "prompt": "The simulated casualty is described as ___ in the exercise report (hanging without support from below)."
+        },
+        {
+          "termId": "s3-09-021",
+          "prompt": "The instructor explained the term ___ during the safety lesson (adverse effects associated with hanging in a harness)."
+        },
+        {
+          "termId": "s3-09-022",
+          "prompt": "The risk assessment identifies a ___ (possibility of falling)."
+        },
+        {
+          "termId": "s3-09-023",
+          "prompt": "The drawing labels the ___ (outer boundary of a roof)."
+        },
+        {
+          "termId": "s3-09-024",
+          "prompt": "The site plan marks an area of ___ (limitation on entry to a location)."
+        },
+        {
+          "termId": "s3-09-026",
+          "prompt": "The training inventory includes a ___ (rope providing a secondary protective connection)."
+        },
+        {
+          "termId": "s3-09-027",
+          "prompt": "The equipment register identifies a ___ (rope used as the main working line)."
+        },
+        {
+          "termId": "s3-09-028",
+          "prompt": "The technical diagram shows a ___ (arrangement of wheels and rope for moving loads)."
+        },
+        {
+          "termId": "s3-09-029",
+          "prompt": "The seminar introduces the role of a ___ (specialist using ropes to reach otherwise difficult locations)."
+        },
+        {
+          "termId": "s3-09-030",
+          "prompt": "The supervised training uses equipment designed to ___ loads (raise a load)."
+        },
+        {
+          "termId": "s3-09-031",
+          "prompt": "The instructor demonstrated how to ___ a dummy under supervision (move downwards)."
+        },
+        {
+          "termId": "s3-09-032",
+          "prompt": "The equipment display includes an ___ (device designed for upward rope movement)."
+        },
+        {
+          "termId": "s3-09-033",
+          "prompt": "The equipment catalogue identifies a ___ (device designed for controlled downward rope movement)."
+        },
+        {
+          "termId": "s3-09-034",
+          "prompt": "The course discusses the role of a ___ (specialist height rescue team designation)."
+        },
+        {
+          "termId": "s3-09-035",
+          "prompt": "The inventory includes a ___ (item protecting a rope against abrasion)."
+        }
+      ]
     }
   }
 }

@@ -19,3 +19,6 @@ First independent starter vocabulary wave for semesters 3, 4, 5 and 7 (30 units,
 
 ### BUILD 001.8 — DEPTH v0.8
 Semester 3 expanded by 220 independently authored entries; 935 vocabulary positions (615 Essential) overall. Road Accidents has three original 40-point practice papers (21 total). Remaining new exam banks pending; no claim of academic completeness. Design locked. Run the existing Node and in-memory Chromium tests for regression.
+
+### BUILD 001.9 — EXAM FACTORY v0.9
+All nine Semester 3 units now have A/B/C practice papers (27 Semester 3; 45 overall). 24 new reading and cloze passages, 251 contextual items with English meaning cues. Footer: designed by A.Balcerek. Design, scoring engines and previous papers retained. One provisional railway terminology note added. Academic review and real-device checks pending.
