@@ -16,7 +16,7 @@ try:
   if dom_only:
    # In-memory DOM exercise only: no HTTP, no service-worker test, no claim of deployed parity.
    html=(root/'index.html').read_text();html=re.sub(r'<link[^>]+>', '', html);html=html.replace('</head>','<style>'+(root/'app/style.css').read_text()+'</style></head>');html=html.replace('<script type="module" src="app/main.js"></script>','');page.set_content(html)
-   engine='\n'.join(re.sub(r'^import .*?;\n','',(root/'app'/n).read_text(),flags=re.M).replace('export ','') for n in ('engine.js','exam-engine.js','exam-ui.js','interface.js'));app=re.sub(r'^import .*?;\n','',(root/'app/main.js').read_text(),flags=re.M);app=app.replace("if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)", "void 0")
+   engine='\n'.join(re.sub(r'^import .*?;\n','',(root/'app'/n).read_text(),flags=re.M).replace('export ','') for n in ('engine.js','exam-engine.js','exam-ui.js','interface.js','support.js'));app=re.sub(r'^import .*?;\n','',(root/'app/main.js').read_text(),flags=re.M);app=app.replace("if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)", "void 0")
    data={name:json.loads((root/'content'/f'{name}.json').read_text()) for name in ['script','grammar','exams']};page.evaluate('(data) => {window.fetch = async path => ({ok:true,json:async()=>data[path.split("/").pop().split(".")[0]]})}',data);page.evaluate('(src)=>{const s=document.createElement("script");s.type="module";s.textContent=src;document.body.appendChild(s)}',engine+'\n'+app)
   else:page.goto(base)
   def go(route):

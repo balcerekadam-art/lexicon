@@ -13,7 +13,7 @@ Uczyć słownictwa i gramatyki jako narzędzi komunikacji zawodowej i codziennej
 
 ### Zakres i odbiorcy
 
-- Etap pierwszy: SCRIPT, ścieżka angielskiego dla strażaków, oparta tematycznie na skryptach Justyny Wieczorek. Student wybiera semestr, temat i zestaw nauki.
+- Etap pierwszy: SCRIPT, ścieżka angielskiego dla strażaków, oparta tematycznie na skryptach J.W.. Student wybiera semestr, temat i zestaw nauki.
 - Wspólna ścieżka WORLD OF GRAMMAR: dostępna niezależnie od kierunku i semestru.
 - Rozszerzenia: BW (bezpieczeństwo wewnętrzne), IB (inżynieria bezpieczeństwa) oraz BHP dla studentów cywilnych; zakres według właściwych kart przedmiotów i sylabusów.
 ### Zasady nienegocjowalne
@@ -145,7 +145,7 @@ Wyniki są prywatną pomocą w samodzielnej nauce, nie oficjalnym dziennikiem oc
 
 ### Źródła i prawa do materiałów
 
-Punktem wyjścia są skrypty Justyny Wieczorek i odpowiednie sylabusy, a później materiały BW, IB i BHP. Skrypty pozostają prywatnym zapleczem referencyjnym do ustalenia tematyki i zakresu leksyki, nie treścią aplikacji. Przed opracowaniem jednostki identyfikujemy tytuł, wydanie, rozdział, strony drukowane i strony PDF oraz zakres semestru.
+Punktem wyjścia są skrypty J.W. i odpowiednie sylabusy, a później materiały BW, IB i BHP. Skrypty pozostają prywatnym zapleczem referencyjnym do ustalenia tematyki i zakresu leksyki, nie treścią aplikacji. Przed opracowaniem jednostki identyfikujemy tytuł, wydanie, rozdział, strony drukowane i strony PDF oraz zakres semestru.
 
 Nie publikujemy plików PDF skryptów, pełnych tekstów, pełnych glosariuszy źródłowych, ilustracji, kluczy, ani kopii ćwiczeń. Nie odtwarzamy chronionej selekcji i układu glosariusza w postaci bazy. Opracowujemy niezależną listę słownictwa odpowiadającą zatwierdzonemu zakresowi nauki oraz własne definicje, polskie odpowiedniki, przykłady i ćwiczenia. Wszelkie elementy pochodzące ze źródeł zewnętrznych, których wykorzystanie wymaga zgody, muszą mieć zweryfikowane prawa; samo opracowanie nowej formy nie przesądza o ich statusie. Niepotwierdzone prawa nie stanowią blokady dla projektowania i tworzenia własnych materiałów, ale blokują publikację treści o nieustalonych prawach. Nie publikujemy materiałów źródłowych nawet po uzyskaniu zgody bez zmiany zakresu projektu przez założyciela.
 
@@ -351,9 +351,21 @@ Bazowy BUILD 001.2 na main: `c9b4ad9f12f5a19d45154256e82f4187bd9e5dbb`. Zachowa�
 
 ## 12. Aktualizacja 15.12.2026 — BUILD 001.4 / SHOWCASE (Project Bible v0.6)
 
-- D-024 — zaakceptowany kierunek: dopracowany profesjonalny motyw ACADEMIC COMMAND, granat, złoto, czerwone akcenty i istniejące kolory modułów, wyraźny przycisk Wróć/Back także w fiszkach. Prezentacja projektu autorce skryptu Justynie Wieczorek. Bez oficjalnego logo Akademii.
+- D-024 — zaakceptowany kierunek: dopracowany profesjonalny motyw ACADEMIC COMMAND, granat, złoto, czerwone akcenty i istniejące kolory modułów, wyraźny przycisk Wróć/Back także w fiszkach. Prezentacja projektu autorce skryptu J.W.. Bez oficjalnego logo Akademii.
 - D-025 — polski interfejs domyślny z przełącznikiem PL/EN. Preferencja zapisywana lokalnie, jeżeli przeglądarka pozwala. Zmiana języka nie uruchamia ponownie sesji ani arkusza. Zakres: menu, nawigacja, filtry, główne kontrolki; teksty, terminy, pytania i polecenia dydaktyczne zachowują język źródłowy, a objaśnienia gramatyczne pozostają po polsku również w trybie EN.
-- D-026 — propozycja implementacyjna do oceny właściciela: ekran startowy z prawdziwymi licznikami (6 rozdziałów, 231 haseł podstawowych, 18 próbnych kolokwiów), ikonami modułów i krótką informacją o inspiracji tematycznej Fire University Part 1, Justyna Wieczorek. Oznaczenie niezależnego prototypu dla Studium Języków Obcych, bez sugerowania oficjalnej publikacji lub zatwierdzenia uczelni. W przyszłości można dodać krótki przewodnik korzystania; nie dodano osobnego modułu.
+- D-026 — propozycja implementacyjna do oceny właściciela: ekran startowy z prawdziwymi licznikami (6 rozdziałów, 231 haseł podstawowych, 18 próbnych kolokwiów), ikonami modułów i krótką informacją o inspiracji tematycznej Fire University Part 1, J.W.. Oznaczenie niezależnego prototypu dla Studium Języków Obcych, bez sugerowania oficjalnej publikacji lub zatwierdzenia uczelni. W przyszłości można dodać krótki przewodnik korzystania; nie dodano osobnego modułu.
 
 ### Stan techniczny
 Bazowy commit main: `f1e68bafb8d1bc11812bf3d1da86b44f2f23472e` (REFINEMENT 0.4). Nowy moduł `app/interface.js` odpowiada wyłącznie za interfejs PL/EN. Zmiany w `app/main.js`, CSS, `index.html`, wersji cache i testach. Wszystkie dane dydaktyczne i oba silniki oceniania zachowano bez zmian. Testy Node: 4800 zestawów i 1800 arkuszy PASS. Chromium in-memory: 6 rozdziałów, 48 ścieżek, 12 sesji mieszanych, fiszki, gramatyka, 18 pełnych arkuszy i szerokość 390 px PASS. Test SHOWCASE: domyślny PL, EN, nawigacja, cztery ikony, widoczny powrót, niezmienione treści i odpowiedzi po zmianie języka w ćwiczeniu i kolokwium PASS. HTTP zablokowany (ERR_BLOCKED_BY_ADMINISTRATOR), trwałość ustawienia po odświeżeniu niezweryfikowana w rzeczywistej przeglądarce; Safari, PWA/offline i akceptacja dydaktyczna otwarte. Kandydat 001.4 v0.5 do atomowego wdrożenia po zabezpieczeniu poprzedniego buildu.
+
+---
+
+## 13. Aktualizacja 15.12.2026 — BUILD 001.5 / FOUNDATION (Project Bible v0.7)
+
+- D-027 — zatwierdzony podpis publiczny, dokładnie: „Inspired by magnificent work of J.W.”, niezależnie od języka interfejsu. Bez imienia i nazwiska w aktualnej aplikacji i publicznych plikach tekstowych; historia wcześniejszych commitów i gałęzi publicznego repozytorium pozostaje dostępna. Nie przepisujemy historii ani nie usuwamy kopii zapasowych bez wyraźnej zgody.
+- D-028 — przewodnik po czterech etapach, instrukcja instalacji na iOS/iPadOS, Androidzie i komputerze, strona O projekcie z misją i historią. Trzy dyskretne odnośniki pod modułami; nie tworzymy dodatkowych głównych kafelków. Imienne autorstwo do uzupełnienia po zgodzie.
+- D-029 — głośnik przy każdym haśle oraz na angielskiej stronie fiszki. Synteza systemowa Web Speech API; tylko dostępny lokalny głos en-GB, bez zewnętrznego API i bez udawania akcentu, jeśli głosu nie ma. Rzeczywista jakość dźwięku zależy od urządzenia.
+- D-030 — pierwszy działający element Centrum treningowego: indywidualna powtórka trudnych słów z ćwiczeń leksykalnych i oddanych kolokwiów (A–C, błędne lub nieudzielone odpowiedzi). Identyfikator jednostki i terminu, liczba błędów, licznik kolejnych poprawnych odpowiedzi zapisywane lokalnie; nie zapisujemy treści odpowiedzi, danych osobowych ani pełnych wyników. Dwie kolejne poprawne odpowiedzi usuwają hasło z listy. Najwyżej 15 najtrudniejszych haseł w sesji PL→EN. Reset wymaga potwierdzenia. Przy niedostępnym localStorage działa w pamięci, z informacją dla studenta. Pełne statystyki MY PROGRESS pozostają w planie BUILD 003. Decyzje techniczne: próg dwóch odpowiedzi, limit 15 i lokalna synteza do oceny właściciela.
+
+### Stan techniczny
+Bazowy commit main: `9d862e0d732c5b8296b51ce96da732439f9592f8`. Zachować działający SHOWCASE. Dane SCRIPT, GRAMMAR, EXAMS oraz oba silniki punktacji niezmienione. Nowy moduł `app/support.js`; integracja ćwiczeń, arkuszy, menu PL/EN, cache i dokumentacji. Testy Node: 4800 zestawów, 1800 arkuszy oraz test support (symulowany localStorage i synteza) PASS. Chromium in-memory: regresja 48 ścieżek, 12 pełnych sesji mieszanych, 18 arkuszy, sześć jednostek, fiszki, gramatyka, 390 px, PL/EN i zachowanie odpowiedzi PASS. Test Foundation: 3 strony pomocy PL/EN, 71 przycisków audio w Unit 1, symulowana wymowa, błąd z ćwiczenia, powtórka i usunięcie po dwóch poprawnych odpowiedziach, 28 haseł leksykalnych po oddaniu pustego kolokwium, symulowany zapis PASS. Faktyczna synteza, Safari, zapis w rzeczywistym origin, HTTP, PWA i offline pozostają niezweryfikowane. Nie deklarujemy formalnego zatwierdzenia dydaktycznego. Aktualizacja przez pojedynczy commit bez force push.
