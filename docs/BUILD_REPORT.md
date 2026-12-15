@@ -103,3 +103,10 @@ Base e23323ecb692245ab199735e2464e61af1b7d53e. Preserve backup before fast-forwa
 - Design lock: CSS, two grading engines, exam UI, support, icons and earlier content unchanged. Updated status and history labels, version and cache. Retained footer credit and J.W. initials.
 - Tests: Node syntax PASS; 6600 generated papers, 4800 baseline practice sets, 2400 expansion sets, support PASS; Chromium in-memory 66 full exams (390px), all 30 expanded/starter units and 16 navigation screens (320/390px), Polish/English footer PASS. Verified all previous entries, previous 45 exam banks and frozen CSS byte-for-byte or structural equality. HTTP, Safari, installed PWA/offline, real-device audio/storage and independent academic validation not tested in this build.
 - Base commit ac60d21f492317a6dc288c24e8d396b3c570d74c. Candidate prepared for atomic deployment after backup; deployment status tracked on GitHub Actions. Next: Semester 5 Fire Science, Semester 7 and grammar expansion.
+
+
+## BUILD 001.11 — PROMETHEUS v0.11 (2026-12-15)
+
+Semester 5 vocabulary expanded by 144 original-context entries, 96 Essential. 216/144 in this semester; 1247/823 overall, 36 units. Three original Combustion & Extinction papers added: 36 context prompts, 3 reading texts (109–116 words), 3 cloze texts, 12 T/F and 12 MC questions; 69 total practice papers. 15 Semester 5 papers remain pending. Content is an independently selected, academically unreviewed supplement to Part 5, not a complete glossary or operational instruction. Existing materials, IDs, design and scoring engines retained.
+
+Tests: 6900 generated papers (all 69 versions), 480 question sets in six Semester 5 units, support test PASS. Targeted in-memory Chromium: all 3 new examination flows at 390px; expansion_dom PASS (30 units, scopes, flashcards, practice, navigation and exam availability). Full expansion Node test timed out; earlier examination UI flows not rerun. Actual HTTP, Safari, PWA/offline, device speech/storage and academic validation remain open. Base commit 960425a4b85fd66727738c062107f3d3b1fe4752.

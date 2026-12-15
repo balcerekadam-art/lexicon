@@ -1,5 +1,5 @@
 # LEXICON | Project Bible
-**v0.12 · 2026-12-15 · INFERNO**
+**v0.13 · 2026-12-15 · PROMETHEUS**
 English for Fire & Safety Professionals
 
 ## 01. Wizja i tożsamość
@@ -420,3 +420,13 @@ Bazowy commit main: `9d862e0d732c5b8296b51ce96da732439f9592f8`. Zachować dział
 - 21 autorskich kolokwiów (A/B/C w siedmiu rozdziałach), 252 kontekstowe pozycje B z angielskimi wskazówkami, 21 cloze, 21 tekstów czytania (118–135 słów), 84 T/F i 84 MC; razem 66 arkuszy. Zachowano wszystkie poprzednie 45 arkuszy. Teksty fikcyjne, nacisk na dokumentację, terminologię, interpretację i odpowiedzialność, bez instruktażu operacyjnego i rekonstrukcji tragedii. 40 punktów, 36 odpowiedzi, pięć sekcji. Wymagana niezależna weryfikacja dydaktyczna i terminologiczna oraz ocena trafności dystraktorów; nie deklarujemy pełnej realizacji sylabusa ani formalnej walidacji egzaminacyjnej.
 - Node: 6600 arkuszy, 4800 zestawów bazowych, 2400 rozszerzenia, support PASS; Chromium in-memory: 66 pełnych przebiegów kolokwiów 390 px, 30 rozszerzonych/startowych jednostek, 16 ekranów nawigacji 320/390 px, podpis PL/EN PASS. Porównanie poprzednich danych i zamrożonego wyglądu PASS. HTTP, Safari/PWA/offline, faktyczna wymowa i zapis na urządzeniu niezweryfikowane w tym buildzie.
 - Bazowy commit ac60d21f492317a6dc288c24e8d396b3c570d74c; wydanie lokalne v0.10 przed chronioną publikacją. Następny etap: semestr 5 (Fire Science), następnie 7 i WORLD OF GRAMMAR.
+
+---
+
+## 19. Aktualizacja 15.12.2026 — BUILD 001.11 / PROMETHEUS (Project Bible v0.13)
+
+- Potwierdzono publikację INFERNO na GitHub Pages; semestr 4 ma 21 arkuszy. D-032 (design lock), D-033 i D-034 obowiązują. Bez zmian CSS, silników, podpisów, nawigacji, syntezy i UI arkuszy.
+- Na podstawie zakresu tematycznego Fire University Part 5, spisu treści oraz Vocabulary Reference sześciu rozdziałów (drukowane s. 5–66) rozszerzono semestr 5 o 144 samodzielnie dobrane hasła (96 Essential), z autorskimi przykładami i uzupełniającą terminologią. Semestr 5: 216 pozycji, 144 Essential; każdy rozdział 36/24. Całość: 1247 pozycji, 823 Essential, 36 jednostek. Wszystkie wcześniejsze 1103 pozycje i ich identyfikatory zachowane. Semestry 2/6 oczekują na skrypt, 7 nadal startowy. Nie reprodukowano pełnych glosariuszy, tekstów, ćwiczeń ani kluczy źródłowych.
+- Combustion & Extinction: 3 autorskie arkusze A/B/C, 36 kontekstowych pozycji B, 3 cloze, 3 teksty czytania (109–116 słów), 12 T/F i 12 MC. Przykłady i teksty edukacyjne, nie instrukcje operacyjne. 40 pkt, 36 odpowiedzi, pięć sekcji, zachowane wcześniejsze 66 wersji. Łącznie 69 arkuszy. Pozostałe 15 arkuszy semestru 5 w opracowaniu; nie deklarujemy pełnej realizacji sylabusa ani walidacji egzaminacyjnej.
+- Node: 6900 arkuszy, 480 zestawów semestru 5, support PASS; pełny test 2400 zestawów rozszerzenia przekroczył limit czasu i nie jest zaliczony w tym wydaniu. Chromium in-memory: 3 nowe pełne arkusze, 30 rozszerzonych/startowych jednostek (oba zakresy, fiszki, ćwiczenia, nawigacja, 51 menu wersji rozszerzenia), podpis PL/EN PASS. Pełnej regresji 66 wcześniejszych arkuszy w Chromium nie powtórzono (silnik sprawdzony dla wszystkich). HTTP/Safari/PWA/offline, realna wymowa i kontrola akademicka pozostają otwarte.
+- Bazowy commit 960425a4b85fd66727738c062107f3d3b1fe4752. Wydanie lokalne v0.11 do chronionej publikacji. Następny etap: 15 brakujących arkuszy semestru 5, następnie semestr 7 i WORLD OF GRAMMAR.

@@ -1,6 +1,6 @@
 {
-  "version": "0.10",
-  "status": "Semesters 3 and 4 expanded draft; semesters 5 and 7 starter banks. Academic review pending.",
+  "version": "0.11",
+  "status": "Semesters 3, 4 and 5 expanded draft; semester 7 starter banks. Academic review pending.",
   "units": [
     {
       "id": "s3-01",
@@ -6139,6 +6139,246 @@
           "essential": false,
           "source": "Part 5, Chapter 1 (thematic reference)",
           "variants": []
+        },
+        {
+          "id": "s5-01-013",
+          "category": "Core terminology",
+          "en": "fire triangle",
+          "pl": "trójkąt spalania",
+          "example": "The fire triangle is the starting point for our chemistry seminar.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-014",
+          "category": "Core terminology",
+          "en": "fuel",
+          "pl": "materiał palny",
+          "example": "The diagram identifies fuel as one element of combustion.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-015",
+          "category": "Core terminology",
+          "en": "atmospheric oxygen",
+          "pl": "tlen atmosferyczny",
+          "example": "The experiment examines the role of atmospheric oxygen.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-016",
+          "category": "Core terminology",
+          "en": "starvation",
+          "pl": "odcięcie dopływu paliwa",
+          "example": "The textbook distinguishes starvation from cooling.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-017",
+          "category": "Core terminology",
+          "en": "fire point",
+          "pl": "temperatura palenia",
+          "example": "The laboratory glossary distinguishes fire point from flash point.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-018",
+          "category": "Core terminology",
+          "en": "ignition temperature",
+          "pl": "temperatura zapalenia",
+          "example": "The table gives the ignition temperature as a separate property.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-019",
+          "category": "Core terminology",
+          "en": "auto-ignition temperature",
+          "pl": "temperatura samozapłonu",
+          "example": "The safety data sheet lists an auto-ignition temperature.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-020",
+          "category": "Core terminology",
+          "en": "exothermic reaction",
+          "pl": "reakcja egzotermiczna",
+          "example": "An exothermic reaction releases energy to its surroundings.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-021",
+          "category": "Core terminology",
+          "en": "free radical",
+          "pl": "wolny rodnik",
+          "example": "The model uses a free radical to illustrate the reaction mechanism.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-022",
+          "category": "Core terminology",
+          "en": "self-sustaining reaction",
+          "pl": "reakcja samopodtrzymująca się",
+          "example": "The lecture explains the term self-sustaining reaction.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-023",
+          "category": "Core terminology",
+          "en": "specific heat capacity",
+          "pl": "ciepło właściwe",
+          "example": "The comparison includes the specific heat capacity of several materials.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-024",
+          "category": "Core terminology",
+          "en": "latent heat of vaporisation",
+          "pl": "ciepło parowania",
+          "example": "The graph illustrates latent heat of vaporisation.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-025",
+          "category": "Core terminology",
+          "en": "fixed extinguishing system",
+          "pl": "stałe urządzenie gaśnicze",
+          "example": "The building specification lists a fixed extinguishing system.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-026",
+          "category": "Core terminology",
+          "en": "portable extinguisher",
+          "pl": "gaśnica przenośna",
+          "example": "The inventory includes a portable extinguisher in each laboratory.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-027",
+          "category": "Core terminology",
+          "en": "chemical inhibition",
+          "pl": "chemiczne hamowanie reakcji",
+          "example": "The report distinguishes chemical inhibition from physical cooling.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-028",
+          "category": "Core terminology",
+          "en": "heat transfer",
+          "pl": "przenoszenie ciepła",
+          "example": "The animation illustrates heat transfer between two objects.",
+          "essential": true,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-029",
+          "category": "Extended terminology",
+          "en": "firebreak",
+          "pl": "pas przeciwpożarowy",
+          "example": "The map identifies a firebreak between the woodland areas.",
+          "essential": false,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-030",
+          "category": "Extended terminology",
+          "en": "fog nozzle",
+          "pl": "prądownica mgłowa",
+          "example": "The catalogue contains a photograph of a fog nozzle.",
+          "essential": false,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-031",
+          "category": "Extended terminology",
+          "en": "clean agent",
+          "pl": "czysty środek gaśniczy",
+          "example": "The specification identifies a clean agent in the protected room.",
+          "essential": false,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-032",
+          "category": "Extended terminology",
+          "en": "water stream",
+          "pl": "strumień wody",
+          "example": "The photograph shows a water stream during a training demonstration.",
+          "essential": false,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-033",
+          "category": "Extended terminology",
+          "en": "heat source",
+          "pl": "źródło ciepła",
+          "example": "The drawing labels each heat source separately.",
+          "essential": false,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-034",
+          "category": "Extended terminology",
+          "en": "reaction rate",
+          "pl": "szybkość reakcji",
+          "example": "The graph compares the reaction rate in two laboratory trials.",
+          "essential": false,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-035",
+          "category": "Extended terminology",
+          "en": "heat absorption",
+          "pl": "pochłanianie ciepła",
+          "example": "The worksheet explains heat absorption as an energy transfer process.",
+          "essential": false,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-01-036",
+          "category": "Extended terminology",
+          "en": "combustion products",
+          "pl": "produkty spalania",
+          "example": "The report lists the measured combustion products.",
+          "essential": false,
+          "source": "Part 5, Chapter 1 (thematic reference; original example)",
+          "variants": []
         }
       ]
     },
@@ -6269,6 +6509,246 @@
           "example": "The training presentation discusses fires involving cooking oil.",
           "essential": false,
           "source": "Part 5, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-013",
+          "category": "Core terminology",
+          "en": "Class A fire",
+          "pl": "pożar grupy A",
+          "example": "The European classification exercise identifies a Class A fire.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-014",
+          "category": "Core terminology",
+          "en": "Class B fire",
+          "pl": "pożar grupy B",
+          "example": "The worksheet labels a Class B fire in the European system.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-015",
+          "category": "Core terminology",
+          "en": "Class C fire",
+          "pl": "pożar grupy C",
+          "example": "The student specifies the European system when describing a Class C fire.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-016",
+          "category": "Core terminology",
+          "en": "Class D fire",
+          "pl": "pożar grupy D",
+          "example": "The classification table lists a Class D fire under combustible metals.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-017",
+          "category": "Core terminology",
+          "en": "Class F fire",
+          "pl": "pożar grupy F",
+          "example": "The European reference table includes a Class F fire involving cooking fats.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-018",
+          "category": "Core terminology",
+          "en": "Class K fire",
+          "pl": "pożar klasy K w systemie amerykańskim",
+          "example": "The US reference describes a Class K fire.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-019",
+          "category": "Core terminology",
+          "en": "Class E fire",
+          "pl": "pożar klasy E w systemie australijskim",
+          "example": "The Australian example uses the term Class E fire.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-020",
+          "category": "Core terminology",
+          "en": "classification of fires",
+          "pl": "klasyfikacja pożarów",
+          "example": "The lecturer compares the classification of fires in different countries.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-021",
+          "category": "Core terminology",
+          "en": "energised equipment",
+          "pl": "urządzenia pod napięciem",
+          "example": "The risk register identifies energised equipment.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-022",
+          "category": "Core terminology",
+          "en": "conductive agent",
+          "pl": "środek przewodzący prąd",
+          "example": "The vocabulary task asks students to identify a conductive agent.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-023",
+          "category": "Core terminology",
+          "en": "ignition source",
+          "pl": "źródło zapłonu",
+          "example": "The report lists a possible ignition source without confirming the cause.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-024",
+          "category": "Core terminology",
+          "en": "combustible materials",
+          "pl": "materiały palne",
+          "example": "The audit records combustible materials in the storage area.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-025",
+          "category": "Core terminology",
+          "en": "flammability",
+          "pl": "palność",
+          "example": "The data sheet contains information about flammability.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-026",
+          "category": "Core terminology",
+          "en": "Class D dry powder",
+          "pl": "proszek gaśniczy do metali grupy D",
+          "example": "The equipment catalogue identifies Class D dry powder as a distinct product.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-027",
+          "category": "Core terminology",
+          "en": "wet-chemical extinguisher",
+          "pl": "gaśnica gastronomiczna",
+          "example": "The specification lists a wet-chemical extinguisher in the kitchen.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-028",
+          "category": "Core terminology",
+          "en": "non-conductive",
+          "pl": "nieprzewodzący prądu",
+          "example": "The worksheet asks what non-conductive means.",
+          "essential": true,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-029",
+          "category": "Extended terminology",
+          "en": "corrosive",
+          "pl": "żrący",
+          "example": "The label describes the substance as corrosive.",
+          "essential": false,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-030",
+          "category": "Extended terminology",
+          "en": "halogenated agent",
+          "pl": "halogenowy środek gaśniczy",
+          "example": "The archive contains an older reference to a halogenated agent.",
+          "essential": false,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-031",
+          "category": "Extended terminology",
+          "en": "ozone-depleting substance",
+          "pl": "substancja zubożająca warstwę ozonową",
+          "example": "The environmental module defines an ozone-depleting substance.",
+          "essential": false,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-032",
+          "category": "Extended terminology",
+          "en": "metal shavings",
+          "pl": "wióry metalowe",
+          "example": "The industrial report records metal shavings in the workshop.",
+          "essential": false,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-033",
+          "category": "Extended terminology",
+          "en": "metal-processing workshop",
+          "pl": "zakład obróbki metali",
+          "example": "The survey includes a metal-processing workshop.",
+          "essential": false,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-034",
+          "category": "Extended terminology",
+          "en": "petrol station",
+          "pl": "stacja paliw",
+          "example": "The local map identifies a petrol station.",
+          "essential": false,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-035",
+          "category": "Extended terminology",
+          "en": "industrial plant",
+          "pl": "zakład przemysłowy",
+          "example": "The visit report describes an industrial plant.",
+          "essential": false,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-02-036",
+          "category": "Extended terminology",
+          "en": "solid stream",
+          "pl": "prąd zwarty",
+          "example": "The terminology worksheet contrasts a solid stream with a spray pattern.",
+          "essential": false,
+          "source": "Part 5, Chapter 2 (thematic reference; original example)",
           "variants": []
         }
       ]
@@ -6401,6 +6881,246 @@
           "essential": false,
           "source": "Part 5, Chapter 3 (thematic reference)",
           "variants": []
+        },
+        {
+          "id": "s5-03-013",
+          "category": "Core terminology",
+          "en": "growth phase",
+          "pl": "faza wzrostu pożaru",
+          "example": "The graph labels the growth phase after the initial stage.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-014",
+          "category": "Core terminology",
+          "en": "fire behaviour",
+          "pl": "zachowanie się pożaru",
+          "example": "The seminar compares descriptions of fire behaviour.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-015",
+          "category": "Core terminology",
+          "en": "pyrolysis gases",
+          "pl": "gazy pirolityczne",
+          "example": "The laboratory report refers to pyrolysis gases.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-016",
+          "category": "Core terminology",
+          "en": "ceiling level",
+          "pl": "poziom sufitu",
+          "example": "The diagram labels the ceiling level.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-017",
+          "category": "Core terminology",
+          "en": "compartment fire",
+          "pl": "pożar w pomieszczeniu",
+          "example": "The lecture discusses a compartment fire as a scientific model.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-018",
+          "category": "Core terminology",
+          "en": "BLEVE",
+          "pl": "wybuch rozszerzających się par wrzącej cieczy",
+          "example": "The glossary explains the abbreviation BLEVE.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-019",
+          "category": "Core terminology",
+          "en": "deflagration",
+          "pl": "deflagracja",
+          "example": "The science module distinguishes deflagration from detonation.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-020",
+          "category": "Core terminology",
+          "en": "pressure vessel",
+          "pl": "zbiornik ciśnieniowy",
+          "example": "The equipment description identifies a pressure vessel.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-021",
+          "category": "Core terminology",
+          "en": "fireball",
+          "pl": "kula ognia",
+          "example": "The incident summary uses the term fireball.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-022",
+          "category": "Core terminology",
+          "en": "thermal radiation",
+          "pl": "promieniowanie cieplne",
+          "example": "The experiment measures thermal radiation from a heated surface.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-023",
+          "category": "Core terminology",
+          "en": "heat flux",
+          "pl": "gęstość strumienia ciepła",
+          "example": "The graph shows heat flux on the vertical axis.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-024",
+          "category": "Core terminology",
+          "en": "oxygen depletion",
+          "pl": "spadek zawartości tlenu",
+          "example": "The laboratory record documents oxygen depletion.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-025",
+          "category": "Core terminology",
+          "en": "ignition delay",
+          "pl": "opóźnienie zapłonu",
+          "example": "The report includes a measurement of ignition delay.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-026",
+          "category": "Core terminology",
+          "en": "fire development",
+          "pl": "rozwój pożaru",
+          "example": "The model represents fire development over time.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-027",
+          "category": "Core terminology",
+          "en": "combustible gases",
+          "pl": "gazy palne",
+          "example": "The glossary explains the term combustible gases.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-028",
+          "category": "Core terminology",
+          "en": "backdraft indicator",
+          "pl": "oznaka wstecznego ciągu płomieni",
+          "example": "The case study asks students to identify the meaning of backdraft indicator.",
+          "essential": true,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-029",
+          "category": "Extended terminology",
+          "en": "flashover trainer",
+          "pl": "symulator rozgorzenia",
+          "example": "The training centre maintains a flashover trainer.",
+          "essential": false,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-030",
+          "category": "Extended terminology",
+          "en": "overhaul",
+          "pl": "dogaszanie i przeszukiwanie pogorzeliska",
+          "example": "The incident log records overhaul as a separate activity.",
+          "essential": false,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-031",
+          "category": "Extended terminology",
+          "en": "thermal expansion",
+          "pl": "rozszerzalność cieplna",
+          "example": "The science demonstration illustrates thermal expansion.",
+          "essential": false,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-032",
+          "category": "Extended terminology",
+          "en": "convection",
+          "pl": "konwekcja",
+          "example": "The diagram illustrates convection in a heated fluid.",
+          "essential": false,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-033",
+          "category": "Extended terminology",
+          "en": "conduction",
+          "pl": "przewodzenie ciepła",
+          "example": "The lesson explains conduction through a solid material.",
+          "essential": false,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-034",
+          "category": "Extended terminology",
+          "en": "heat detector",
+          "pl": "czujka ciepła",
+          "example": "The inspection sheet lists a heat detector.",
+          "essential": false,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-035",
+          "category": "Extended terminology",
+          "en": "fire plume",
+          "pl": "pióropusz pożaru",
+          "example": "The diagram labels the fire plume above the source.",
+          "essential": false,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-03-036",
+          "category": "Extended terminology",
+          "en": "temperature profile",
+          "pl": "profil temperatury",
+          "example": "The research poster presents a temperature profile.",
+          "essential": false,
+          "source": "Part 5, Chapter 3 (thematic reference; original example)",
+          "variants": []
         }
       ]
     },
@@ -6531,6 +7251,246 @@
           "example": "The report describes the changing compartment conditions.",
           "essential": false,
           "source": "Part 5, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-013",
+          "category": "Core terminology",
+          "en": "smoke reading",
+          "pl": "odczytywanie dymu",
+          "example": "The lecture defines smoke reading as a subject of study.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-014",
+          "category": "Core terminology",
+          "en": "size-up",
+          "pl": "rozpoznanie wstępne",
+          "example": "The report separates size-up from subsequent incident records.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-015",
+          "category": "Core terminology",
+          "en": "bidirectional flow",
+          "pl": "przepływ dwukierunkowy",
+          "example": "The diagram illustrates bidirectional flow through an opening.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-016",
+          "category": "Core terminology",
+          "en": "intake",
+          "pl": "otwór wlotowy",
+          "example": "The ventilation drawing identifies the intake.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-017",
+          "category": "Core terminology",
+          "en": "exhaust",
+          "pl": "otwór wylotowy",
+          "example": "The same drawing labels the exhaust separately.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-018",
+          "category": "Core terminology",
+          "en": "upper layer",
+          "pl": "górna warstwa gorących gazów",
+          "example": "The diagram identifies the upper layer of gases.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-019",
+          "category": "Core terminology",
+          "en": "anti-ventilation",
+          "pl": "ograniczanie dopływu powietrza",
+          "example": "The vocabulary exercise defines anti-ventilation.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-020",
+          "category": "Core terminology",
+          "en": "tactical ventilation",
+          "pl": "wentylacja taktyczna",
+          "example": "The course outline includes tactical ventilation as a topic.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-021",
+          "category": "Core terminology",
+          "en": "self-venting",
+          "pl": "samoczynne odwentylowanie",
+          "example": "The incident report records self-venting as an observation.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-022",
+          "category": "Core terminology",
+          "en": "ventilation-limited fire",
+          "pl": "pożar ograniczony wentylacją",
+          "example": "The lecturer compares a ventilation-limited fire with other fire conditions.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-023",
+          "category": "Core terminology",
+          "en": "coordinated attack",
+          "pl": "natarcie skoordynowane",
+          "example": "The training debrief discusses the term coordinated attack.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-024",
+          "category": "Core terminology",
+          "en": "defensive attack",
+          "pl": "działania obronne",
+          "example": "The report distinguishes defensive attack from other categories.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-025",
+          "category": "Core terminology",
+          "en": "offensive attack",
+          "pl": "natarcie ofensywne",
+          "example": "The terminology list includes offensive attack.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-026",
+          "category": "Core terminology",
+          "en": "transitional attack",
+          "pl": "natarcie pośrednie",
+          "example": "The vocabulary seminar defines transitional attack.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-027",
+          "category": "Core terminology",
+          "en": "heat release rate",
+          "pl": "tempo wydzielania ciepła",
+          "example": "The graph displays heat release rate.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-028",
+          "category": "Core terminology",
+          "en": "pressure difference",
+          "pl": "różnica ciśnień",
+          "example": "The model demonstrates a pressure difference between two regions.",
+          "essential": true,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-029",
+          "category": "Extended terminology",
+          "en": "straight stream",
+          "pl": "prąd zwarty",
+          "example": "The equipment diagram labels a straight stream.",
+          "essential": false,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-030",
+          "category": "Extended terminology",
+          "en": "opening",
+          "pl": "otwór",
+          "example": "The plan identifies each opening in the compartment.",
+          "essential": false,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-031",
+          "category": "Extended terminology",
+          "en": "visibility",
+          "pl": "widoczność",
+          "example": "The report records visibility as a separate observation.",
+          "essential": false,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-032",
+          "category": "Extended terminology",
+          "en": "smoke density",
+          "pl": "gęstość dymu",
+          "example": "The laboratory report compares smoke density in two samples.",
+          "essential": false,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-033",
+          "category": "Extended terminology",
+          "en": "smoke velocity",
+          "pl": "prędkość przepływu dymu",
+          "example": "The simulation displays smoke velocity.",
+          "essential": false,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-034",
+          "category": "Extended terminology",
+          "en": "fire compartment",
+          "pl": "strefa pożarowa",
+          "example": "The building plan identifies the fire compartment.",
+          "essential": false,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-035",
+          "category": "Extended terminology",
+          "en": "water application",
+          "pl": "podawanie wody",
+          "example": "The debrief records water application as a separate topic.",
+          "essential": false,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-04-036",
+          "category": "Extended terminology",
+          "en": "incident debrief",
+          "pl": "omówienie zdarzenia",
+          "example": "The team produced a written incident debrief.",
+          "essential": false,
+          "source": "Part 5, Chapter 4 (thematic reference; original example)",
           "variants": []
         }
       ]
@@ -6663,6 +7623,246 @@
           "essential": false,
           "source": "Part 5, Chapter 5 (thematic reference)",
           "variants": []
+        },
+        {
+          "id": "s5-05-013",
+          "category": "Core terminology",
+          "en": "foam solution",
+          "pl": "wodny roztwór środka pianotwórczego",
+          "example": "The product sheet distinguishes foam solution from concentrate.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-014",
+          "category": "Core terminology",
+          "en": "proportioning",
+          "pl": "dozowanie środka pianotwórczego",
+          "example": "The equipment manual contains a section on proportioning.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-015",
+          "category": "Core terminology",
+          "en": "fluorine-free foam",
+          "pl": "piana bezfluorowa",
+          "example": "The procurement report compares fluorine-free foam with other products.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-016",
+          "category": "Core terminology",
+          "en": "aqueous film-forming foam",
+          "pl": "wodna piana filmotwórcza",
+          "example": "The archive defines aqueous film-forming foam and its abbreviation AFFF.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-017",
+          "category": "Core terminology",
+          "en": "compressed air foam system",
+          "pl": "system pianowy sprężonego powietrza",
+          "example": "The catalogue lists a compressed air foam system.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-018",
+          "category": "Core terminology",
+          "en": "Class A foam",
+          "pl": "piana do pożarów grupy A",
+          "example": "The product table lists Class A foam.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-019",
+          "category": "Core terminology",
+          "en": "high-expansion foam",
+          "pl": "piana lekka",
+          "example": "The terminology chart contrasts high-expansion foam with low-expansion foam.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-020",
+          "category": "Core terminology",
+          "en": "low-expansion foam",
+          "pl": "piana ciężka",
+          "example": "The specification uses the term low-expansion foam.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-021",
+          "category": "Core terminology",
+          "en": "polar solvent",
+          "pl": "rozpuszczalnik polarny",
+          "example": "The chemistry worksheet defines a polar solvent.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-022",
+          "category": "Core terminology",
+          "en": "surface tension",
+          "pl": "napięcie powierzchniowe",
+          "example": "The experiment illustrates surface tension in liquids.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-023",
+          "category": "Core terminology",
+          "en": "surfactant",
+          "pl": "środek powierzchniowo czynny",
+          "example": "The product description identifies a surfactant.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-024",
+          "category": "Core terminology",
+          "en": "wetting agent",
+          "pl": "środek zwilżający",
+          "example": "The glossary defines wetting agent.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-025",
+          "category": "Core terminology",
+          "en": "oxygen displacement",
+          "pl": "wypieranie tlenu",
+          "example": "The theoretical module explains oxygen displacement.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-026",
+          "category": "Core terminology",
+          "en": "asphyxiation hazard",
+          "pl": "zagrożenie uduszeniem",
+          "example": "The safety label identifies an asphyxiation hazard.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-027",
+          "category": "Core terminology",
+          "en": "deep-seated fire",
+          "pl": "pożar w głębi materiału",
+          "example": "The report describes a deep-seated fire without specifying a procedure.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-028",
+          "category": "Core terminology",
+          "en": "run-off",
+          "pl": "spływ wody gaśniczej",
+          "example": "The environmental assessment discusses run-off.",
+          "essential": true,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-029",
+          "category": "Extended terminology",
+          "en": "caking",
+          "pl": "zbrylanie",
+          "example": "The inspection record describes caking in a powder sample.",
+          "essential": false,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-030",
+          "category": "Extended terminology",
+          "en": "crust formation",
+          "pl": "tworzenie skorupy",
+          "example": "The science report describes crust formation.",
+          "essential": false,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-031",
+          "category": "Extended terminology",
+          "en": "protein foam",
+          "pl": "piana proteinowa",
+          "example": "The historical catalogue lists protein foam.",
+          "essential": false,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-032",
+          "category": "Extended terminology",
+          "en": "PFAS",
+          "pl": "substancje per- i polifluoroalkilowe",
+          "example": "The environmental review includes a section on PFAS.",
+          "essential": false,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-033",
+          "category": "Extended terminology",
+          "en": "vapour suppression",
+          "pl": "ograniczanie emisji par",
+          "example": "The specification discusses vapour suppression as a property.",
+          "essential": false,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-034",
+          "category": "Extended terminology",
+          "en": "local application",
+          "pl": "gaszenie miejscowe",
+          "example": "The terminology chart defines local application.",
+          "essential": false,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-035",
+          "category": "Extended terminology",
+          "en": "total flooding",
+          "pl": "gaszenie przez całkowite wypełnienie przestrzeni",
+          "example": "The system description uses the term total flooding.",
+          "essential": false,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-05-036",
+          "category": "Extended terminology",
+          "en": "water curtain",
+          "pl": "kurtyna wodna",
+          "example": "The installation drawing identifies a water curtain.",
+          "essential": false,
+          "source": "Part 5, Chapter 5 (thematic reference; original example)",
+          "variants": []
         }
       ]
     },
@@ -6793,6 +7993,246 @@
           "example": "The facility includes a gas detection system.",
           "essential": false,
           "source": "Part 5, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-013",
+          "category": "Core terminology",
+          "en": "battery pack",
+          "pl": "pakiet akumulatorowy",
+          "example": "The vehicle specification identifies the battery pack.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-014",
+          "category": "Core terminology",
+          "en": "lithium-ion cell",
+          "pl": "ogniwo litowo-jonowe",
+          "example": "The diagram shows a lithium-ion cell.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-015",
+          "category": "Core terminology",
+          "en": "battery module",
+          "pl": "moduł akumulatorowy",
+          "example": "The illustration labels a battery module separately.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-016",
+          "category": "Core terminology",
+          "en": "state of charge",
+          "pl": "stan naładowania",
+          "example": "The display records the state of charge.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-017",
+          "category": "Core terminology",
+          "en": "stranded energy",
+          "pl": "energia uwięziona w ogniwach",
+          "example": "The safety bulletin defines stranded energy.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-018",
+          "category": "Core terminology",
+          "en": "off-gassing",
+          "pl": "wydzielanie gazów z ogniwa",
+          "example": "The technical report records off-gassing as an observation.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-019",
+          "category": "Core terminology",
+          "en": "photovoltaic array",
+          "pl": "zespół paneli fotowoltaicznych",
+          "example": "The roof drawing shows a photovoltaic array.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-020",
+          "category": "Core terminology",
+          "en": "inverter",
+          "pl": "falownik",
+          "example": "The electrical plan identifies an inverter.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-021",
+          "category": "Core terminology",
+          "en": "string voltage",
+          "pl": "napięcie łańcucha paneli",
+          "example": "The specification lists string voltage separately.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-022",
+          "category": "Core terminology",
+          "en": "DC arc",
+          "pl": "łuk prądu stałego",
+          "example": "The electrical safety course explains a DC arc.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-023",
+          "category": "Core terminology",
+          "en": "cryogenic",
+          "pl": "kriogeniczny",
+          "example": "The label describes the storage conditions as cryogenic.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-024",
+          "category": "Core terminology",
+          "en": "flammability range",
+          "pl": "zakres palności",
+          "example": "The data sheet lists the flammability range.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-025",
+          "category": "Core terminology",
+          "en": "ignition energy",
+          "pl": "energia zapłonu",
+          "example": "The chemistry comparison includes ignition energy.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-026",
+          "category": "Core terminology",
+          "en": "ignition source",
+          "pl": "źródło zapłonu",
+          "example": "The report records an unidentified ignition source.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-027",
+          "category": "Core terminology",
+          "en": "vapour cloud",
+          "pl": "obłok par",
+          "example": "The exercise report describes a vapour cloud.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-028",
+          "category": "Core terminology",
+          "en": "emergency response guide",
+          "pl": "instrukcja postępowania ratowniczego",
+          "example": "The vehicle documents include an emergency response guide.",
+          "essential": true,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-029",
+          "category": "Extended terminology",
+          "en": "safety bulletin",
+          "pl": "biuletyn bezpieczeństwa",
+          "example": "The department issued a safety bulletin.",
+          "essential": false,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-030",
+          "category": "Extended terminology",
+          "en": "buoyant",
+          "pl": "unoszący się wskutek wyporu",
+          "example": "The science demonstration illustrates the term buoyant.",
+          "essential": false,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-031",
+          "category": "Extended terminology",
+          "en": "jet flame",
+          "pl": "płomień strumieniowy",
+          "example": "The glossary defines a jet flame.",
+          "essential": false,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-032",
+          "category": "Extended terminology",
+          "en": "pressure relief device",
+          "pl": "urządzenie upustowe ciśnienia",
+          "example": "The technical drawing identifies a pressure relief device.",
+          "essential": false,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-033",
+          "category": "Extended terminology",
+          "en": "deflagration venting",
+          "pl": "odciążanie wybuchowe przy deflagracji",
+          "example": "The technical specification refers to deflagration venting.",
+          "essential": false,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-034",
+          "category": "Extended terminology",
+          "en": "immersion",
+          "pl": "zanurzenie",
+          "example": "The case study records immersion as a topic for discussion.",
+          "essential": false,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-035",
+          "category": "Extended terminology",
+          "en": "incident commander",
+          "pl": "dowódca akcji ratowniczej",
+          "example": "The report identifies the incident commander.",
+          "essential": false,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s5-06-036",
+          "category": "Extended terminology",
+          "en": "gas leak",
+          "pl": "wyciek gazu",
+          "example": "The maintenance report describes a suspected gas leak.",
+          "essential": false,
+          "source": "Part 5, Chapter 6 (thematic reference; original example)",
           "variants": []
         }
       ]

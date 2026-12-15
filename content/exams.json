@@ -7666,6 +7666,369 @@
           "prompt": "The report contains a ___ on record keeping (proposed action based on a review)."
         }
       ]
+    },
+    "s5-01": {
+      "gaps": [
+        {
+          "termId": "s5-01-001",
+          "prompt": "The experiment illustrates the chemistry of ___. (Meaning: chemical process of burning.)"
+        },
+        {
+          "termId": "s5-01-002",
+          "prompt": "The lecture compares ___ with other reactions. (Meaning: chemical oxidation process.)"
+        },
+        {
+          "termId": "s5-01-003",
+          "prompt": "The laboratory report records the point of ___. (Meaning: event in which burning begins.)"
+        },
+        {
+          "termId": "s5-01-004",
+          "prompt": "The safety data sheet lists the ___. (Meaning: lowest temperature at which vapour can ignite under specified test conditions.)"
+        },
+        {
+          "termId": "s5-01-005",
+          "prompt": "The label identifies the chemical as an ___. (Meaning: substance that promotes oxidation.)"
+        },
+        {
+          "termId": "s5-01-006",
+          "prompt": "The diagram of the ___ includes four elements. (Meaning: four-element model of fire.)"
+        },
+        {
+          "termId": "s5-01-007",
+          "prompt": "The lesson introduces ___ as a method of extinction. (Meaning: extinction concept involving restriction of oxygen.)"
+        },
+        {
+          "termId": "s5-01-008",
+          "prompt": "The presentation discusses ___ as a principle of extinction. (Meaning: removal of thermal energy.)"
+        },
+        {
+          "termId": "s5-01-009",
+          "prompt": "Combustion is an ___ process. (Meaning: describing a process that releases heat.)"
+        },
+        {
+          "termId": "s5-01-010",
+          "prompt": "The diagram illustrates a chemical ___. (Meaning: series of reactions sustained by reaction products.)"
+        },
+        {
+          "termId": "s5-01-011",
+          "prompt": "The lecturer explained the meaning of ___. (Meaning: ignition without an external ignition source.)"
+        },
+        {
+          "termId": "s5-01-012",
+          "prompt": "The chemistry lesson introduces ___ of the reaction. (Meaning: interruption of a reaction.)"
+        },
+        {
+          "termId": "s5-01-013",
+          "prompt": "The ___ is the starting point for our chemistry seminar. (Meaning: three-element model of fire.)"
+        },
+        {
+          "termId": "s5-01-014",
+          "prompt": "The diagram identifies ___ as one element of combustion. (Meaning: material available to burn.)"
+        },
+        {
+          "termId": "s5-01-015",
+          "prompt": "The experiment examines the role of ___. (Meaning: oxygen present in ambient air.)"
+        },
+        {
+          "termId": "s5-01-016",
+          "prompt": "The textbook distinguishes ___ from cooling. (Meaning: extinction concept involving removal of fuel.)"
+        },
+        {
+          "termId": "s5-01-017",
+          "prompt": "The laboratory glossary distinguishes ___ from flash point. (Meaning: temperature at which burning is sustained in a specified test.)"
+        },
+        {
+          "termId": "s5-01-018",
+          "prompt": "The table gives the ___ as a separate property. (Meaning: temperature associated with ignition.)"
+        },
+        {
+          "termId": "s5-01-019",
+          "prompt": "The safety data sheet lists an ___. (Meaning: temperature at which ignition occurs without an external ignition source.)"
+        },
+        {
+          "termId": "s5-01-020",
+          "prompt": "An ___ releases energy to its surroundings. (Meaning: reaction that releases heat.)"
+        },
+        {
+          "termId": "s5-01-021",
+          "prompt": "The model uses a ___ to illustrate the reaction mechanism. (Meaning: reactive species with an unpaired electron.)"
+        },
+        {
+          "termId": "s5-01-022",
+          "prompt": "The lecture explains the term ___. (Meaning: reaction that continues through its own mechanism.)"
+        },
+        {
+          "termId": "s5-01-023",
+          "prompt": "The comparison includes the ___ of several materials. (Meaning: thermal energy required per unit mass per degree of temperature change.)"
+        },
+        {
+          "termId": "s5-01-024",
+          "prompt": "The graph illustrates ___. (Meaning: energy associated with changing a liquid into vapour without a temperature change.)"
+        },
+        {
+          "termId": "s5-01-025",
+          "prompt": "The building specification lists a ___. (Meaning: permanently installed fire-extinction equipment.)"
+        },
+        {
+          "termId": "s5-01-026",
+          "prompt": "The inventory includes a ___ in each laboratory. (Meaning: movable hand-operated fire extinguisher.)"
+        },
+        {
+          "termId": "s5-01-027",
+          "prompt": "The report distinguishes ___ from physical cooling. (Meaning: interruption of combustion chemistry.)"
+        },
+        {
+          "termId": "s5-01-028",
+          "prompt": "The animation illustrates ___ between two objects. (Meaning: movement of thermal energy between regions or objects.)"
+        },
+        {
+          "termId": "s5-01-029",
+          "prompt": "The map identifies a ___ between the woodland areas. (Meaning: gap in combustible vegetation intended to impede fire spread.)"
+        },
+        {
+          "termId": "s5-01-030",
+          "prompt": "The catalogue contains a photograph of a ___. (Meaning: nozzle associated with a fine spray.)"
+        },
+        {
+          "termId": "s5-01-031",
+          "prompt": "The specification identifies a ___ in the protected room. (Meaning: extinguishing agent intended to leave little or no residue.)"
+        },
+        {
+          "termId": "s5-01-032",
+          "prompt": "The photograph shows a ___ during a training demonstration. (Meaning: flow of water.)"
+        },
+        {
+          "termId": "s5-01-033",
+          "prompt": "The drawing labels each ___ separately. (Meaning: object or process that supplies thermal energy.)"
+        },
+        {
+          "termId": "s5-01-034",
+          "prompt": "The graph compares the ___ in two laboratory trials. (Meaning: speed of a chemical reaction.)"
+        },
+        {
+          "termId": "s5-01-035",
+          "prompt": "The worksheet explains ___ as an energy transfer process. (Meaning: uptake of thermal energy.)"
+        },
+        {
+          "termId": "s5-01-036",
+          "prompt": "The report lists the measured ___. (Meaning: substances formed during burning.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "A scientific glossary review",
+          "cloze": "A first-year science poster compares the [[s5-01-013]] (three-element model) with the [[s5-01-006]] (four-element model). The second model includes the [[s5-01-010]] (series of linked reactions). The poster identifies [[s5-01-014]] (material that burns), [[s5-01-015]] (oxygen in ambient air) and a [[s5-01-033]] (supplier of thermal energy) as relevant concepts. The final section defines [[s5-01-001]] (the process of burning) and lists [[s5-01-036]] (substances formed during burning) as a separate category.",
+          "readingTitle": "A scientific glossary review",
+          "reading": "A group of cadets prepared a poster for a fire science exhibition. Their first draft used the same heading for flash point and fire point, although the two terms refer to different test properties. The tutor asked the group to consult the laboratory glossary and explain the distinction in their own words. One student also noticed that the original diagram showed only three components, while the caption called it the fire tetrahedron. The group replaced the diagram and added a short note about the chain reaction. A second team checked the English terminology before the poster was printed. The tutor emphasised that the exhibition was a vocabulary and science activity, not a practical guide to firefighting.",
+          "tf": [
+            {
+              "prompt": "The first draft treated flash point and fire point as one heading.",
+              "answer": "True",
+              "feedback": "The passage explicitly describes the original shared heading."
+            },
+            {
+              "prompt": "The original diagram already matched its caption.",
+              "answer": "False",
+              "feedback": "It showed three components, although the caption named the tetrahedron."
+            },
+            {
+              "prompt": "The second team checked the English terminology.",
+              "answer": "True",
+              "feedback": "The team reviewed the language before printing."
+            },
+            {
+              "prompt": "The tutor described the poster as an operational guide.",
+              "answer": "False",
+              "feedback": "The activity concerned vocabulary and science."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why did the tutor ask for a glossary check?",
+              "answer": "To distinguish two different test properties",
+              "options": [
+                "To distinguish two different test properties",
+                "To calculate a new test value",
+                "To decide which laboratory to close"
+              ],
+              "feedback": "The terms had been grouped together incorrectly."
+            },
+            {
+              "prompt": "What did the group replace?",
+              "answer": "A diagram with the wrong number of components",
+              "options": [
+                "A diagram with the wrong number of components",
+                "A laboratory instrument",
+                "The exhibition programme"
+              ],
+              "feedback": "The diagram did not match its caption."
+            },
+            {
+              "prompt": "What was added to the revised diagram?",
+              "answer": "A note about the chain reaction",
+              "options": [
+                "A note about the chain reaction",
+                "A list of staff names",
+                "An equipment inspection schedule"
+              ],
+              "feedback": "The text explicitly describes the note."
+            },
+            {
+              "prompt": "What was the main purpose of the activity?",
+              "answer": "Scientific understanding and precise language",
+              "options": [
+                "Scientific understanding and precise language",
+                "Certification of operational procedures",
+                "Selection of a fire engine"
+              ],
+              "feedback": "The tutor identified vocabulary and science as the aims."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Reading a laboratory report",
+          "cloze": "A laboratory glossary lists [[s5-01-004]] (a property relating to vapour ignition), [[s5-01-017]] (a test property relating to sustained burning) and [[s5-01-019]] (temperature of ignition without an external ignition source). These are not interchangeable. The energy section introduces [[s5-01-023]] (energy per unit mass per degree), [[s5-01-024]] (energy involved in vaporisation), [[s5-01-028]] (movement of thermal energy) and [[s5-01-035]] (uptake of heat). A separate graph shows the [[s5-01-034]] (speed of a chemical reaction).",
+          "readingTitle": "Reading a laboratory report",
+          "reading": "Two students were asked to write a summary of a published laboratory report. They had access to the report, its figures and a short list of definitions, but they had not participated in the experiment. The first student described every value in the temperature table as an ignition temperature. The second pointed out that several rows referred to other physical properties. They corrected the headings and then added a sentence explaining that the test conditions mattered. Their supervisor praised the distinction between recorded observations and interpretation, but requested a clearer reference to the original table. The final summary therefore included the table number and did not claim that its results applied to every material.",
+          "tf": [
+            {
+              "prompt": "The students conducted the experiment themselves.",
+              "answer": "False",
+              "feedback": "They had not participated in the experiment."
+            },
+            {
+              "prompt": "The first summary used one label for several different properties.",
+              "answer": "True",
+              "feedback": "The first student labelled every value as an ignition temperature."
+            },
+            {
+              "prompt": "The supervisor asked for a clearer reference.",
+              "answer": "True",
+              "feedback": "A clearer reference to the table was requested."
+            },
+            {
+              "prompt": "The final summary claimed universal applicability.",
+              "answer": "False",
+              "feedback": "It explicitly avoided this claim."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What information did the students have?",
+              "answer": "A published report, figures and definitions",
+              "options": [
+                "A published report, figures and definitions",
+                "Only their personal observations",
+                "A list of practical orders"
+              ],
+              "feedback": "The opening sentences list their sources."
+            },
+            {
+              "prompt": "What did the second student notice?",
+              "answer": "Different physical properties had been confused",
+              "options": [
+                "Different physical properties had been confused",
+                "The experiment was cancelled",
+                "The report had no figures"
+              ],
+              "feedback": "Several rows concerned other properties."
+            },
+            {
+              "prompt": "Why was a table number added?",
+              "answer": "To make the reference more precise",
+              "options": [
+                "To make the reference more precise",
+                "To change the measured temperature",
+                "To remove the original data"
+              ],
+              "feedback": "The supervisor asked for a clearer reference."
+            },
+            {
+              "prompt": "What academic skill was praised?",
+              "answer": "Separating observations from interpretation",
+              "options": [
+                "Separating observations from interpretation",
+                "Memorising every temperature",
+                "Writing the longest possible summary"
+              ],
+              "feedback": "The supervisor praised that distinction."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "An equipment catalogue in English",
+          "cloze": "A training-room display contains a [[s5-01-026]] (movable hand-operated extinguisher) and a drawing of a [[s5-01-025]] (permanently installed system). Its glossary describes [[s5-01-031]] (agent intended to leave little residue), [[s5-01-030]] (nozzle associated with fine spray) and [[s5-01-032]] (flow of water). The glossary also describes several extinction concepts: [[s5-01-007]] (restriction of oxygen), [[s5-01-008]] (removal of thermal energy) and [[s5-01-016]] (removal of fuel) are listed here.",
+          "readingTitle": "An equipment catalogue in English",
+          "reading": "A language teacher and an equipment technician prepared an English display for an open day. The technician supplied photographs, while the teacher wrote short captions. They decided that each caption should name the item and explain its general purpose without giving operating instructions. During a review, they found that a photograph of a portable extinguisher had been placed beside a caption for a fixed extinguishing system. They corrected the layout and added a small glossary of extinction concepts. Visitors could read the display and ask questions at a staffed desk. The organisers deliberately kept the material separate from the technical training programme, which was available only to authorised participants.",
+          "tf": [
+            {
+              "prompt": "The technician supplied photographs for the display.",
+              "answer": "True",
+              "feedback": "The technician provided the visual material."
+            },
+            {
+              "prompt": "The captions included detailed operating instructions.",
+              "answer": "False",
+              "feedback": "The captions deliberately excluded such instructions."
+            },
+            {
+              "prompt": "A photograph and caption had been incorrectly matched.",
+              "answer": "True",
+              "feedback": "The wrong caption accompanied the portable extinguisher."
+            },
+            {
+              "prompt": "Technical training was available to every visitor.",
+              "answer": "False",
+              "feedback": "It was restricted to authorised participants."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the teacher responsible for?",
+              "answer": "Writing short English captions",
+              "options": [
+                "Writing short English captions",
+                "Inspecting the installation",
+                "Delivering technical training"
+              ],
+              "feedback": "The teacher wrote the captions."
+            },
+            {
+              "prompt": "Which items had been confused?",
+              "answer": "A portable extinguisher and a fixed extinguishing system",
+              "options": [
+                "A portable extinguisher and a fixed extinguishing system",
+                "Two types of laboratory thermometer",
+                "A textbook and a photograph album"
+              ],
+              "feedback": "The passage names those two equipment categories."
+            },
+            {
+              "prompt": "How could visitors ask questions?",
+              "answer": "At a staffed desk",
+              "options": [
+                "At a staffed desk",
+                "By entering the restricted course",
+                "By altering the display"
+              ],
+              "feedback": "A staffed desk was available."
+            },
+            {
+              "prompt": "Why was the display separate from technical training?",
+              "answer": "It was an educational display, not an operating course",
+              "options": [
+                "It was an educational display, not an operating course",
+                "It was intended to replace all training",
+                "The equipment had no technical purpose"
+              ],
+              "feedback": "The organisers excluded operating instructions and kept training restricted."
+            }
+          ]
+        }
+      ]
     }
   }
 }

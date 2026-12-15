@@ -22,3 +22,5 @@ labels.set('001.8 · Depth — expanded Semester 3 and Road Accidents exams','00
 labels.set('001.9 · Exam Factory — all Semester 3 practice exams','001.9 · Exam Factory — wszystkie próbne kolokwia semestru 3');
 
 labels.set('001.10 · Inferno — expanded Semester 4 and its practice exams','001.10 · Inferno — rozbudowa semestru 4 i jego próbne kolokwia');
+
+labels.set('001.11 · Prometheus — expanded Semester 5 vocabulary and first practice exams','001.11 · Prometheus — rozbudowa słownictwa semestru 5 i pierwsze próbne kolokwia');

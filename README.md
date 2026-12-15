@@ -25,3 +25,7 @@ All nine Semester 3 units now have A/B/C practice papers (27 Semester 3; 45 over
 
 ### BUILD 001.10 — INFERNO v0.10
 Semester 4: 168 additional independently selected vocabulary entries, 112 Essential; seven expanded units (36 entries/24 Essential each) with three original 40-point practice papers per unit. Overall 1103 vocabulary positions, 727 Essential, 66 practice papers. Previous IDs, examples, papers, scoring engines, credit and CSS retained. All materials are draft educational content awaiting terminology and academic review. Real-device and offline checks remain pending.
+
+
+### BUILD 001.11 — PROMETHEUS v0.11
+Six Semester 5 units expanded by 144 independently selected vocabulary positions (96 Essential). Three Combustion & Extinction practice papers added; remaining 15 pending. Overall 1247/823 vocabulary positions and 69 papers. Design and previous content retained. Targeted tests: `LEXICON_SEMESTER=5 node tests/expansion.test.mjs`, `LEXICON_EXAM_UNIT=s5-01 python tests/exam_dom.py`; full exam engine and expansion UI tests also passed. Full expansion Node regression timed out. Academic and actual device verification pending.
