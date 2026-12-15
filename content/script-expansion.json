@@ -1,6 +1,6 @@
 {
-  "version": "0.11",
-  "status": "Semesters 3, 4 and 5 expanded draft; semester 7 starter banks. Academic review pending.",
+  "version": "0.13",
+  "status": "Semesters 3, 4, 5 and 7 expanded draft. Academic review pending.",
   "units": [
     {
       "id": "s3-01",
@@ -8365,6 +8365,246 @@
           "essential": false,
           "source": "Part 7, Chapter 1 (thematic reference)",
           "variants": []
+        },
+        {
+          "id": "s7-01-013",
+          "category": "Core terminology",
+          "en": "occupational demands",
+          "pl": "wymagania zawodowe",
+          "example": "The report compares the occupational demands of two rescue roles.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-014",
+          "category": "Core terminology",
+          "en": "exertion",
+          "pl": "wysiłek fizyczny",
+          "example": "The physiology lecture examines exertion during demanding work.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-015",
+          "category": "Core terminology",
+          "en": "core temperature",
+          "pl": "temperatura głęboka ciała",
+          "example": "The study records core temperature as a separate variable.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-016",
+          "category": "Core terminology",
+          "en": "thermoregulation",
+          "pl": "termoregulacja",
+          "example": "The module links thermoregulation with heat exposure.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-017",
+          "category": "Core terminology",
+          "en": "anaerobic threshold",
+          "pl": "próg beztlenowy",
+          "example": "The sports scientist explains anaerobic threshold using a graph.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-018",
+          "category": "Core terminology",
+          "en": "maximum heart rate",
+          "pl": "tętno maksymalne",
+          "example": "The worksheet distinguishes maximum heart rate from resting values.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-019",
+          "category": "Core terminology",
+          "en": "dehydration",
+          "pl": "odwodnienie",
+          "example": "The assessment identifies dehydration as a possible health concern.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-020",
+          "category": "Core terminology",
+          "en": "operational readiness",
+          "pl": "gotowość operacyjna",
+          "example": "The training plan treats operational readiness as a long-term objective.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-021",
+          "category": "Core terminology",
+          "en": "annual physical fitness assessment",
+          "pl": "coroczna ocena sprawności fizycznej",
+          "example": "The personnel file contains the annual physical fitness assessment.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-022",
+          "category": "Core terminology",
+          "en": "meet the minimum standard",
+          "pl": "spełniać minimalną normę",
+          "example": "Candidates must meet the minimum standard specified for their assessment.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-023",
+          "category": "Core terminology",
+          "en": "pass a test",
+          "pl": "zaliczyć test",
+          "example": "The handbook explains what it means to pass a test.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-024",
+          "category": "Core terminology",
+          "en": "fail a test",
+          "pl": "nie zaliczyć testu",
+          "example": "The policy describes what happens when candidates fail a test.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-025",
+          "category": "Core terminology",
+          "en": "incident rehabilitation",
+          "pl": "regeneracja ratowników na miejscu zdarzenia",
+          "example": "The lecture introduces incident rehabilitation as a welfare concept.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-026",
+          "category": "Core terminology",
+          "en": "protective clothing",
+          "pl": "odzież ochronna",
+          "example": "The comparison considers the weight of protective clothing.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-027",
+          "category": "Core terminology",
+          "en": "physical assessment",
+          "pl": "ocena sprawności fizycznej",
+          "example": "The instructor schedules a physical assessment for the group.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-028",
+          "category": "Core terminology",
+          "en": "resting heart rate",
+          "pl": "tętno spoczynkowe",
+          "example": "The graph includes resting heart rate as a baseline measure.",
+          "essential": true,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-029",
+          "category": "Extended terminology",
+          "en": "weighted vest",
+          "pl": "kamizelka obciążeniowa",
+          "example": "The equipment inventory includes a weighted vest.",
+          "essential": false,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-030",
+          "category": "Extended terminology",
+          "en": "hose drag",
+          "pl": "przeciąganie węża",
+          "example": "The assessment sheet lists a hose drag as a separate event.",
+          "essential": false,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-031",
+          "category": "Extended terminology",
+          "en": "envelope run",
+          "pl": "bieg po kopercie",
+          "example": "The timetable includes an envelope run in the sports hall.",
+          "essential": false,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-032",
+          "category": "Extended terminology",
+          "en": "smoke chamber",
+          "pl": "komora dymowa",
+          "example": "The campus map identifies the smoke chamber.",
+          "essential": false,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-033",
+          "category": "Extended terminology",
+          "en": "peer fitness trainer",
+          "pl": "instruktor sprawności fizycznej wśród strażaków",
+          "example": "The interview describes the work of a peer fitness trainer.",
+          "essential": false,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-034",
+          "category": "Extended terminology",
+          "en": "body heat",
+          "pl": "ciepło ciała",
+          "example": "The diagram illustrates how clothing affects body heat exchange.",
+          "essential": false,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-035",
+          "category": "Extended terminology",
+          "en": "return towards baseline",
+          "pl": "powracać do wartości wyjściowej",
+          "example": "The graph shows whether the readings return towards baseline.",
+          "essential": false,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-01-036",
+          "category": "Extended terminology",
+          "en": "sudden cardiac event",
+          "pl": "nagły incydent sercowy",
+          "example": "The occupational health seminar reviews the term sudden cardiac event.",
+          "essential": false,
+          "source": "Part 7, Chapter 1 (thematic reference; original example)",
+          "variants": []
         }
       ]
     },
@@ -8495,6 +8735,246 @@
           "example": "The students planned a recovery meal as a classroom activity.",
           "essential": false,
           "source": "Part 7, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-013",
+          "category": "Core terminology",
+          "en": "energy stores",
+          "pl": "zapasy energii",
+          "example": "The nutrition diagram labels energy stores in the body.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-014",
+          "category": "Core terminology",
+          "en": "body mass",
+          "pl": "masa ciała",
+          "example": "The study records body mass separately from height.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-015",
+          "category": "Core terminology",
+          "en": "macronutrient ratio",
+          "pl": "proporcje makroskładników",
+          "example": "The students compare the macronutrient ratio of two sample menus.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-016",
+          "category": "Core terminology",
+          "en": "nutrient density",
+          "pl": "gęstość odżywcza",
+          "example": "The article distinguishes nutrient density from portion size.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-017",
+          "category": "Core terminology",
+          "en": "plain water",
+          "pl": "woda bez dodatków",
+          "example": "The inventory lists plain water and other drinks separately.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-018",
+          "category": "Core terminology",
+          "en": "energy drink",
+          "pl": "napój energetyczny",
+          "example": "The debate considers claims made on an energy drink label.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-019",
+          "category": "Core terminology",
+          "en": "ultra-processed food",
+          "pl": "żywność wysoko przetworzona",
+          "example": "The worksheet asks students to identify examples of ultra-processed food.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-020",
+          "category": "Core terminology",
+          "en": "field kitchen",
+          "pl": "kuchnia polowa",
+          "example": "The logistics exercise includes a field kitchen in its inventory.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-021",
+          "category": "Core terminology",
+          "en": "drinking water supply",
+          "pl": "zaopatrzenie w wodę pitną",
+          "example": "The planning document lists the drinking water supply.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-022",
+          "category": "Core terminology",
+          "en": "hot meal",
+          "pl": "ciepły posiłek",
+          "example": "The catering schedule includes a hot meal for the crew.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-023",
+          "category": "Core terminology",
+          "en": "station kitchen",
+          "pl": "kuchnia w strażnicy",
+          "example": "The inspection report describes the station kitchen.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-024",
+          "category": "Core terminology",
+          "en": "communal cooking",
+          "pl": "wspólne gotowanie",
+          "example": "The interview examines communal cooking as part of station life.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-025",
+          "category": "Core terminology",
+          "en": "logistics support",
+          "pl": "zabezpieczenie logistyczne",
+          "example": "The exercise report identifies the team responsible for logistics support.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-026",
+          "category": "Core terminology",
+          "en": "in moderation",
+          "pl": "z umiarem",
+          "example": "The students discuss what the expression in moderation means.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-027",
+          "category": "Core terminology",
+          "en": "gastrointestinal discomfort",
+          "pl": "dolegliwości żołądkowo-jelitowe",
+          "example": "The glossary defines gastrointestinal discomfort without diagnosing its cause.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-028",
+          "category": "Core terminology",
+          "en": "supplement",
+          "pl": "suplement diety",
+          "example": "The label identifies the product as a supplement.",
+          "essential": true,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-029",
+          "category": "Extended terminology",
+          "en": "vending machine",
+          "pl": "automat z przekąskami lub napojami",
+          "example": "The station survey records a vending machine near the canteen.",
+          "essential": false,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-030",
+          "category": "Extended terminology",
+          "en": "shared kitty",
+          "pl": "wspólna składka na zakupy",
+          "example": "The crew uses a shared kitty for communal groceries.",
+          "essential": false,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-031",
+          "category": "Extended terminology",
+          "en": "habitual user",
+          "pl": "osoba regularnie używająca danego produktu",
+          "example": "The survey defines a habitual user before reporting results.",
+          "essential": false,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-032",
+          "category": "Extended terminology",
+          "en": "sedentary",
+          "pl": "prowadzący siedzący tryb życia",
+          "example": "The research summary compares sedentary and active groups.",
+          "essential": false,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-033",
+          "category": "Extended terminology",
+          "en": "weight control",
+          "pl": "kontrola masy ciała",
+          "example": "The seminar distinguishes weight control from physical fitness.",
+          "essential": false,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-034",
+          "category": "Extended terminology",
+          "en": "rebut an argument",
+          "pl": "odeprzeć argument",
+          "example": "Each debate team has an opportunity to rebut an argument.",
+          "essential": false,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-035",
+          "category": "Extended terminology",
+          "en": "have a detrimental effect on",
+          "pl": "mieć szkodliwy wpływ na",
+          "example": "The task asks students to explain what may have a detrimental effect on performance.",
+          "essential": false,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-02-036",
+          "category": "Extended terminology",
+          "en": "performance aid",
+          "pl": "środek wspomagający wydolność",
+          "example": "The advertisement describes the product as a performance aid, but the claim requires evidence.",
+          "essential": false,
+          "source": "Part 7, Chapter 2 (thematic reference; original example)",
           "variants": []
         }
       ]
@@ -8627,6 +9107,246 @@
           "essential": false,
           "source": "Part 7, Chapter 3 (thematic reference)",
           "variants": []
+        },
+        {
+          "id": "s7-03-013",
+          "category": "Core terminology",
+          "en": "contaminated gear",
+          "pl": "skażony sprzęt",
+          "example": "The inspection record distinguishes contaminated gear from clean equipment.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-014",
+          "category": "Core terminology",
+          "en": "skin absorption",
+          "pl": "wchłanianie przez skórę",
+          "example": "The science diagram identifies skin absorption as one route of exposure.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-015",
+          "category": "Core terminology",
+          "en": "inhalation",
+          "pl": "wdychanie",
+          "example": "The occupational health lecture discusses inhalation as an exposure route.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-016",
+          "category": "Core terminology",
+          "en": "be exposed to",
+          "pl": "być narażonym na",
+          "example": "The questionnaire asks whether workers may be exposed to harmful substances.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-017",
+          "category": "Core terminology",
+          "en": "carcinogenic to humans",
+          "pl": "rakotwórczy dla ludzi",
+          "example": "The report explains the classification carcinogenic to humans.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-018",
+          "category": "Core terminology",
+          "en": "post-fire hygiene",
+          "pl": "higiena po akcji gaśniczej",
+          "example": "The training programme includes post-fire hygiene.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-019",
+          "category": "Core terminology",
+          "en": "gross decontamination",
+          "pl": "dekontaminacja wstępna",
+          "example": "The glossary distinguishes gross decontamination from other cleaning terms.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-020",
+          "category": "Core terminology",
+          "en": "hearing protection",
+          "pl": "ochronniki słuchu",
+          "example": "The equipment register includes hearing protection.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-021",
+          "category": "Core terminology",
+          "en": "periodic medical examination",
+          "pl": "okresowe badanie lekarskie",
+          "example": "The personnel record includes a periodic medical examination.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-022",
+          "category": "Core terminology",
+          "en": "occupational medicine physician",
+          "pl": "lekarz medycyny pracy",
+          "example": "The brochure identifies the occupational medicine physician as a specialist.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-023",
+          "category": "Core terminology",
+          "en": "fitness for service",
+          "pl": "zdolność do służby",
+          "example": "The policy identifies fitness for service as a medical assessment topic.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-024",
+          "category": "Core terminology",
+          "en": "reduce exposure",
+          "pl": "ograniczać narażenie",
+          "example": "The risk register describes measures intended to reduce exposure.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-025",
+          "category": "Core terminology",
+          "en": "toxic compounds",
+          "pl": "związki toksyczne",
+          "example": "The scientific report refers to toxic compounds in smoke.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-026",
+          "category": "Core terminology",
+          "en": "protective hood",
+          "pl": "kominiarka ochronna",
+          "example": "The equipment catalogue illustrates a protective hood.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-027",
+          "category": "Core terminology",
+          "en": "crew cab",
+          "pl": "kabina załogi",
+          "example": "The vehicle diagram labels the crew cab.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-028",
+          "category": "Core terminology",
+          "en": "chronic",
+          "pl": "przewlekły",
+          "example": "The medical glossary distinguishes chronic from acute conditions.",
+          "essential": true,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-029",
+          "category": "Extended terminology",
+          "en": "cleansing wipes",
+          "pl": "chusteczki oczyszczające",
+          "example": "The inventory lists cleansing wipes under hygiene supplies.",
+          "essential": false,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-030",
+          "category": "Extended terminology",
+          "en": "polycyclic aromatic hydrocarbons",
+          "pl": "wielopierścieniowe węglowodory aromatyczne",
+          "example": "The laboratory report refers to polycyclic aromatic hydrocarbons.",
+          "essential": false,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-031",
+          "category": "Extended terminology",
+          "en": "presumptive legislation",
+          "pl": "przepisy ustanawiające domniemanie związku choroby z pracą",
+          "example": "The comparative law seminar discusses presumptive legislation in different jurisdictions.",
+          "essential": false,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-032",
+          "category": "Extended terminology",
+          "en": "sprain",
+          "pl": "skręcenie stawu",
+          "example": "The fictional injury report records a suspected sprain.",
+          "essential": false,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-033",
+          "category": "Extended terminology",
+          "en": "strain",
+          "pl": "naciągnięcie mięśnia lub ścięgna",
+          "example": "The glossary distinguishes a strain from a sprain.",
+          "essential": false,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-034",
+          "category": "Extended terminology",
+          "en": "living areas",
+          "pl": "pomieszczenia socjalne",
+          "example": "The floor plan identifies the living areas.",
+          "essential": false,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-035",
+          "category": "Extended terminology",
+          "en": "smouldering debris",
+          "pl": "tlące się pozostałości pożaru",
+          "example": "The historical incident summary mentions smouldering debris.",
+          "essential": false,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-03-036",
+          "category": "Extended terminology",
+          "en": "national list of occupational diseases",
+          "pl": "krajowy wykaz chorób zawodowych",
+          "example": "The law worksheet refers to the national list of occupational diseases without reproducing it.",
+          "essential": false,
+          "source": "Part 7, Chapter 3 (thematic reference; original example)",
+          "variants": []
         }
       ]
     },
@@ -8757,6 +9477,246 @@
           "example": "The leaflet explains how to seek professional help.",
           "essential": false,
           "source": "Part 7, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-013",
+          "category": "Core terminology",
+          "en": "emotional exhaustion",
+          "pl": "wyczerpanie emocjonalne",
+          "example": "The reading describes emotional exhaustion as a topic in occupational psychology.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-014",
+          "category": "Core terminology",
+          "en": "disturbed sleep",
+          "pl": "zaburzony sen",
+          "example": "The fictional questionnaire includes disturbed sleep among reported concerns.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-015",
+          "category": "Core terminology",
+          "en": "post-traumatic stress",
+          "pl": "stres pourazowy",
+          "example": "The seminar distinguishes post-traumatic stress from a formal diagnosis.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-016",
+          "category": "Core terminology",
+          "en": "flashback",
+          "pl": "natrętne wspomnienie",
+          "example": "The glossary explains the psychological meaning of flashback.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-017",
+          "category": "Core terminology",
+          "en": "insomnia",
+          "pl": "bezsenność",
+          "example": "The case study mentions insomnia without attempting to diagnose it.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-018",
+          "category": "Core terminology",
+          "en": "stressor",
+          "pl": "czynnik stresogenny",
+          "example": "The group identifies a possible stressor in a fictional workplace.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-019",
+          "category": "Core terminology",
+          "en": "organisational pressures",
+          "pl": "presja organizacyjna",
+          "example": "The survey considers organisational pressures alongside individual experiences.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-020",
+          "category": "Core terminology",
+          "en": "mental health professional",
+          "pl": "specjalista zdrowia psychicznego",
+          "example": "The brochure identifies a mental health professional as an appropriate source of advice.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-021",
+          "category": "Core terminology",
+          "en": "service psychologist",
+          "pl": "psycholog w służbie",
+          "example": "The fictional directory lists a service psychologist.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-022",
+          "category": "Core terminology",
+          "en": "psychological support system",
+          "pl": "system wsparcia psychologicznego",
+          "example": "The policy review describes the psychological support system.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-023",
+          "category": "Core terminology",
+          "en": "provide support",
+          "pl": "udzielać wsparcia",
+          "example": "The training discussion considers ways colleagues can provide support.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-024",
+          "category": "Core terminology",
+          "en": "seek professional help",
+          "pl": "szukać profesjonalnej pomocy",
+          "example": "The information leaflet explains that staff may seek professional help.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-025",
+          "category": "Core terminology",
+          "en": "reach out for help",
+          "pl": "zwrócić się o pomoc",
+          "example": "The poster encourages personnel to reach out for help.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-026",
+          "category": "Core terminology",
+          "en": "debriefing",
+          "pl": "omówienie po zdarzeniu",
+          "example": "The schedule includes an operational debriefing after the exercise.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-027",
+          "category": "Core terminology",
+          "en": "psychological intervention",
+          "pl": "interwencja psychologiczna",
+          "example": "The lecture distinguishes psychological intervention from routine operational review.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-028",
+          "category": "Core terminology",
+          "en": "listening ear",
+          "pl": "gotowość do uważnego wysłuchania",
+          "example": "The dialogue illustrates what a listening ear can mean to a colleague.",
+          "essential": true,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-029",
+          "category": "Extended terminology",
+          "en": "feel on edge",
+          "pl": "czuć się podenerwowanym",
+          "example": "In the fictional interview, a worker describes what it is like to feel on edge.",
+          "essential": false,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-030",
+          "category": "Extended terminology",
+          "en": "switch off",
+          "pl": "oderwać się myślami od pracy",
+          "example": "The discussion explores why some people find it hard to switch off after duty.",
+          "essential": false,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-031",
+          "category": "Extended terminology",
+          "en": "talk through",
+          "pl": "omówić dokładnie",
+          "example": "The partners agree to talk through their concerns in a private conversation.",
+          "essential": false,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-032",
+          "category": "Extended terminology",
+          "en": "human suffering",
+          "pl": "ludzkie cierpienie",
+          "example": "The seminar discusses how exposure to human suffering can affect emergency personnel.",
+          "essential": false,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-033",
+          "category": "Extended terminology",
+          "en": "character flaw",
+          "pl": "wada charakteru",
+          "example": "The poster challenges the idea that distress is a character flaw.",
+          "essential": false,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-034",
+          "category": "Extended terminology",
+          "en": "dispatcher",
+          "pl": "dyspozytor",
+          "example": "The interview includes the perspective of a dispatcher.",
+          "essential": false,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-035",
+          "category": "Extended terminology",
+          "en": "treatable condition",
+          "pl": "stan poddający się leczeniu",
+          "example": "The language exercise contrasts a treatable condition with an irreversible condition.",
+          "essential": false,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-04-036",
+          "category": "Extended terminology",
+          "en": "social withdrawal",
+          "pl": "wycofanie społeczne",
+          "example": "The psychology glossary describes social withdrawal as a term, not a diagnosis.",
+          "essential": false,
+          "source": "Part 7, Chapter 4 (thematic reference; original example)",
           "variants": []
         }
       ]
@@ -8889,6 +9849,246 @@
           "essential": false,
           "source": "Part 7, Chapter 5 (thematic reference)",
           "variants": []
+        },
+        {
+          "id": "s7-05-013",
+          "category": "Core terminology",
+          "en": "active failure",
+          "pl": "błąd aktywny",
+          "example": "The case analysis distinguishes an active failure from a latent condition.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-014",
+          "category": "Core terminology",
+          "en": "cognitive overload",
+          "pl": "przeciążenie poznawcze",
+          "example": "The simulation review describes cognitive overload during a demanding exercise.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-015",
+          "category": "Core terminology",
+          "en": "blame culture",
+          "pl": "kultura obwiniania",
+          "example": "The seminar contrasts a blame culture with a learning-oriented approach.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-016",
+          "category": "Core terminology",
+          "en": "decision-making",
+          "pl": "podejmowanie decyzji",
+          "example": "The course examines decision-making under pressure.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-017",
+          "category": "Core terminology",
+          "en": "time pressure",
+          "pl": "presja czasu",
+          "example": "The report identifies time pressure as a contributing factor.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-018",
+          "category": "Core terminology",
+          "en": "incomplete information",
+          "pl": "niepełne informacje",
+          "example": "The review notes that staff had incomplete information.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-019",
+          "category": "Core terminology",
+          "en": "unsafe act",
+          "pl": "niebezpieczne działanie",
+          "example": "The fictional incident report identifies an unsafe act without assigning a motive.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-020",
+          "category": "Core terminology",
+          "en": "warning signs",
+          "pl": "sygnały ostrzegawcze",
+          "example": "The exercise asks learners to identify warning signs in a report.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-021",
+          "category": "Core terminology",
+          "en": "recklessness",
+          "pl": "rażąca nieostrożność",
+          "example": "The ethics lecture distinguishes recklessness from an honest mistake.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-022",
+          "category": "Core terminology",
+          "en": "honest mistake",
+          "pl": "błąd popełniony w dobrej wierze",
+          "example": "The case discussion considers whether an honest mistake occurred.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-023",
+          "category": "Core terminology",
+          "en": "Swiss cheese model",
+          "pl": "model sera szwajcarskiego",
+          "example": "The diagram uses the Swiss cheese model to illustrate weaknesses in multiple defences.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-024",
+          "category": "Core terminology",
+          "en": "operational analysis",
+          "pl": "analiza działań ratowniczych",
+          "example": "The training document summarises an operational analysis.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-025",
+          "category": "Core terminology",
+          "en": "radio traffic",
+          "pl": "korespondencja radiowa",
+          "example": "The transcript records radio traffic during a fictional exercise.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-026",
+          "category": "Core terminology",
+          "en": "false sense of security",
+          "pl": "fałszywe poczucie bezpieczeństwa",
+          "example": "The lecture examines how familiarity can create a false sense of security.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-027",
+          "category": "Core terminology",
+          "en": "chronic understaffing",
+          "pl": "przewlekłe braki kadrowe",
+          "example": "The workplace report identifies chronic understaffing as a systemic issue.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-028",
+          "category": "Core terminology",
+          "en": "draw conclusions",
+          "pl": "wyciągać wnioski",
+          "example": "The tutor asks students to draw conclusions from documented evidence.",
+          "essential": true,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-029",
+          "category": "Extended terminology",
+          "en": "at the sharp end",
+          "pl": "bezpośrednio na pierwszej linii działań",
+          "example": "The interview describes workers at the sharp end of service delivery.",
+          "essential": false,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-030",
+          "category": "Extended terminology",
+          "en": "with hindsight",
+          "pl": "z perspektywy czasu",
+          "example": "The reviewer distinguishes what was known then from what is clear with hindsight.",
+          "essential": false,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-031",
+          "category": "Extended terminology",
+          "en": "be at fault",
+          "pl": "ponosić winę",
+          "example": "The investigator avoids assuming that an individual must be at fault.",
+          "essential": false,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-032",
+          "category": "Extended terminology",
+          "en": "contribute to",
+          "pl": "przyczyniać się do",
+          "example": "The exercise identifies factors that may contribute to an error.",
+          "essential": false,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-033",
+          "category": "Extended terminology",
+          "en": "double-edged sword",
+          "pl": "miecz obosieczny",
+          "example": "The essay describes experience as a double-edged sword when it encourages overconfidence.",
+          "essential": false,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-034",
+          "category": "Extended terminology",
+          "en": "rapid decision",
+          "pl": "szybka decyzja",
+          "example": "The fictional scenario records a rapid decision made with limited information.",
+          "essential": false,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-035",
+          "category": "Extended terminology",
+          "en": "compelling detail",
+          "pl": "szczegół przykuwający uwagę",
+          "example": "The narrator describes a compelling detail that distracted the observer.",
+          "essential": false,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-05-036",
+          "category": "Extended terminology",
+          "en": "learn lessons from",
+          "pl": "wyciągać naukę z",
+          "example": "The review examines how organisations can learn lessons from reported incidents.",
+          "essential": false,
+          "source": "Part 7, Chapter 5 (thematic reference; original example)",
+          "variants": []
         }
       ]
     },
@@ -9019,6 +10219,246 @@
           "example": "The organisation reviewed its fatigue management policy.",
           "essential": false,
           "source": "Part 7, Chapter 6 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-013",
+          "category": "Core terminology",
+          "en": "night shift",
+          "pl": "zmiana nocna",
+          "example": "The rota shows who is assigned to the night shift.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-014",
+          "category": "Core terminology",
+          "en": "rest period",
+          "pl": "czas odpoczynku",
+          "example": "The timetable records a rest period separately from duty hours.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-015",
+          "category": "Core terminology",
+          "en": "roster",
+          "pl": "grafik służb",
+          "example": "The supervisor reviews the roster with the team.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-016",
+          "category": "Core terminology",
+          "en": "shift system",
+          "pl": "system zmianowy",
+          "example": "The essay compares two examples of a shift system.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-017",
+          "category": "Core terminology",
+          "en": "fit for duty",
+          "pl": "zdolny do służby",
+          "example": "The policy explains the expression fit for duty.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-018",
+          "category": "Core terminology",
+          "en": "sleep inertia",
+          "pl": "inercja senna",
+          "example": "The sleep lecture distinguishes sleep inertia from general fatigue.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-019",
+          "category": "Core terminology",
+          "en": "strategic nap",
+          "pl": "planowana drzemka",
+          "example": "The article discusses a strategic nap as a topic in fatigue research.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-020",
+          "category": "Core terminology",
+          "en": "regular sleep times",
+          "pl": "regularne pory snu",
+          "example": "The questionnaire includes a question about regular sleep times.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-021",
+          "category": "Core terminology",
+          "en": "stimulant",
+          "pl": "środek pobudzający",
+          "example": "The glossary defines a stimulant without recommending its use.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-022",
+          "category": "Core terminology",
+          "en": "impair performance",
+          "pl": "pogarszać sprawność",
+          "example": "The worksheet asks which factors may impair performance.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-023",
+          "category": "Core terminology",
+          "en": "mask fatigue",
+          "pl": "maskować zmęczenie",
+          "example": "The seminar considers the difference between recovery and attempts to mask fatigue.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-024",
+          "category": "Core terminology",
+          "en": "stay alert",
+          "pl": "zachować czujność",
+          "example": "The interview discusses why it can be difficult to stay alert during long shifts.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-025",
+          "category": "Core terminology",
+          "en": "callout",
+          "pl": "wyjazd do zdarzenia",
+          "example": "The fictional duty log records a callout after midnight.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-026",
+          "category": "Core terminology",
+          "en": "tour of duty",
+          "pl": "okres służby",
+          "example": "The diary covers an entire tour of duty.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-027",
+          "category": "Core terminology",
+          "en": "catch up on sleep",
+          "pl": "nadrobić zaległości w śnie",
+          "example": "The interviewee describes trying to catch up on sleep.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-028",
+          "category": "Core terminology",
+          "en": "body clock",
+          "pl": "zegar biologiczny",
+          "example": "The diagram illustrates the concept of the body clock.",
+          "essential": true,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-029",
+          "category": "Extended terminology",
+          "en": "quiet periods",
+          "pl": "okresy bez wyjazdów",
+          "example": "The duty log distinguishes quiet periods from active calls.",
+          "essential": false,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-030",
+          "category": "Extended terminology",
+          "en": "involuntary lapse",
+          "pl": "mimowolna chwilowa utrata czujności",
+          "example": "The report describes an involuntary lapse in attention.",
+          "essential": false,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-031",
+          "category": "Extended terminology",
+          "en": "substantial deficit",
+          "pl": "znaczny niedobór",
+          "example": "The graph identifies a substantial deficit in recorded sleep time.",
+          "essential": false,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-032",
+          "category": "Extended terminology",
+          "en": "temporary measure",
+          "pl": "rozwiązanie doraźne",
+          "example": "The policy distinguishes a temporary measure from long-term arrangements.",
+          "essential": false,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-033",
+          "category": "Extended terminology",
+          "en": "proper rest",
+          "pl": "odpowiedni odpoczynek",
+          "example": "The staff survey asks about opportunities for proper rest.",
+          "essential": false,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-034",
+          "category": "Extended terminology",
+          "en": "biologically programmed",
+          "pl": "zaprogramowany biologicznie",
+          "example": "The lecture examines behaviours described as biologically programmed.",
+          "essential": false,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-035",
+          "category": "Extended terminology",
+          "en": "go without sleep",
+          "pl": "obywać się bez snu",
+          "example": "The interview describes how difficult it is to go without sleep.",
+          "essential": false,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-06-036",
+          "category": "Extended terminology",
+          "en": "measurable safety hazard",
+          "pl": "mierzalne zagrożenie dla bezpieczeństwa",
+          "example": "The study discusses whether fatigue represents a measurable safety hazard.",
+          "essential": false,
+          "source": "Part 7, Chapter 6 (thematic reference; original example)",
           "variants": []
         }
       ]
@@ -9151,6 +10591,246 @@
           "essential": false,
           "source": "Part 7, Chapter 7 (thematic reference)",
           "variants": []
+        },
+        {
+          "id": "s7-07-013",
+          "category": "Core terminology",
+          "en": "raise a concern",
+          "pl": "zgłosić zastrzeżenie",
+          "example": "The role-play gives every participant a chance to raise a concern.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-014",
+          "category": "Core terminology",
+          "en": "error management",
+          "pl": "zarządzanie błędami",
+          "example": "The seminar describes error management as a team skill.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-015",
+          "category": "Core terminology",
+          "en": "hierarchy",
+          "pl": "hierarchia",
+          "example": "The chart illustrates the organisational hierarchy.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-016",
+          "category": "Core terminology",
+          "en": "junior member",
+          "pl": "młodszy stażem członek zespołu",
+          "example": "The fictional briefing gives a junior member time to ask a question.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-017",
+          "category": "Core terminology",
+          "en": "final decision",
+          "pl": "ostateczna decyzja",
+          "example": "The meeting minutes record the final decision.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-018",
+          "category": "Core terminology",
+          "en": "workload",
+          "pl": "obciążenie pracą",
+          "example": "The crew review discusses workload across several roles.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-019",
+          "category": "Core terminology",
+          "en": "core skills",
+          "pl": "kluczowe umiejętności",
+          "example": "The course identifies communication among the core skills.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-020",
+          "category": "Core terminology",
+          "en": "flight deck",
+          "pl": "kokpit samolotu",
+          "example": "The reading explains the origins of CRM on the flight deck.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-021",
+          "category": "Core terminology",
+          "en": "flight crew",
+          "pl": "załoga lotnicza",
+          "example": "The aviation case study follows a fictional flight crew.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-022",
+          "category": "Core terminology",
+          "en": "commercial aviation",
+          "pl": "lotnictwo cywilne komercyjne",
+          "example": "The introductory reading traces CRM in commercial aviation.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-023",
+          "category": "Core terminology",
+          "en": "three-step exchange",
+          "pl": "trzyetapowa wymiana komunikatów",
+          "example": "The classroom dialogue illustrates a three-step exchange.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-024",
+          "category": "Core terminology",
+          "en": "remain silent",
+          "pl": "zachować milczenie",
+          "example": "The discussion considers why some team members remain silent.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-025",
+          "category": "Core terminology",
+          "en": "point out errors",
+          "pl": "wskazywać błędy",
+          "example": "The exercise invites peers to point out errors respectfully.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-026",
+          "category": "Core terminology",
+          "en": "be responsible for",
+          "pl": "odpowiadać za",
+          "example": "The role cards explain what each member will be responsible for.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-027",
+          "category": "Core terminology",
+          "en": "make effective use of",
+          "pl": "skutecznie wykorzystywać",
+          "example": "The team report explains how participants can make effective use of available information.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-028",
+          "category": "Core terminology",
+          "en": "shift commander",
+          "pl": "dowódca zmiany",
+          "example": "The fictional duty roster identifies the shift commander.",
+          "essential": true,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-029",
+          "category": "Extended terminology",
+          "en": "sector commander",
+          "pl": "dowódca odcinka bojowego",
+          "example": "The role glossary includes sector commander as an English equivalent.",
+          "essential": false,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-030",
+          "category": "Extended terminology",
+          "en": "incident commander",
+          "pl": "kierujący działaniem ratowniczym",
+          "example": "The report uses incident commander as the English title of a role.",
+          "essential": false,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-031",
+          "category": "Extended terminology",
+          "en": "hazard information",
+          "pl": "informacje o zagrożeniach",
+          "example": "The exercise includes a written record of hazard information.",
+          "essential": false,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-032",
+          "category": "Extended terminology",
+          "en": "accident investigator",
+          "pl": "osoba badająca wypadek",
+          "example": "The fictional interview features an accident investigator.",
+          "essential": false,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-033",
+          "category": "Extended terminology",
+          "en": "flight simulator",
+          "pl": "symulator lotu",
+          "example": "The museum display contains a photograph of a flight simulator.",
+          "essential": false,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-034",
+          "category": "Extended terminology",
+          "en": "have one's say",
+          "pl": "mieć możliwość wypowiedzenia się",
+          "example": "The expression have one's say appears in the chapter on assertive communication.",
+          "essential": false,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-035",
+          "category": "Extended terminology",
+          "en": "team coordination",
+          "pl": "koordynacja zespołu",
+          "example": "The review identifies team coordination as an area for improvement.",
+          "essential": false,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-07-036",
+          "category": "Extended terminology",
+          "en": "clarification",
+          "pl": "doprecyzowanie",
+          "example": "The minutes record a request for clarification.",
+          "essential": false,
+          "source": "Part 7, Chapter 7 (thematic reference; original example)",
+          "variants": []
         }
       ]
     },
@@ -9281,6 +10961,246 @@
           "example": "The exercise included a review of personnel accountability.",
           "essential": false,
           "source": "Part 7, Chapter 8 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-013",
+          "category": "Core terminology",
+          "en": "foreseeable risk",
+          "pl": "ryzyko możliwe do przewidzenia",
+          "example": "The case analysis considers the meaning of foreseeable risk.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-014",
+          "category": "Core terminology",
+          "en": "command decision",
+          "pl": "decyzja dowódcy",
+          "example": "The fictional record documents a command decision and its stated reasons.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-015",
+          "category": "Core terminology",
+          "en": "incident log",
+          "pl": "dziennik przebiegu działań",
+          "example": "The report refers to an entry in the incident log.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-016",
+          "category": "Core terminology",
+          "en": "roll call",
+          "pl": "sprawdzenie obecności",
+          "example": "The exercise record includes a roll call.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-017",
+          "category": "Core terminology",
+          "en": "reasonably practicable",
+          "pl": "racjonalnie wykonalny",
+          "example": "The legal English seminar examines the expression reasonably practicable.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-018",
+          "category": "Core terminology",
+          "en": "admit mistakes",
+          "pl": "przyznawać się do błędów",
+          "example": "The leadership discussion considers whether supervisors can admit mistakes openly.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-019",
+          "category": "Core terminology",
+          "en": "incident commander",
+          "pl": "kierujący działaniem ratowniczym",
+          "example": "The fictional interview features an incident commander.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-020",
+          "category": "Core terminology",
+          "en": "back-up crew",
+          "pl": "rota asekuracyjna",
+          "example": "The vocabulary diagram labels the back-up crew without specifying operational procedures.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-021",
+          "category": "Core terminology",
+          "en": "air reserve",
+          "pl": "rezerwa powietrza",
+          "example": "The equipment glossary defines air reserve.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-022",
+          "category": "Core terminology",
+          "en": "hazard zone",
+          "pl": "strefa zagrożenia",
+          "example": "The training map identifies a fictional hazard zone.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-023",
+          "category": "Core terminology",
+          "en": "emergency services",
+          "pl": "służby ratownicze",
+          "example": "The seminar compares the roles of the emergency services.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-024",
+          "category": "Core terminology",
+          "en": "face difficulties",
+          "pl": "napotykać trudności",
+          "example": "The interview describes how new leaders may face difficulties.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-025",
+          "category": "Core terminology",
+          "en": "apply to",
+          "pl": "mieć zastosowanie do",
+          "example": "The reading asks which provisions apply to the fictional situation.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-026",
+          "category": "Core terminology",
+          "en": "be based on",
+          "pl": "opierać się na",
+          "example": "The tutor asks what evidence a decision should be based on.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-027",
+          "category": "Core terminology",
+          "en": "set intervals",
+          "pl": "stałe odstępy czasu",
+          "example": "The inspection schedule uses set intervals for recorded reviews.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-028",
+          "category": "Core terminology",
+          "en": "safety culture",
+          "pl": "kultura bezpieczeństwa",
+          "example": "The workplace survey examines safety culture across departments.",
+          "essential": true,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-029",
+          "category": "Extended terminology",
+          "en": "damaged wall",
+          "pl": "uszkodzona ściana",
+          "example": "The fictional inspection report records a damaged wall.",
+          "essential": false,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-030",
+          "category": "Extended terminology",
+          "en": "partial collapse",
+          "pl": "częściowe zawalenie się",
+          "example": "The report describes a partial collapse in general terms.",
+          "essential": false,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-031",
+          "category": "Extended terminology",
+          "en": "thermal imaging camera",
+          "pl": "kamera termowizyjna",
+          "example": "The catalogue lists a thermal imaging camera under specialist equipment.",
+          "essential": false,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-032",
+          "category": "Extended terminology",
+          "en": "heroic act",
+          "pl": "czyn bohaterski",
+          "example": "The ethics discussion examines the difference between a heroic act and a justified professional decision.",
+          "essential": false,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-033",
+          "category": "Extended terminology",
+          "en": "take a personal risk",
+          "pl": "podejmować osobiste ryzyko",
+          "example": "The scenario asks students to discuss the expression take a personal risk.",
+          "essential": false,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-034",
+          "category": "Extended terminology",
+          "en": "show signs of",
+          "pl": "wykazywać oznaki",
+          "example": "The task asks which details show signs of deterioration in the fictional report.",
+          "essential": false,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-035",
+          "category": "Extended terminology",
+          "en": "practical tool",
+          "pl": "praktyczne narzędzie",
+          "example": "The lecturer describes the checklist as a practical tool for discussion.",
+          "essential": false,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s7-08-036",
+          "category": "Extended terminology",
+          "en": "leadership responsibility",
+          "pl": "odpowiedzialność przywódcza",
+          "example": "The essay explores leadership responsibility for staff welfare.",
+          "essential": false,
+          "source": "Part 7, Chapter 8 (thematic reference; original example)",
           "variants": []
         }
       ]

@@ -32,3 +32,7 @@ Six Semester 5 units expanded by 144 independently selected vocabulary positions
 
 ### BUILD 001.12 — PROMETHEUS COMPLETE v0.12
 All six Semester 5 units now have A/B/C papers (18 in Semester 5; 84 overall). 15 original new reading and cloze passages, 180 contextual items with English cues. 1247 vocabulary positions / 823 Essential unchanged. Frozen design and all previous papers retained. Targeted Node and Chromium tests passed; the full engine regression timed out. Academic review and real-device testing remain pending.
+
+### BUILD 001.13 — HUMANITAS v0.13
+
+Semester 7 vocabulary expanded by 192 independent entries (128 Essential); six new Physical Fitness and Nutrition, Hydration and Recovery practice papers. Total: 1439 positions / 951 Essential, 90 examination versions. Remaining 18 Semester 7 versions pending. Existing content and frozen design preserved. Targeted Node and in-memory Chromium tests passed; academic review and real-device validation pending.

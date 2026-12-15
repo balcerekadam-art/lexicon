@@ -1,5 +1,5 @@
 # LEXICON | Project Bible
-**v0.13 · 2026-12-15 · PROMETHEUS**
+**v0.15 · 2026-12-15 · HUMANITAS**
 English for Fire & Safety Professionals
 
 ## 01. Wizja i tożsamość
@@ -439,3 +439,14 @@ Bazowy commit main: `9d862e0d732c5b8296b51ce96da732439f9592f8`. Zachować dział
 - Sprawdzono spis treści i Vocabulary Reference rozdziałów 2–6 Fire University Part 5 (drukowane s. 15–66). Dodano 15 autorskich arkuszy A/B/C: Classes of Fire, Phases of Fire & Special Phenomena, Reading & Managing the Compartment Fire, Fire Suppressants, Emerging Fuels & New Energy Hazards. 180 pozycji B na bazie dotychczasowych własnych przykładów z angielskimi wskazówkami, 15 cloze, 15 odrębnych tekstów czytania (113–124 słowa), 60 T/F i 60 MC. Teksty edukacyjne, nie instrukcje operacyjne ani reprodukcja podręcznika. 40 pkt/36 odpowiedzi/5 sekcji. Semestr 5: 18 arkuszy; całość: 84/108, 1247/823 pozycji, 36 jednostek. Wszystkie 69 wcześniejszych arkuszy zachowane. Semestr 7 nadal startowy; 2/6 czekają na źródło. Nie deklarujemy formalnej walidacji dydaktycznej.
 - Node syntax PASS, 1500 nowych losowanych arkuszy PASS; Chromium in-memory: 15 pełnych nowych arkuszy 390 px, 30 rozszerzonych/startowych jednostek, 66 wersji kolokwiów rozszerzenia dostępnych z menu, zakresy, fiszki, praktyka i podpis PL/EN PASS. Pełny test 8400 arkuszy przekroczył limit wykonania i nie jest zaliczony. Rzeczywiste HTTP/Safari/PWA/offline, wymowa i zapis oraz niezależna weryfikacja merytoryczna/dydaktyczna pozostają otwarte.
 - Bazowy commit d63591e017bebc86cd3500d437f0bd13e9fa89dd; potwierdzono poprawną publikację poprzedniego PROMETHEUS. Wydanie lokalne v0.12 do chronionej publikacji. Następny etap: semestr 7, potem WORLD OF GRAMMAR.
+
+---
+
+## Aktualizacja 15.12.2026 — BUILD 001.13 / HUMANITAS (Project Bible v0.15)
+
+- Właściciel potwierdził PROMETHEUS COMPLETE i kontynuację. D-032 design lock, podpisy i dotychczasowe zasady obowiązują.
+- Zweryfikowano spis treści i zakres słownictwa prywatnego skryptu Fire University Part 7, rozdziały 1–8. 192 nowe pozycje, 128 Essential, autorskie przykłady; dobór tematyczny i dodatkowe hasła kontekstowe, nie pełne glosariusze ani kopie ćwiczeń. Semestr 7: 288/192, całość 1439/951, 36 jednostek. Wszystkie wcześniejsze rekordy i ID zachowane. Semestry 2 i 6 oczekują na źródła.
+- Physical Fitness oraz Nutrition, Hydration and Recovery: po trzy oryginalne kolokwia A/B/C, łącznie 6 nowych wersji, 72 pozycje banku zdań z angielską wskazówką, 6 tekstów czytania, 6 tekstów z lukami, 24 T/F i 24 MC. Całość 90/108 wersji. Brakuje 18 kolokwiów dla pozostałych 6 rozdziałów semestru 7. Teksty fikcyjne, edukacja językowa, bez zaleceń medycznych czy operacyjnych. Weryfikacja dydaktyczna i terminologiczna pozostaje konieczna.
+- CSS, silniki punktacji, gramatyka, nawigacja, powtórki, manifest, ikony i podpisy bez zmian. Poprawiono oznaczenie rozbudowanej bazy w nagłówkach semestrów 5 i 7; aktualizacja historii i cache.
+- Testy: Node 640 zestawów semestru 7 i 600 arkuszy sześciu nowych wersji PASS; support mock PASS; Chromium in-memory 6 nowych pełnych arkuszy 390px i nawigacja 30 jednostek (72 wersje rozszerzenia) PASS. Nie powtarzano pełnego testu 9000 arkuszy ani poprzednich 84 pełnych przebiegów UI. Porównanie z ZIP: wcześniejsze 84 wersje, rekordy słownictwa i CSS/silniki zachowane. HTTP, Safari, PWA/offline, fizyczne urządzenia i zatwierdzenie dydaktyczne otwarte.
+- Bazowy commit 1ec4a6e51855f6742d98265fea131bb4975a6e16; poprzednia publikacja potwierdzona. Następna misja: dokończenie 18 arkuszy HUMANITAS.

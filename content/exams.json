@@ -9844,6 +9844,732 @@
           ]
         }
       ]
+    },
+    "s7-01": {
+      "gaps": [
+        {
+          "termId": "s7-01-001",
+          "prompt": "The academy assesses ___ during training. (Meaning: overall physical ability to perform tasks.)"
+        },
+        {
+          "termId": "s7-01-002",
+          "prompt": "The test measures ___. (Meaning: ability to sustain activity using oxygen.)"
+        },
+        {
+          "termId": "s7-01-003",
+          "prompt": "The programme includes exercises for ___. (Meaning: ability to generate muscular force.)"
+        },
+        {
+          "termId": "s7-01-004",
+          "prompt": "The instructor explained ___. (Meaning: ability of muscles to sustain repeated effort.)"
+        },
+        {
+          "termId": "s7-01-005",
+          "prompt": "The study examines ___ during physical work. (Meaning: strain associated with exposure to heat.)"
+        },
+        {
+          "termId": "s7-01-006",
+          "prompt": "The research measured ___. (Meaning: load on the circulatory system.)"
+        },
+        {
+          "termId": "s7-01-007",
+          "prompt": "The lecture describes the firefighter as an ___. (Meaning: worker with athletic occupational demands.)"
+        },
+        {
+          "termId": "s7-01-008",
+          "prompt": "The candidates completed a ___. (Meaning: test of physical abilities.)"
+        },
+        {
+          "termId": "s7-01-009",
+          "prompt": "The warm-up includes exercises for ___. (Meaning: range and freedom of movement.)"
+        },
+        {
+          "termId": "s7-01-010",
+          "prompt": "The programme allows time for ___. (Meaning: restoration of capacity after exertion.)"
+        },
+        {
+          "termId": "s7-01-011",
+          "prompt": "The study compared the ___ of different tasks. (Meaning: physical demands of a particular task.)"
+        },
+        {
+          "termId": "s7-01-012",
+          "prompt": "The candidates received information about the ___. (Meaning: specified benchmark for fitness.)"
+        },
+        {
+          "termId": "s7-01-013",
+          "prompt": "The report compares the ___ of two rescue roles. (Meaning: requirements associated with a job.)"
+        },
+        {
+          "termId": "s7-01-014",
+          "prompt": "The physiology lecture examines ___ during demanding work. (Meaning: physical effort.)"
+        },
+        {
+          "termId": "s7-01-015",
+          "prompt": "The study records ___ as a separate variable. (Meaning: temperature inside the body.)"
+        },
+        {
+          "termId": "s7-01-016",
+          "prompt": "The module links ___ with heat exposure. (Meaning: regulation of body temperature.)"
+        },
+        {
+          "termId": "s7-01-017",
+          "prompt": "The sports scientist explains ___ using a graph. (Meaning: exercise threshold associated with increased anaerobic contribution.)"
+        },
+        {
+          "termId": "s7-01-018",
+          "prompt": "The worksheet distinguishes ___ from resting values. (Meaning: highest heart rate attainable.)"
+        },
+        {
+          "termId": "s7-01-019",
+          "prompt": "The assessment identifies ___ as a possible health concern. (Meaning: insufficient body water.)"
+        },
+        {
+          "termId": "s7-01-020",
+          "prompt": "The training plan treats ___ as a long-term objective. (Meaning: preparedness for operational work.)"
+        },
+        {
+          "termId": "s7-01-021",
+          "prompt": "The personnel file contains the ___. (Meaning: yearly evaluation of fitness.)"
+        },
+        {
+          "termId": "s7-01-022",
+          "prompt": "Candidates must ___ specified for their assessment. (Meaning: satisfy the specified lower benchmark.)"
+        },
+        {
+          "termId": "s7-01-023",
+          "prompt": "The handbook explains what it means to ___. (Meaning: achieve a successful test result.)"
+        },
+        {
+          "termId": "s7-01-024",
+          "prompt": "The policy describes what happens when candidates ___. (Meaning: not achieve a successful test result.)"
+        },
+        {
+          "termId": "s7-01-025",
+          "prompt": "The lecture introduces ___ as a welfare concept. (Meaning: support and recovery arrangements at an incident.)"
+        },
+        {
+          "termId": "s7-01-026",
+          "prompt": "The comparison considers the weight of ___. (Meaning: clothes designed to protect the wearer.)"
+        },
+        {
+          "termId": "s7-01-027",
+          "prompt": "The instructor schedules a ___ for the group. (Meaning: evaluation of physical abilities.)"
+        },
+        {
+          "termId": "s7-01-028",
+          "prompt": "The graph includes ___ as a baseline measure. (Meaning: heart rate at rest.)"
+        },
+        {
+          "termId": "s7-01-029",
+          "prompt": "The equipment inventory includes a ___. (Meaning: vest with added mass.)"
+        },
+        {
+          "termId": "s7-01-030",
+          "prompt": "The assessment sheet lists a ___ as a separate event. (Meaning: fitness task involving moving a hose.)"
+        },
+        {
+          "termId": "s7-01-031",
+          "prompt": "The timetable includes an ___ in the sports hall. (Meaning: agility run around a marked envelope-shaped course.)"
+        },
+        {
+          "termId": "s7-01-032",
+          "prompt": "The campus map identifies the ___. (Meaning: facility for smoke-related training.)"
+        },
+        {
+          "termId": "s7-01-033",
+          "prompt": "The interview describes the work of a ___. (Meaning: colleague who provides fitness instruction.)"
+        },
+        {
+          "termId": "s7-01-034",
+          "prompt": "The diagram illustrates how clothing affects ___ exchange. (Meaning: heat produced or contained in the body.)"
+        },
+        {
+          "termId": "s7-01-035",
+          "prompt": "The graph shows whether the readings ___. (Meaning: move back towards initial values.)"
+        },
+        {
+          "termId": "s7-01-036",
+          "prompt": "The occupational health seminar reviews the term ___. (Meaning: unexpected acute cardiac occurrence.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "Understanding a fitness report",
+          "cloze": "The assessment document distinguishes [[s7-01-001]] (overall physical ability) from its individual components. The table records [[s7-01-002]] (oxygen-based exercise capacity), [[s7-01-003]] (ability to generate force) and [[s7-01-004]] (ability to sustain muscular effort). It also includes [[s7-01-009]] (range of movement). A second page identifies the [[s7-01-012]] (required benchmark) and the date of the [[s7-01-021]] (yearly evaluation). The final paragraph describes [[s7-01-020]] (preparedness for operational work) as a broader objective than a single score.",
+          "readingTitle": "Understanding a fitness report",
+          "reading": "An academy tutor asked a group of cadets to review a fictional fitness assessment report. The original report contained separate results for endurance, strength and mobility, but the summary gave only one overall score. Several students initially assumed that a high score demonstrated equal ability in every category. The tutor showed them that two candidates with the same overall score had different component results. The group then produced a revised summary that described the individual categories without ranking the candidates. The tutor also explained that an academic language exercise could not establish whether a person was medically fit for duty. The final document contained a short explanation of this limitation and a reference to the original results table.",
+          "tf": [
+            {
+              "prompt": "The report contained individual component results.",
+              "answer": "True",
+              "feedback": "Endurance, strength and mobility were recorded separately."
+            },
+            {
+              "prompt": "The two candidates had identical results in every category.",
+              "answer": "False",
+              "feedback": "They had different component results."
+            },
+            {
+              "prompt": "The revised summary ranked the candidates.",
+              "answer": "False",
+              "feedback": "The students deliberately avoided ranking them."
+            },
+            {
+              "prompt": "The final document mentioned a limitation of the exercise.",
+              "answer": "True",
+              "feedback": "It explained that the task could not establish medical fitness."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was a single score insufficient?",
+              "answer": "It did not show differences between component results.",
+              "options": [
+                "It did not show differences between component results.",
+                "It was missing from the original report.",
+                "It measured only resting heart rate."
+              ],
+              "feedback": "The same total could hide different results."
+            },
+            {
+              "prompt": "What did the group revise?",
+              "answer": "The written summary of the report.",
+              "options": [
+                "The written summary of the report.",
+                "The official medical criteria.",
+                "The candidates’ recorded results."
+              ],
+              "feedback": "They revised the summary, not the underlying data."
+            },
+            {
+              "prompt": "What could the task not establish?",
+              "answer": "Medical fitness for duty.",
+              "options": [
+                "Medical fitness for duty.",
+                "The number of categories in the report.",
+                "Whether the report had a table."
+              ],
+              "feedback": "The tutor explicitly limited the purpose of the task."
+            },
+            {
+              "prompt": "What was the main academic aim?",
+              "answer": "Accurate interpretation and description of results.",
+              "options": [
+                "Accurate interpretation and description of results.",
+                "Changing fitness test regulations.",
+                "Designing a medical treatment programme."
+              ],
+              "feedback": "The students practised reporting individual results precisely."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Heat and the language of physiology",
+          "cloze": "A physiology poster uses [[s7-01-015]] (internal body temperature) and [[s7-01-034]] (heat in the body) as separate labels. It defines [[s7-01-016]] (temperature regulation) and [[s7-01-005]] (strain caused by heat exposure). A second diagram identifies [[s7-01-006]] (load on the circulatory system), [[s7-01-019]] (insufficient body water) and [[s7-01-014]] (physical effort). The accompanying graph includes [[s7-01-028]] (heart rate at rest) as its initial reading.",
+          "readingTitle": "Heat and the language of physiology",
+          "reading": "During a classroom seminar, two students compared fictional graphs illustrating physiological responses to physical work. One graph used time on the horizontal axis, while the other showed categories of activity. A student initially wrote that both graphs demonstrated exactly the same change in body temperature. Her partner noticed that the second graph actually represented heart rate. They amended the caption and explained which variable each figure displayed. Their tutor approved the correction but asked them to remove a sentence claiming that the graphs could predict the health of every firefighter. The data had been created for a language lesson and did not represent a medical study. The final captions accurately named the variables and stated the educational purpose of the figures.",
+          "tf": [
+            {
+              "prompt": "Both graphs measured body temperature.",
+              "answer": "False",
+              "feedback": "The second graph represented heart rate."
+            },
+            {
+              "prompt": "One graph used time on its horizontal axis.",
+              "answer": "True",
+              "feedback": "The passage explicitly identifies this axis."
+            },
+            {
+              "prompt": "The tutor requested removal of a general health claim.",
+              "answer": "True",
+              "feedback": "The data could not predict every firefighter’s health."
+            },
+            {
+              "prompt": "The figures came from a real medical study.",
+              "answer": "False",
+              "feedback": "They were created for a language lesson."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What error did the partner identify?",
+              "answer": "A graph had been described using the wrong variable.",
+              "options": [
+                "A graph had been described using the wrong variable.",
+                "The graph contained no labels.",
+                "The figures were printed in the wrong order."
+              ],
+              "feedback": "The second graph showed heart rate rather than temperature."
+            },
+            {
+              "prompt": "Why was the general claim removed?",
+              "answer": "The classroom data did not support it.",
+              "options": [
+                "The classroom data did not support it.",
+                "The tutor disliked graphs.",
+                "The students had not calculated a total score."
+              ],
+              "feedback": "The figures were fictional educational data."
+            },
+            {
+              "prompt": "What did the final captions do?",
+              "answer": "Identified the variables and stated the purpose.",
+              "options": [
+                "Identified the variables and stated the purpose.",
+                "Prescribed a fitness programme.",
+                "Replaced the figures with medical advice."
+              ],
+              "feedback": "The captions named the variables and educational purpose."
+            },
+            {
+              "prompt": "Which skill did the students demonstrate?",
+              "answer": "Distinguishing measured variables from unsupported conclusions.",
+              "options": [
+                "Distinguishing measured variables from unsupported conclusions.",
+                "Selecting candidates for employment.",
+                "Conducting a clinical trial."
+              ],
+              "feedback": "They corrected the interpretation and limited their claims."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "The assessment information desk",
+          "cloze": "At an open day, the display introduces the [[s7-01-008]] (evaluation by physical tasks). Visitors can ask about a [[s7-01-029]] (vest with added mass), a [[s7-01-030]] (hose-moving assessment task) and an [[s7-01-031]] (agility course). The schedule identifies the [[s7-01-032]] (facility for smoke training). A [[s7-01-033]] (colleague providing fitness instruction) explains the terminology. The leaflet states that candidates must [[s7-01-022]] (satisfy the lower benchmark) to [[s7-01-023]] (achieve a successful result).",
+          "readingTitle": "The assessment information desk",
+          "reading": "A university information desk prepared a bilingual leaflet for prospective cadets. The first draft mixed names of assessment tasks with names of equipment and facilities. As a result, some readers could not tell whether a weighted vest was an assessment category or an item of equipment. A sports instructor and a language teacher reviewed the leaflet together. They created separate headings for activities, equipment and locations, and added a short note directing readers to the current official assessment requirements. The new leaflet did not list numerical pass marks because the staff wanted applicants to consult the applicable official information. During the open day, visitors could ask about unfamiliar English expressions without being asked to perform any assessment tasks.",
+          "tf": [
+            {
+              "prompt": "The first leaflet separated equipment and activities clearly.",
+              "answer": "False",
+              "feedback": "It mixed the categories."
+            },
+            {
+              "prompt": "Two specialists reviewed the draft.",
+              "answer": "True",
+              "feedback": "A sports instructor and a language teacher reviewed it."
+            },
+            {
+              "prompt": "The new leaflet included numerical pass marks.",
+              "answer": "False",
+              "feedback": "It directed readers to current official requirements instead."
+            },
+            {
+              "prompt": "Visitors could ask about English terminology.",
+              "answer": "True",
+              "feedback": "The desk was available for questions."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What confused readers?",
+              "answer": "Assessment tasks, equipment and facilities were grouped together.",
+              "options": [
+                "Assessment tasks, equipment and facilities were grouped together.",
+                "The leaflet was available only online.",
+                "Every task had a numerical score."
+              ],
+              "feedback": "The first draft mixed categories."
+            },
+            {
+              "prompt": "How was the problem corrected?",
+              "answer": "By organising information under separate headings.",
+              "options": [
+                "By organising information under separate headings.",
+                "By deleting the English terminology.",
+                "By adding new assessment tasks."
+              ],
+              "feedback": "The reviewers created three headings."
+            },
+            {
+              "prompt": "Where should applicants find current requirements?",
+              "answer": "In the applicable official information.",
+              "options": [
+                "In the applicable official information.",
+                "In the fictional examples alone.",
+                "In the visitors’ questions."
+              ],
+              "feedback": "The leaflet directed readers to official requirements."
+            },
+            {
+              "prompt": "What happened at the desk?",
+              "answer": "Visitors asked language questions.",
+              "options": [
+                "Visitors asked language questions.",
+                "All visitors took a fitness assessment.",
+                "Staff issued medical certificates."
+              ],
+              "feedback": "The desk provided information rather than testing."
+            }
+          ]
+        }
+      ]
+    },
+    "s7-02": {
+      "gaps": [
+        {
+          "termId": "s7-02-001",
+          "prompt": "The study measured daily ___. (Meaning: energy used by the body.)"
+        },
+        {
+          "termId": "s7-02-002",
+          "prompt": "The nutrition lecturer explained a ___. (Meaning: energy intake below expenditure.)"
+        },
+        {
+          "termId": "s7-02-003",
+          "prompt": "Protein is a ___. (Meaning: major dietary nutrient.)"
+        },
+        {
+          "termId": "s7-02-004",
+          "prompt": "The study assessed ___ before exercise. (Meaning: current level of body hydration.)"
+        },
+        {
+          "termId": "s7-02-005",
+          "prompt": "The lecture discusses ___ during prolonged exercise. (Meaning: restoration of electrolytes.)"
+        },
+        {
+          "termId": "s7-02-006",
+          "prompt": "The table compares the ___ of several foods. (Meaning: index of blood glucose response to carbohydrate-containing food.)"
+        },
+        {
+          "termId": "s7-02-007",
+          "prompt": "The meal contains ___ ingredients. (Meaning: rich in nutrients.)"
+        },
+        {
+          "termId": "s7-02-008",
+          "prompt": "The seminar discusses a ___. (Meaning: diet containing a suitable variety of nutrients.)"
+        },
+        {
+          "termId": "s7-02-009",
+          "prompt": "The researchers measured ___ after meals. (Meaning: feeling of fullness.)"
+        },
+        {
+          "termId": "s7-02-010",
+          "prompt": "The participants recorded their ___. (Meaning: amount of liquid consumed.)"
+        },
+        {
+          "termId": "s7-02-011",
+          "prompt": "The lesson explains the verb ___ in a nutrition context. (Meaning: restore a supply.)"
+        },
+        {
+          "termId": "s7-02-012",
+          "prompt": "The students planned a ___ as a classroom activity. (Meaning: meal associated with post-exertion recovery.)"
+        },
+        {
+          "termId": "s7-02-013",
+          "prompt": "The nutrition diagram labels ___ in the body. (Meaning: energy reserves.)"
+        },
+        {
+          "termId": "s7-02-014",
+          "prompt": "The study records ___ separately from height. (Meaning: mass of the body.)"
+        },
+        {
+          "termId": "s7-02-015",
+          "prompt": "The students compare the ___ of two sample menus. (Meaning: relative proportions of major nutrients.)"
+        },
+        {
+          "termId": "s7-02-016",
+          "prompt": "The article distinguishes ___ from portion size. (Meaning: nutrients relative to energy content.)"
+        },
+        {
+          "termId": "s7-02-017",
+          "prompt": "The inventory lists ___ and other drinks separately. (Meaning: water without added ingredients.)"
+        },
+        {
+          "termId": "s7-02-018",
+          "prompt": "The debate considers claims made on an ___ label. (Meaning: drink marketed for stimulation or energy.)"
+        },
+        {
+          "termId": "s7-02-019",
+          "prompt": "The worksheet asks students to identify examples of ___. (Meaning: food made with extensive industrial processing.)"
+        },
+        {
+          "termId": "s7-02-020",
+          "prompt": "The logistics exercise includes a ___ in its inventory. (Meaning: mobile facility for preparing meals.)"
+        },
+        {
+          "termId": "s7-02-021",
+          "prompt": "The planning document lists the ___. (Meaning: provision of potable water.)"
+        },
+        {
+          "termId": "s7-02-022",
+          "prompt": "The catering schedule includes a ___ for the crew. (Meaning: meal served warm.)"
+        },
+        {
+          "termId": "s7-02-023",
+          "prompt": "The inspection report describes the ___. (Meaning: cooking facility at a fire station.)"
+        },
+        {
+          "termId": "s7-02-024",
+          "prompt": "The interview examines ___ as part of station life. (Meaning: cooking together.)"
+        },
+        {
+          "termId": "s7-02-025",
+          "prompt": "The exercise report identifies the team responsible for ___. (Meaning: organisational provision of resources.)"
+        },
+        {
+          "termId": "s7-02-026",
+          "prompt": "The students discuss what the expression ___ means. (Meaning: without excess.)"
+        },
+        {
+          "termId": "s7-02-027",
+          "prompt": "The glossary defines ___ without diagnosing its cause. (Meaning: digestive discomfort.)"
+        },
+        {
+          "termId": "s7-02-028",
+          "prompt": "The label identifies the product as a ___. (Meaning: product intended to supplement the diet.)"
+        },
+        {
+          "termId": "s7-02-029",
+          "prompt": "The station survey records a ___ near the canteen. (Meaning: machine dispensing snacks or drinks.)"
+        },
+        {
+          "termId": "s7-02-030",
+          "prompt": "The crew uses a ___ for communal groceries. (Meaning: pooled money for shared purchases.)"
+        },
+        {
+          "termId": "s7-02-031",
+          "prompt": "The survey defines a ___ before reporting results. (Meaning: person who uses something regularly.)"
+        },
+        {
+          "termId": "s7-02-032",
+          "prompt": "The research summary compares ___ and active groups. (Meaning: characterised by little physical activity.)"
+        },
+        {
+          "termId": "s7-02-033",
+          "prompt": "The seminar distinguishes ___ from physical fitness. (Meaning: management of body mass.)"
+        },
+        {
+          "termId": "s7-02-034",
+          "prompt": "Each debate team has an opportunity to ___. (Meaning: respond to an opposing claim.)"
+        },
+        {
+          "termId": "s7-02-035",
+          "prompt": "The task asks students to explain what may ___ performance. (Meaning: affect something adversely.)"
+        },
+        {
+          "termId": "s7-02-036",
+          "prompt": "The advertisement describes the product as a ___, but the claim requires evidence. (Meaning: product or method intended to improve performance.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "Comparing nutrition research",
+          "cloze": "The report records [[s7-02-001]] (energy used) and [[s7-02-014]] (body mass). The glossary defines [[s7-02-002]] (intake below expenditure) and [[s7-02-003]] (major dietary nutrient). A table shows the [[s7-02-015]] (relative proportions of major nutrients) and discusses [[s7-02-016]] (nutrients relative to energy content). The questionnaire also records [[s7-02-009]] (feeling of fullness) and [[s7-02-010]] (amount of liquid consumed).",
+          "readingTitle": "Comparing nutrition research",
+          "reading": "A nutrition lecturer gave the class two fictional summaries of workplace food surveys. One summary reported the number of meals purchased, while the other described the types of food available in a station kitchen. The students were asked to decide which conclusions the summaries supported. At first, one group claimed that the number of purchased meals proved that the employees had a balanced diet. Another group pointed out that the survey did not record everything the employees ate. They agreed to replace the claim with a more limited statement about purchasing patterns. The lecturer then asked them to identify any missing information and to explain the difference between food availability and individual consumption. The final discussion focused on interpreting evidence rather than prescribing diets.",
+          "tf": [
+            {
+              "prompt": "Both summaries measured exactly the same variable.",
+              "answer": "False",
+              "feedback": "One concerned purchases, the other availability."
+            },
+            {
+              "prompt": "A group initially inferred a balanced diet from purchasing data.",
+              "answer": "True",
+              "feedback": "That claim was made in the discussion."
+            },
+            {
+              "prompt": "The surveys recorded everything employees ate.",
+              "answer": "False",
+              "feedback": "This information was missing."
+            },
+            {
+              "prompt": "The final task concerned the interpretation of evidence.",
+              "answer": "True",
+              "feedback": "The lecturer focused on evidence, not dietary prescriptions."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was the initial claim too strong?",
+              "answer": "The survey did not record total food consumption.",
+              "options": [
+                "The survey did not record total food consumption.",
+                "The summaries contained no numbers.",
+                "The station had no kitchen."
+              ],
+              "feedback": "Purchase counts do not establish overall consumption."
+            },
+            {
+              "prompt": "What replaced the original claim?",
+              "answer": "A limited statement about purchasing patterns.",
+              "options": [
+                "A limited statement about purchasing patterns.",
+                "An individual diet plan.",
+                "A claim about every employee’s health."
+              ],
+              "feedback": "The students narrowed their interpretation."
+            },
+            {
+              "prompt": "What did the second summary describe?",
+              "answer": "Types of food available in a station kitchen.",
+              "options": [
+                "Types of food available in a station kitchen.",
+                "Individual sleep records.",
+                "Clinical test results."
+              ],
+              "feedback": "The passage identifies availability as its topic."
+            },
+            {
+              "prompt": "What was the academic purpose?",
+              "answer": "Distinguishing evidence from unsupported inference.",
+              "options": [
+                "Distinguishing evidence from unsupported inference.",
+                "Selecting dietary supplements.",
+                "Calculating a medical treatment."
+              ],
+              "feedback": "The final discussion was about evidence."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Planning a crew catering display",
+          "cloze": "A logistics poster lists the [[s7-02-020]] (mobile meal preparation facility), the [[s7-02-021]] (provision of potable water) and the [[s7-02-022]] (meal served warm). At the station, the [[s7-02-023]] (cooking facility) is associated with [[s7-02-024]] (cooking together). The inventory distinguishes [[s7-02-017]] (water without additives) from other drinks. The report describes [[s7-02-025]] (provision of resources) and the [[s7-02-030]] (pooled money for groceries).",
+          "readingTitle": "Planning a crew catering display",
+          "reading": "For a language exhibition, a group designed a fictional catering plan for a training event. Their draft identified a kitchen, a storage area and a contact person, but did not explain who was responsible for each resource. During a peer review, another group suggested adding a column for responsibilities and a column for delivery status. The designers accepted the suggestion because visitors would otherwise struggle to distinguish planned items from items already available. They also replaced a vague heading, food and drink, with separate headings for meals and water supplies. The final poster used the same fictional quantities as the first draft. No nutritional recommendations were added, since the exhibition was intended to demonstrate clear logistical communication.",
+          "tf": [
+            {
+              "prompt": "The original draft identified a contact person.",
+              "answer": "True",
+              "feedback": "A contact person was listed."
+            },
+            {
+              "prompt": "The review suggested two additional columns.",
+              "answer": "True",
+              "feedback": "The suggested columns concerned responsibility and delivery status."
+            },
+            {
+              "prompt": "The revised poster changed the fictional quantities.",
+              "answer": "False",
+              "feedback": "The quantities remained unchanged."
+            },
+            {
+              "prompt": "The exhibition provided individual nutritional recommendations.",
+              "answer": "False",
+              "feedback": "It focused on logistical communication."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was unclear in the first draft?",
+              "answer": "Who was responsible for each resource.",
+              "options": [
+                "Who was responsible for each resource.",
+                "The language of the exhibition.",
+                "The number of visitors expected."
+              ],
+              "feedback": "Resource responsibilities were missing."
+            },
+            {
+              "prompt": "Why add delivery status?",
+              "answer": "To distinguish planned items from available items.",
+              "options": [
+                "To distinguish planned items from available items.",
+                "To calculate everyone’s diet.",
+                "To remove the inventory."
+              ],
+              "feedback": "The review addressed the difference between plans and availability."
+            },
+            {
+              "prompt": "How was the vague heading improved?",
+              "answer": "Meals and water supplies received separate headings.",
+              "options": [
+                "Meals and water supplies received separate headings.",
+                "The heading was translated into Latin.",
+                "The quantities were doubled."
+              ],
+              "feedback": "The new headings separated the categories."
+            },
+            {
+              "prompt": "What was the main goal?",
+              "answer": "Clear logistical communication.",
+              "options": [
+                "Clear logistical communication.",
+                "A medical assessment of staff.",
+                "A competition between catering companies."
+              ],
+              "feedback": "The final sentence identifies the purpose."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Evaluating a product claim",
+          "cloze": "In the debate, students compare an [[s7-02-018]] (drink marketed for energy) with a [[s7-02-028]] (product intended to supplement the diet). The glossary defines [[s7-02-006]] (index of blood glucose response), [[s7-02-004]] (current hydration level) and [[s7-02-005]] (restoration of electrolytes). A label describes an ingredient as [[s7-02-007]] (rich in nutrients). The discussion considers [[s7-02-027]] (digestive discomfort) and the phrase [[s7-02-026]] (without excess).",
+          "readingTitle": "Evaluating a product claim",
+          "reading": "The English class reviewed three fictional product labels as a critical reading activity. Each label contained a description of its ingredients and a promotional claim. The first group copied the claims into a summary without distinguishing them from the ingredient descriptions. The second group highlighted the promotional language and asked what evidence would be needed to evaluate it. Their teacher reminded them that the exercise did not establish whether any particular product was suitable for an individual. The groups then prepared a comparison table with headings for stated ingredients, advertised effects and questions requiring further evidence. The final table contained no recommendation to purchase or use a product. Its purpose was to practise precise vocabulary and recognise the difference between information and advertising.",
+          "tf": [
+            {
+              "prompt": "Each label contained a promotional claim.",
+              "answer": "True",
+              "feedback": "The labels included ingredient descriptions and claims."
+            },
+            {
+              "prompt": "The first group distinguished claims from ingredients immediately.",
+              "answer": "False",
+              "feedback": "It initially copied the claims without that distinction."
+            },
+            {
+              "prompt": "The teacher established which product was medically suitable.",
+              "answer": "False",
+              "feedback": "The teacher explicitly limited the exercise."
+            },
+            {
+              "prompt": "The final table included questions about evidence.",
+              "answer": "True",
+              "feedback": "One heading concerned questions requiring further evidence."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why did the second group highlight certain phrases?",
+              "answer": "To identify promotional language.",
+              "options": [
+                "To identify promotional language.",
+                "To select a product for purchase.",
+                "To hide the ingredient list."
+              ],
+              "feedback": "The group separated advertising from information."
+            },
+            {
+              "prompt": "What did the comparison table include?",
+              "answer": "Ingredients, advertised effects and evidence questions.",
+              "options": [
+                "Ingredients, advertised effects and evidence questions.",
+                "A list of prescribed doses.",
+                "A ranking of individual medical risks."
+              ],
+              "feedback": "These were the three headings."
+            },
+            {
+              "prompt": "What limitation did the teacher explain?",
+              "answer": "The exercise could not establish individual suitability.",
+              "options": [
+                "The exercise could not establish individual suitability.",
+                "The labels could not be read in English.",
+                "The class could not use tables."
+              ],
+              "feedback": "Suitability was outside the task’s purpose."
+            },
+            {
+              "prompt": "What skill was practised?",
+              "answer": "Critical reading of product information.",
+              "options": [
+                "Critical reading of product information.",
+                "Medical prescribing.",
+                "Commercial product design."
+              ],
+              "feedback": "The final paragraph states the reading objective."
+            }
+          ]
+        }
+      ]
     }
   }
 }
