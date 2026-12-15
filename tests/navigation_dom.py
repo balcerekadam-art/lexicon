@@ -9,7 +9,7 @@ with sync_playwright() as p:
  sources=[]
  for name in ('engine.js','exam-engine.js','exam-ui.js','interface.js','support.js','main.js'):
   sources.append(re.sub(r'^import .*?;\n','',(root/'app'/name).read_text(),flags=re.M).replace('export ','').replace("if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)",'void 0'))
- data={n:json.loads((root/'content'/f'{n}.json').read_text()) for n in ('script','grammar','exams')}
+ data={n:json.loads((root/'content'/f'{n}.json').read_text()) for n in ('script','grammar','exams','script-expansion')}
  page.evaluate('(data)=>{window.fetch=async path=>({ok:true,json:async()=>data[path.split("/").pop().split(".")[0]]})}',data);page.evaluate('(src)=>{const s=document.createElement("script");s.type="module";s.textContent=src;document.body.appendChild(s)}','\n'.join(sources));page.locator('.home-module').first.wait_for()
  def go(route):
   page.evaluate('(route)=>location.hash=route',route)

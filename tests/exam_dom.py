@@ -8,7 +8,7 @@ with sync_playwright() as p:
  sources=[]
  for name in ('engine.js','exam-engine.js','exam-ui.js','interface.js','support.js','main.js'):
   sources.append(re.sub(r'^import .*?;\n','',(root/'app'/name).read_text(),flags=re.M).replace('export ','').replace("if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)",'void 0'))
- data={n:json.loads((root/'content'/f'{n}.json').read_text()) for n in ('script','grammar','exams')}
+ data={n:json.loads((root/'content'/f'{n}.json').read_text()) for n in ('script','grammar','exams','script-expansion')}
  page.evaluate('(data)=>{window.fetch=async path=>({ok:true,json:async()=>data[path.split("/").pop().split(".")[0]]})}',data);page.evaluate('(src)=>{const s=document.createElement("script");s.type="module";s.textContent=src;document.body.appendChild(s)}','\n'.join(sources)+'\nwindow.__testBuildExam=buildExam;');page.locator('.home-module').first.wait_for();page.locator('#language-switch [data-lang=en]').click();page.get_by_role('heading',name='SCRIPT',exact=True).wait_for()
  result=page.evaluate('''async data=>{
  const check=(v,m)=>{if(!v)throw Error(m)};const el=s=>document.querySelector(s);const click=s=>{check(el(s),s);el(s).click()};const go=async h=>{if(location.hash==='#'+h)return;await new Promise(resolve=>{window.addEventListener('hashchange',()=>resolve(),{once:true});location.hash=h})};const count=s=>document.querySelectorAll(s).length;

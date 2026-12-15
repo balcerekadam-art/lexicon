@@ -13,3 +13,6 @@ SHOWCASE: Polish-default UI, PL/EN language selector, improved navigation and ho
 FOUNDATION: guide, install and about links; credit “Inspired by magnificent work of J.W.”; local en-GB speech when available; targeted vocabulary revision in Training Centre from practice and submitted exam A–C errors. Two successive correct answers retire a term. No cross-device sync. Run `node tests/support.test.mjs` and `python tests/foundation_dom.py`.
 
 NAVIGATION: direct Home shortcut beside Back on all subpages, including flashcards. In-app Home, Back and brand links ask before leaving an unsubmitted examination. Run `python tests/navigation_dom.py`.
+
+### BUILD 001.7 — KNOWLEDGE v0.7
+First independent starter vocabulary wave for semesters 3, 4, 5 and 7 (30 units, 360 terms). Existing semester 1 and 18 practice examinations remain unchanged. New examinations and extended vocabulary are in development. UI frozen by owner. Designed by Adam Balcerek for Studium Języków Obcych APoż. Run `node tests/expansion.test.mjs` and `python tests/expansion_dom.py` for expansion checks (in-memory Chromium).
