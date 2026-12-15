@@ -1,5 +1,5 @@
 # LEXICON | Project Bible
-**v0.15 · 2026-12-15 · HUMANITAS**
+**v0.16 · 2026-12-15 · HUMANITAS COMPLETE**
 English for Fire & Safety Professionals
 
 ## 01. Wizja i tożsamość
@@ -450,3 +450,14 @@ Bazowy commit main: `9d862e0d732c5b8296b51ce96da732439f9592f8`. Zachować dział
 - CSS, silniki punktacji, gramatyka, nawigacja, powtórki, manifest, ikony i podpisy bez zmian. Poprawiono oznaczenie rozbudowanej bazy w nagłówkach semestrów 5 i 7; aktualizacja historii i cache.
 - Testy: Node 640 zestawów semestru 7 i 600 arkuszy sześciu nowych wersji PASS; support mock PASS; Chromium in-memory 6 nowych pełnych arkuszy 390px i nawigacja 30 jednostek (72 wersje rozszerzenia) PASS. Nie powtarzano pełnego testu 9000 arkuszy ani poprzednich 84 pełnych przebiegów UI. Porównanie z ZIP: wcześniejsze 84 wersje, rekordy słownictwa i CSS/silniki zachowane. HTTP, Safari, PWA/offline, fizyczne urządzenia i zatwierdzenie dydaktyczne otwarte.
 - Bazowy commit 1ec4a6e51855f6742d98265fea131bb4975a6e16; poprzednia publikacja potwierdzona. Następna misja: dokończenie 18 arkuszy HUMANITAS.
+
+
+---
+
+## Aktualizacja 15.12.2026 — BUILD 001.14 / HUMANITAS COMPLETE (Project Bible v0.16)
+
+- Właściciel zatwierdził kontynuację. Zamrożony wygląd D-032, podpisy, nawigacja, silniki punktacji, gramatyka, synteza i indywidualne powtórki zachowane.
+- Zweryfikowano spis treści i zakres Vocabulary Reference rozdziałów 3–8 prywatnego skryptu Fire University Part 7 (drukowane s. 21–56). Dodano 18 autorskich arkuszy A/B/C dla Occupational Hazards, Mental Health, Human Factors, Sleep, Shift Work and Fatigue, Teamwork and Crew Resource Management oraz Leadership and Duty of Care. 216 pozycji B opartych na istniejących autorskich zdaniach i angielskich wskazówkach, 18 tekstów z lukami, 18 odrębnych tekstów czytania (114–123 słowa), 72 T/F oraz 72 MC. Teksty fikcyjne, ćwiczenia rozumienia terminologii, dokumentów, wnioskowania i komunikacji; nie porady medyczne, prawne ani operacyjne. Nie reprodukowano źródłowych tekstów, ćwiczeń ani kluczy.
+- Wszystkie 36 dostępnych jednostek posiadają teraz 3 wersje kolokwium, 108/108 w ustalonym planie (18+27+21+18+24). Baza niezmieniona: 1439 pozycji, 951 Essential, 5 semestrów. Semestry 2/6 czekają na źródło. Ukończenie planu technicznego nie oznacza pełnej realizacji sylabusów ani zatwierdzenia akademickiego; potrzebna ocena terminologii, trudności, dystraktorów i jakości dydaktycznej.
+- Node syntax PASS; 1800 nowych generowanych arkuszy PASS; support mock PASS. Chromium in-memory: 18 nowych pełnych arkuszy 390 px, 30 rozszerzonych jednostek i 90 wersji kolokwiów rozszerzenia, podpis PL/EN PASS. Pełny test 10800 arkuszy przekroczył limit wykonania, niezaliczony w tym wydaniu; nie powtarzano 90 wcześniejszych pełnych przebiegów UI. Porównanie poprzednich 90 banków/wersji, słownictwa, CSS, silników, gramatyki, ikon i manifestu PASS. Rzeczywiste HTTP/Safari/PWA/offline, fizyczne urządzenia i niezależna weryfikacja dydaktyczna otwarte.
+- Bazowy commit f4457b0de1443f24c861f06cd37780da969bb00b; publikację HUMANITAS potwierdzono. Wydanie lokalne v0.14 przygotowane do chronionej publikacji. Następna misja: WORLD OF GRAMMAR, po ustaleniu zakresu i kolejności rozwoju; utrzymać zgodność z sylabusami, design lock i rozdzielenie danych od kodu.

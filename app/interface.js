@@ -28,3 +28,5 @@ labels.set('001.11 · Prometheus — expanded Semester 5 vocabulary and first pr
 labels.set('001.12 · Prometheus Complete — all Semester 5 practice exams','001.12 · Prometheus Complete — komplet próbnych kolokwiów semestru 5');
 
 labels.set('001.13 · Humanitas — expanded Semester 7 and first practice exams','001.13 · Humanitas — rozbudowa semestru 7 i pierwsze próbne kolokwia');
+
+labels.set('001.14 · Humanitas Complete — all 108 planned practice exams','001.14 · Humanitas Complete — wszystkie 108 zaplanowanych próbnych kolokwiów');

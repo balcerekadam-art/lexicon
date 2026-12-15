@@ -36,3 +36,8 @@ All six Semester 5 units now have A/B/C papers (18 in Semester 5; 84 overall). 1
 ### BUILD 001.13 — HUMANITAS v0.13
 
 Semester 7 vocabulary expanded by 192 independent entries (128 Essential); six new Physical Fitness and Nutrition, Hydration and Recovery practice papers. Total: 1439 positions / 951 Essential, 90 examination versions. Remaining 18 Semester 7 versions pending. Existing content and frozen design preserved. Targeted Node and in-memory Chromium tests passed; academic review and real-device validation pending.
+
+
+### BUILD 001.14 — HUMANITAS COMPLETE v0.14
+
+All 36 available units now have A/B/C practice papers (108/108 planned, including 24 Semester 7 papers). 18 original reading and cloze passages, 216 contextual items with English cues. 1439 vocabulary positions / 951 Essential unchanged. Earlier content and frozen design preserved. Targeted Node and in-memory Chromium tests passed; full engine run timed out. Academic review and real-device validation pending. Next: World of Grammar.

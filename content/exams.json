@@ -10570,6 +10570,2184 @@
           ]
         }
       ]
+    },
+    "s7-03": {
+      "gaps": [
+        {
+          "termId": "s7-03-001",
+          "prompt": "The assessment identifies an ___. (Meaning: source of harm connected with work.)"
+        },
+        {
+          "termId": "s7-03-002",
+          "prompt": "The chemical label identifies a ___. (Meaning: agent capable of causing cancer.)"
+        },
+        {
+          "termId": "s7-03-003",
+          "prompt": "The research investigates ___. (Meaning: contact with harmful agents through work.)"
+        },
+        {
+          "termId": "s7-03-004",
+          "prompt": "The laboratory detected a ___ in the sample. (Meaning: unwanted substance present in a sample.)"
+        },
+        {
+          "termId": "s7-03-005",
+          "prompt": "The sample contained ___. (Meaning: black carbon residue from burning.)"
+        },
+        {
+          "termId": "s7-03-006",
+          "prompt": "The study measured airborne ___. (Meaning: very small solid particles.)"
+        },
+        {
+          "termId": "s7-03-007",
+          "prompt": "The unit revised its ___ procedures. (Meaning: removal of contamination.)"
+        },
+        {
+          "termId": "s7-03-008",
+          "prompt": "The lecture examines ___ prevention. (Meaning: illness caused by workplace conditions.)"
+        },
+        {
+          "termId": "s7-03-009",
+          "prompt": "The research concerns noise-related ___. (Meaning: reduced ability to hear.)"
+        },
+        {
+          "termId": "s7-03-010",
+          "prompt": "The programme includes ___. (Meaning: tests intended to detect possible illness.)"
+        },
+        {
+          "termId": "s7-03-011",
+          "prompt": "The report describes a ___. (Meaning: injury involving muscles bones or joints.)"
+        },
+        {
+          "termId": "s7-03-012",
+          "prompt": "The study investigated ___ from contaminated equipment. (Meaning: release of gases from a material.)"
+        },
+        {
+          "termId": "s7-03-013",
+          "prompt": "The inspection record distinguishes ___ from clean equipment. (Meaning: equipment carrying unwanted substances.)"
+        },
+        {
+          "termId": "s7-03-014",
+          "prompt": "The science diagram identifies ___ as one route of exposure. (Meaning: uptake through the skin.)"
+        },
+        {
+          "termId": "s7-03-015",
+          "prompt": "The occupational health lecture discusses ___ as an exposure route. (Meaning: breathing in.)"
+        },
+        {
+          "termId": "s7-03-016",
+          "prompt": "The questionnaire asks whether workers may ___ harmful substances. (Meaning: come into contact with a hazard.)"
+        },
+        {
+          "termId": "s7-03-017",
+          "prompt": "The report explains the classification ___. (Meaning: classified as causing cancer in people.)"
+        },
+        {
+          "termId": "s7-03-018",
+          "prompt": "The training programme includes ___. (Meaning: cleanliness practices following a fire.)"
+        },
+        {
+          "termId": "s7-03-019",
+          "prompt": "The glossary distinguishes ___ from other cleaning terms. (Meaning: initial removal of bulk contamination.)"
+        },
+        {
+          "termId": "s7-03-020",
+          "prompt": "The equipment register includes ___. (Meaning: equipment protecting the ears.)"
+        },
+        {
+          "termId": "s7-03-021",
+          "prompt": "The personnel record includes a ___. (Meaning: regular examination by a doctor.)"
+        },
+        {
+          "termId": "s7-03-022",
+          "prompt": "The brochure identifies the ___ as a specialist. (Meaning: doctor specialising in health at work.)"
+        },
+        {
+          "termId": "s7-03-023",
+          "prompt": "The policy identifies ___ as a medical assessment topic. (Meaning: capacity to perform service duties.)"
+        },
+        {
+          "termId": "s7-03-024",
+          "prompt": "The risk register describes measures intended to ___. (Meaning: limit contact with harmful agents.)"
+        },
+        {
+          "termId": "s7-03-025",
+          "prompt": "The scientific report refers to ___ in smoke. (Meaning: poisonous chemical substances.)"
+        },
+        {
+          "termId": "s7-03-026",
+          "prompt": "The equipment catalogue illustrates a ___. (Meaning: garment covering head and neck for protection.)"
+        },
+        {
+          "termId": "s7-03-027",
+          "prompt": "The vehicle diagram labels the ___. (Meaning: vehicle compartment occupied by the team.)"
+        },
+        {
+          "termId": "s7-03-028",
+          "prompt": "The medical glossary distinguishes ___ from acute conditions. (Meaning: long-lasting rather than acute.)"
+        },
+        {
+          "termId": "s7-03-029",
+          "prompt": "The inventory lists ___ under hygiene supplies. (Meaning: cloths used for cleaning.)"
+        },
+        {
+          "termId": "s7-03-030",
+          "prompt": "The laboratory report refers to ___. (Meaning: class of organic compounds containing multiple aromatic rings.)"
+        },
+        {
+          "termId": "s7-03-031",
+          "prompt": "The comparative law seminar discusses ___ in different jurisdictions. (Meaning: laws creating a presumption of a connection between disease and work.)"
+        },
+        {
+          "termId": "s7-03-032",
+          "prompt": "The fictional injury report records a suspected ___. (Meaning: ligament injury.)"
+        },
+        {
+          "termId": "s7-03-033",
+          "prompt": "The glossary distinguishes a ___ from a sprain. (Meaning: muscle or tendon injury.)"
+        },
+        {
+          "termId": "s7-03-034",
+          "prompt": "The floor plan identifies the ___. (Meaning: rooms used for staff living.)"
+        },
+        {
+          "termId": "s7-03-035",
+          "prompt": "The historical incident summary mentions ___. (Meaning: remains burning slowly without flames.)"
+        },
+        {
+          "termId": "s7-03-036",
+          "prompt": "The law worksheet refers to the ___ without reproducing it. (Meaning: official country-level register of work-related diseases.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "Recording exposure rather than assuming illness",
+          "cloze": "The training file distinguishes an [[s7-03-001]] (work-related source of harm) from [[s7-03-003]] (contact with hazards at work). It describes [[s7-03-015]] (breathing substances in) and [[s7-03-014]] (uptake through the skin) as exposure routes. The laboratory glossary includes [[s7-03-005]] (black carbon residue) and [[s7-03-006]] (fine solid particles). The report also distinguishes a [[s7-03-002]] (cancer-causing agent) from an [[s7-03-008]] (disease linked to work).",
+          "readingTitle": "Recording exposure rather than assuming illness",
+          "reading": "A fictional fire service introduced an exposure register for staff returning from incidents. The register recorded the type of incident, the tasks performed and whether equipment was visibly contaminated. A researcher reviewing the first month's records noticed that the forms did not contain measurements of individual exposure. Several entries also lacked information about the duration of the tasks. The researcher therefore rejected the suggestion that the register could establish the medical condition of each firefighter. Instead, she described it as a useful starting point for investigating patterns and identifying missing information. The service agreed to revise the form and to discuss the findings with occupational health specialists. The register was not intended to replace medical assessment.",
+          "tf": [
+            {
+              "prompt": "The register recorded tasks performed.",
+              "answer": "True",
+              "feedback": "Tasks were among the recorded details."
+            },
+            {
+              "prompt": "Individual exposure measurements appeared on every form.",
+              "answer": "False",
+              "feedback": "The forms did not contain such measurements."
+            },
+            {
+              "prompt": "Some records omitted the duration of tasks.",
+              "answer": "True",
+              "feedback": "Several entries lacked duration information."
+            },
+            {
+              "prompt": "The register was designed to replace medical assessment.",
+              "answer": "False",
+              "feedback": "The final sentence explicitly rejects that purpose."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why did the researcher reject the proposed medical conclusion?",
+              "answer": "The records could not establish individual health conditions.",
+              "options": [
+                "The records could not establish individual health conditions.",
+                "The records described only non-fire duties.",
+                "The researcher had not read the register."
+              ],
+              "feedback": "The register contained incomplete exposure information, not medical assessments."
+            },
+            {
+              "prompt": "What did the service agree to change?",
+              "answer": "The reporting form.",
+              "options": [
+                "The reporting form.",
+                "The medical qualifications of all employees.",
+                "The definition of an incident."
+              ],
+              "feedback": "It agreed to revise the form."
+            },
+            {
+              "prompt": "What was the register's potential value?",
+              "answer": "Identifying patterns and information gaps.",
+              "options": [
+                "Identifying patterns and information gaps.",
+                "Proving that every exposure was harmless.",
+                "Diagnosing illness without further evidence."
+              ],
+              "feedback": "The researcher identified these two uses."
+            },
+            {
+              "prompt": "Who would discuss the findings with the service?",
+              "answer": "Occupational health specialists.",
+              "options": [
+                "Occupational health specialists.",
+                "Equipment suppliers only.",
+                "The general public at an open meeting."
+              ],
+              "feedback": "The specialists are mentioned in the final part."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "The equipment inventory",
+          "cloze": "The equipment register identifies [[s7-03-013]] (equipment carrying contamination) and lists a [[s7-03-026]] (head and neck protective garment) and [[s7-03-020]] (devices that protect the ears). The vehicle diagram labels the [[s7-03-027]] (compartment occupied by personnel). A separate inventory records [[s7-03-029]] (cleaning cloths) in the [[s7-03-034]] (rooms used for staff living). The glossary distinguishes [[s7-03-007]] (removal of contamination) from [[s7-03-019]] (initial removal of bulk contamination).",
+          "readingTitle": "The equipment inventory",
+          "reading": "During a language lesson, two groups compared fictional equipment inventories from different stations. The first inventory listed the location and condition of each item. The second recorded only how many items the station owned. Both lists included protective clothing, but neither recorded personal exposure to noise or chemicals. The students initially disagreed about which inventory was more useful. Their tutor explained that the answer depended on the question being investigated. For locating equipment, the first list provided more detail. For a simple comparison of stock levels, the second list was sufficient. The groups then prepared a short recommendation for improving the documentation. They were reminded not to infer the effectiveness of protective equipment from an inventory alone.",
+          "tf": [
+            {
+              "prompt": "The second inventory included item condition.",
+              "answer": "False",
+              "feedback": "It recorded quantities only."
+            },
+            {
+              "prompt": "Both inventories mentioned protective clothing.",
+              "answer": "True",
+              "feedback": "The passage says both lists included it."
+            },
+            {
+              "prompt": "Neither list recorded individual exposure.",
+              "answer": "True",
+              "feedback": "Noise and chemical exposure data were absent."
+            },
+            {
+              "prompt": "The tutor said an inventory proved protection was effective.",
+              "answer": "False",
+              "feedback": "The students were warned against that inference."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Which inventory helped with locating items?",
+              "answer": "The first inventory.",
+              "options": [
+                "The first inventory.",
+                "The second inventory.",
+                "Neither inventory contained locations."
+              ],
+              "feedback": "The first recorded item locations."
+            },
+            {
+              "prompt": "Why was the second list still useful?",
+              "answer": "It supported a comparison of stock quantities.",
+              "options": [
+                "It supported a comparison of stock quantities.",
+                "It measured noise exposure.",
+                "It assessed individual medical fitness."
+              ],
+              "feedback": "It recorded how many items were owned."
+            },
+            {
+              "prompt": "What did the groups produce?",
+              "answer": "A recommendation on documentation.",
+              "options": [
+                "A recommendation on documentation.",
+                "A new clothing design.",
+                "A medical certificate."
+              ],
+              "feedback": "They prepared a short recommendation."
+            },
+            {
+              "prompt": "What principle guided the comparison?",
+              "answer": "Usefulness depends on the question being asked.",
+              "options": [
+                "Usefulness depends on the question being asked.",
+                "The longest list is always the most accurate.",
+                "Inventories eliminate the need for other evidence."
+              ],
+              "feedback": "The tutor explained that the purpose matters."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Understanding occupational health records",
+          "cloze": "A fictional health file contains [[s7-03-010]] (checks for possible disease) and a [[s7-03-021]] (regular examination by a doctor). An [[s7-03-022]] (doctor specialising in health at work) discusses [[s7-03-023]] (capacity to serve). The terminology lesson distinguishes [[s7-03-009]] (reduced ability to hear) from a [[s7-03-011]] (injury involving muscles, bones or joints). It also contrasts a [[s7-03-032]] (ligament injury) with a [[s7-03-033]] (muscle or tendon injury).",
+          "readingTitle": "Understanding occupational health records",
+          "reading": "An occupational health seminar examined three fictional records. One was a general workplace risk assessment, another was an anonymised summary of reported injuries, and the third was a blank medical examination form. The lecturer asked the students to identify the purpose of each document rather than interpret individual health results. A student suggested combining all three records into a single public spreadsheet. The group identified a problem: information collected for one purpose might be unsuitable for another, and personal medical information required particular care. Their revised proposal kept the document types separate and used only anonymous totals for a classroom presentation. The lecturer praised the distinction between describing workplace risks and making statements about an individual's fitness for service.",
+          "tf": [
+            {
+              "prompt": "The class examined three different document types.",
+              "answer": "True",
+              "feedback": "The passage lists all three."
+            },
+            {
+              "prompt": "The medical form contained completed personal results.",
+              "answer": "False",
+              "feedback": "It was blank."
+            },
+            {
+              "prompt": "The original proposal was adopted unchanged.",
+              "answer": "False",
+              "feedback": "The proposal was revised."
+            },
+            {
+              "prompt": "The final presentation used anonymous totals.",
+              "answer": "True",
+              "feedback": "Only anonymous totals were proposed."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the focus of the seminar?",
+              "answer": "Understanding the purpose of documents.",
+              "options": [
+                "Understanding the purpose of documents.",
+                "Diagnosing injuries from records.",
+                "Choosing a new medical examination procedure."
+              ],
+              "feedback": "The lecturer asked students to identify document purposes."
+            },
+            {
+              "prompt": "What problem did the class identify?",
+              "answer": "Different purposes and sensitive information require care.",
+              "options": [
+                "Different purposes and sensitive information require care.",
+                "The documents contained no English vocabulary.",
+                "All documents had identical contents."
+              ],
+              "feedback": "The group discussed purpose and privacy."
+            },
+            {
+              "prompt": "How did the revised proposal handle the records?",
+              "answer": "It kept the document types separate.",
+              "options": [
+                "It kept the document types separate.",
+                "It published individual medical results.",
+                "It discarded all workplace risk information."
+              ],
+              "feedback": "The revised proposal separated them."
+            },
+            {
+              "prompt": "What distinction did the lecturer praise?",
+              "answer": "Workplace risk descriptions versus individual fitness statements.",
+              "options": [
+                "Workplace risk descriptions versus individual fitness statements.",
+                "Written versus printed examinations.",
+                "Noise versus chemical labels only."
+              ],
+              "feedback": "This is stated at the end."
+            }
+          ]
+        }
+      ]
+    },
+    "s7-04": {
+      "gaps": [
+        {
+          "termId": "s7-04-001",
+          "prompt": "The seminar examines ___. (Meaning: stress associated with operational duties.)"
+        },
+        {
+          "termId": "s7-04-002",
+          "prompt": "The crew was offered support after a ___. (Meaning: especially distressing event.)"
+        },
+        {
+          "termId": "s7-04-003",
+          "prompt": "The research focuses on ___. (Meaning: stress building up over time.)"
+        },
+        {
+          "termId": "s7-04-004",
+          "prompt": "The workshop explored ___. (Meaning: psychological capacity to adapt.)"
+        },
+        {
+          "termId": "s7-04-005",
+          "prompt": "The psychologist discussed a ___. (Meaning: way of managing stress.)"
+        },
+        {
+          "termId": "s7-04-006",
+          "prompt": "The survey examines ___ among emergency workers. (Meaning: work-related exhaustion syndrome.)"
+        },
+        {
+          "termId": "s7-04-007",
+          "prompt": "The organisation provides ___. (Meaning: assistance from colleagues.)"
+        },
+        {
+          "termId": "s7-04-008",
+          "prompt": "The counsellor explained ___. (Meaning: protection of private information.)"
+        },
+        {
+          "termId": "s7-04-009",
+          "prompt": "The campaign aims to reduce ___. (Meaning: negative social judgement.)"
+        },
+        {
+          "termId": "s7-04-010",
+          "prompt": "The commander discussed staff ___. (Meaning: overall welfare.)"
+        },
+        {
+          "termId": "s7-04-011",
+          "prompt": "The employee received a ___. (Meaning: direction to a specialist.)"
+        },
+        {
+          "termId": "s7-04-012",
+          "prompt": "The leaflet explains how to seek ___. (Meaning: assistance from qualified specialists.)"
+        },
+        {
+          "termId": "s7-04-013",
+          "prompt": "The reading describes ___ as a topic in occupational psychology. (Meaning: feeling emotionally depleted.)"
+        },
+        {
+          "termId": "s7-04-014",
+          "prompt": "The fictional questionnaire includes ___ among reported concerns. (Meaning: disrupted sleep.)"
+        },
+        {
+          "termId": "s7-04-015",
+          "prompt": "The seminar distinguishes ___ from a formal diagnosis. (Meaning: stress following trauma.)"
+        },
+        {
+          "termId": "s7-04-016",
+          "prompt": "The glossary explains the psychological meaning of ___. (Meaning: intrusive reliving of an experience.)"
+        },
+        {
+          "termId": "s7-04-017",
+          "prompt": "The case study mentions ___ without attempting to diagnose it. (Meaning: difficulty initiating or maintaining sleep.)"
+        },
+        {
+          "termId": "s7-04-018",
+          "prompt": "The group identifies a possible ___ in a fictional workplace. (Meaning: factor producing stress.)"
+        },
+        {
+          "termId": "s7-04-019",
+          "prompt": "The survey considers ___ alongside individual experiences. (Meaning: demands arising from the organisation.)"
+        },
+        {
+          "termId": "s7-04-020",
+          "prompt": "The brochure identifies a ___ as an appropriate source of advice. (Meaning: specialist in mental health.)"
+        },
+        {
+          "termId": "s7-04-021",
+          "prompt": "The fictional directory lists a ___. (Meaning: psychologist working within the service.)"
+        },
+        {
+          "termId": "s7-04-022",
+          "prompt": "The policy review describes the ___. (Meaning: organised arrangements for psychological assistance.)"
+        },
+        {
+          "termId": "s7-04-023",
+          "prompt": "The training discussion considers ways colleagues can ___. (Meaning: give assistance to others.)"
+        },
+        {
+          "termId": "s7-04-024",
+          "prompt": "The information leaflet explains that staff may ___. (Meaning: look for qualified assistance.)"
+        },
+        {
+          "termId": "s7-04-025",
+          "prompt": "The poster encourages personnel to ___. (Meaning: contact others to request assistance.)"
+        },
+        {
+          "termId": "s7-04-026",
+          "prompt": "The schedule includes an operational ___ after the exercise. (Meaning: structured review after an event.)"
+        },
+        {
+          "termId": "s7-04-027",
+          "prompt": "The lecture distinguishes ___ from routine operational review. (Meaning: specialist action addressing psychological needs.)"
+        },
+        {
+          "termId": "s7-04-028",
+          "prompt": "The dialogue illustrates what a ___ can mean to a colleague. (Meaning: willingness to listen attentively.)"
+        },
+        {
+          "termId": "s7-04-029",
+          "prompt": "In the fictional interview, a worker describes what it is like to ___. (Meaning: feel tense or uneasy.)"
+        },
+        {
+          "termId": "s7-04-030",
+          "prompt": "The discussion explores why some people find it hard to ___ after duty. (Meaning: mentally disengage from work.)"
+        },
+        {
+          "termId": "s7-04-031",
+          "prompt": "The partners agree to ___ their concerns in a private conversation. (Meaning: discuss something thoroughly.)"
+        },
+        {
+          "termId": "s7-04-032",
+          "prompt": "The seminar discusses how exposure to ___ can affect emergency personnel. (Meaning: pain and distress experienced by people.)"
+        },
+        {
+          "termId": "s7-04-033",
+          "prompt": "The poster challenges the idea that distress is a ___. (Meaning: fault in someone's personality.)"
+        },
+        {
+          "termId": "s7-04-034",
+          "prompt": "The interview includes the perspective of a ___. (Meaning: person coordinating emergency calls and dispatch.)"
+        },
+        {
+          "termId": "s7-04-035",
+          "prompt": "The language exercise contrasts a ___ with an irreversible condition. (Meaning: condition for which treatment is possible.)"
+        },
+        {
+          "termId": "s7-04-036",
+          "prompt": "The psychology glossary describes ___ as a term, not a diagnosis. (Meaning: reduced social contact.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "A confidential support directory",
+          "cloze": "The staff directory describes a [[s7-04-022]] (organised psychological assistance service) and identifies a [[s7-04-021]] (psychologist working within the service). It explains [[s7-04-008]] (protection of private information) and [[s7-04-011]] (direction to a specialist). The introduction contrasts [[s7-04-007]] (help from colleagues) with [[s7-04-012]] (help from trained specialists). The campaign discusses [[s7-04-009]] (negative social judgement) and staff [[s7-04-010]] (overall welfare).",
+          "readingTitle": "A confidential support directory",
+          "reading": "A fictional station reviewed the language of its staff support directory. The old edition contained contact details but did not explain the different roles of colleagues, managers and professional specialists. Some readers assumed that every conversation about stress would automatically become part of a formal personnel record. The editor asked a qualified specialist to check the revised wording, particularly the section explaining confidentiality and its limits. The new directory distinguished informal peer support from professional assessment and listed the appropriate contacts for each service. It also replaced judgemental descriptions with neutral language. A feedback questionnaire asked whether employees understood the directory, not whether they had used the services. The results were reported only as anonymous totals.",
+          "tf": [
+            {
+              "prompt": "The old edition explained every support role clearly.",
+              "answer": "False",
+              "feedback": "It contained contacts without explaining the roles."
+            },
+            {
+              "prompt": "Some readers misunderstood confidentiality.",
+              "answer": "True",
+              "feedback": "They assumed conversations automatically entered personnel records."
+            },
+            {
+              "prompt": "A qualified specialist reviewed the revised wording.",
+              "answer": "True",
+              "feedback": "The editor requested this review."
+            },
+            {
+              "prompt": "The questionnaire asked employees to disclose personal use of services.",
+              "answer": "False",
+              "feedback": "It asked about understanding the directory."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was missing from the old directory?",
+              "answer": "Explanations of different support roles.",
+              "options": [
+                "Explanations of different support roles.",
+                "All contact details.",
+                "The names of every employee."
+              ],
+              "feedback": "It contained contacts but lacked role explanations."
+            },
+            {
+              "prompt": "Why was a specialist consulted?",
+              "answer": "To check wording about confidentiality and its limits.",
+              "options": [
+                "To check wording about confidentiality and its limits.",
+                "To select employees for promotion.",
+                "To diagnose every questionnaire respondent."
+              ],
+              "feedback": "The consultation concerned revised language."
+            },
+            {
+              "prompt": "What distinction did the new directory make?",
+              "answer": "Informal peer support and professional assessment.",
+              "options": [
+                "Informal peer support and professional assessment.",
+                "Day and night shift equipment.",
+                "Different types of fire extinguishers."
+              ],
+              "feedback": "The new text distinguishes these support roles."
+            },
+            {
+              "prompt": "How were questionnaire results reported?",
+              "answer": "As anonymous totals.",
+              "options": [
+                "As anonymous totals.",
+                "As individual personnel files.",
+                "As medical diagnoses."
+              ],
+              "feedback": "The final sentence specifies anonymous totals."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Reading a workplace stress survey",
+          "cloze": "The psychology seminar distinguishes [[s7-04-001]] (stress associated with operational duties) from [[s7-04-003]] (stress accumulating over time). The glossary introduces a [[s7-04-018]] (factor that produces stress) and [[s7-04-019]] (demands arising from the organisation). The survey includes [[s7-04-013]] (feeling emotionally depleted), [[s7-04-014]] (disrupted sleep) and [[s7-04-036]] (reduced social contact). The lecturer treats [[s7-04-006]] (work-related exhaustion syndrome) as a topic requiring careful discussion.",
+          "readingTitle": "Reading a workplace stress survey",
+          "reading": "Students received a fictional survey summary about stress among emergency workers. It contained information about workload, perceived support and sleep difficulties. The survey did not include clinical interviews, and its author warned that the responses could not establish a diagnosis. During discussion, one group proposed describing all respondents who reported tiredness as suffering from burnout. Another group challenged that wording because tiredness alone did not justify the label. The class then rewrote the summary to distinguish reported experiences from clinical conclusions. Their tutor also asked them to consider organisational conditions rather than focus exclusively on individuals. The final document used cautious language and clearly stated the limitations of the survey. No participant was identified in the classroom material.",
+          "tf": [
+            {
+              "prompt": "The survey included clinical interviews.",
+              "answer": "False",
+              "feedback": "The text explicitly states that it did not."
+            },
+            {
+              "prompt": "Workload appeared in the survey summary.",
+              "answer": "True",
+              "feedback": "Workload was one of its topics."
+            },
+            {
+              "prompt": "The final document identified individual respondents.",
+              "answer": "False",
+              "feedback": "No participant was identified."
+            },
+            {
+              "prompt": "The class considered organisational conditions.",
+              "answer": "True",
+              "feedback": "The tutor requested this additional perspective."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was the burnout claim challenged?",
+              "answer": "Tiredness alone did not justify that conclusion.",
+              "options": [
+                "Tiredness alone did not justify that conclusion.",
+                "The survey asked no questions about sleep.",
+                "The class had confirmed all medical diagnoses."
+              ],
+              "feedback": "The group challenged the unsupported label."
+            },
+            {
+              "prompt": "What distinction did the rewritten summary make?",
+              "answer": "Reported experiences versus clinical conclusions.",
+              "options": [
+                "Reported experiences versus clinical conclusions.",
+                "Professional roles versus equipment types.",
+                "Physical fitness versus nutritional values."
+              ],
+              "feedback": "The class explicitly made that distinction."
+            },
+            {
+              "prompt": "What did the tutor ask the students to consider?",
+              "answer": "Organisational conditions.",
+              "options": [
+                "Organisational conditions.",
+                "The age of every respondent.",
+                "A prescription for each worker."
+              ],
+              "feedback": "The tutor widened the focus beyond individuals."
+            },
+            {
+              "prompt": "Which feature characterised the final document?",
+              "answer": "Cautious language and stated limitations.",
+              "options": [
+                "Cautious language and stated limitations.",
+                "Certainty about each person's diagnosis.",
+                "An omission of all survey findings."
+              ],
+              "feedback": "Both qualities are described near the end."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Language after a difficult incident",
+          "cloze": "The fictional case concerns a [[s7-04-002]] (particularly distressing event). The course distinguishes [[s7-04-015]] (stress following trauma) from a [[s7-04-016]] (intrusive reliving of an experience). The timetable includes a [[s7-04-026]] (structured review after an event) and identifies [[s7-04-027]] (specialist action addressing psychological needs). The glossary also explains [[s7-04-004]] (psychological capacity to adapt), a [[s7-04-005]] (way of managing stress) and a [[s7-04-020]] (specialist in mental health).",
+          "readingTitle": "Language after a difficult incident",
+          "reading": "A group of cadets analysed a fictional conversation between a dispatcher and a colleague following a difficult incident. The dispatcher said that it was hard to stop thinking about work. The colleague listened without making a diagnosis and asked whether the dispatcher wanted information about the service's support contacts. In the first draft of their written account, the students described the colleague as providing treatment. The tutor asked them to reconsider that word because the dialogue showed listening and sharing information, not professional treatment. They replaced it with a more accurate description of peer support. The lesson then compared an operational review with a separate psychological support conversation. Students were assessed on their language choices, not on their ability to offer clinical advice.",
+          "tf": [
+            {
+              "prompt": "The dispatcher found it easy to stop thinking about work.",
+              "answer": "False",
+              "feedback": "The dialogue describes the opposite difficulty."
+            },
+            {
+              "prompt": "The colleague offered to share information about support contacts.",
+              "answer": "True",
+              "feedback": "The colleague asked whether that information was wanted."
+            },
+            {
+              "prompt": "The students initially used the word treatment.",
+              "answer": "True",
+              "feedback": "The tutor asked them to reconsider this word."
+            },
+            {
+              "prompt": "The lesson tested the students' clinical competence.",
+              "answer": "False",
+              "feedback": "It assessed language choices instead."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was the word treatment inappropriate?",
+              "answer": "The dialogue showed listening and information sharing.",
+              "options": [
+                "The dialogue showed listening and information sharing.",
+                "The dispatcher was not an employee.",
+                "The conversation concerned equipment only."
+              ],
+              "feedback": "The text distinguishes informal support from professional treatment."
+            },
+            {
+              "prompt": "What replacement description did the class choose?",
+              "answer": "Peer support.",
+              "options": [
+                "Peer support.",
+                "Clinical diagnosis.",
+                "Disciplinary action."
+              ],
+              "feedback": "The students chose a more accurate description of peer support."
+            },
+            {
+              "prompt": "What two activities did the lesson compare?",
+              "answer": "Operational review and psychological support conversation.",
+              "options": [
+                "Operational review and psychological support conversation.",
+                "Fitness testing and medical screening.",
+                "Radio messages and equipment inventories."
+              ],
+              "feedback": "These are explicitly compared in the passage."
+            },
+            {
+              "prompt": "What did the colleague avoid doing?",
+              "answer": "Making a diagnosis.",
+              "options": [
+                "Making a diagnosis.",
+                "Listening to the dispatcher.",
+                "Mentioning support contacts."
+              ],
+              "feedback": "The colleague listened without diagnosing."
+            }
+          ]
+        }
+      ]
+    },
+    "s7-05": {
+      "gaps": [
+        {
+          "termId": "s7-05-001",
+          "prompt": "The course examines ___ in emergency work. (Meaning: study of human performance in systems.)"
+        },
+        {
+          "termId": "s7-05-002",
+          "prompt": "The exercise assesses ___. (Meaning: understanding of the current situation.)"
+        },
+        {
+          "termId": "s7-05-003",
+          "prompt": "The research investigates ___. (Meaning: mental processing demand.)"
+        },
+        {
+          "termId": "s7-05-004",
+          "prompt": "The case study illustrates ___. (Meaning: narrowed attention.)"
+        },
+        {
+          "termId": "s7-05-005",
+          "prompt": "The report discusses ___ without assigning automatic blame. (Meaning: mistake made by a person.)"
+        },
+        {
+          "termId": "s7-05-006",
+          "prompt": "The employee reported a ___. (Meaning: event that almost caused harm.)"
+        },
+        {
+          "termId": "s7-05-007",
+          "prompt": "The investigation considered the ___. (Meaning: underlying cause.)"
+        },
+        {
+          "termId": "s7-05-008",
+          "prompt": "The seminar explains the principles of a ___. (Meaning: fair approach to accountability and learning.)"
+        },
+        {
+          "termId": "s7-05-009",
+          "prompt": "The students discussed ___. (Meaning: judging the past using knowledge of the outcome.)"
+        },
+        {
+          "termId": "s7-05-010",
+          "prompt": "The investigation identified a ___. (Meaning: hidden systemic weakness.)"
+        },
+        {
+          "termId": "s7-05-011",
+          "prompt": "The safety course examines ___. (Meaning: overconfidence associated with familiarity.)"
+        },
+        {
+          "termId": "s7-05-012",
+          "prompt": "The exercise compares each participant's ___. (Meaning: internal representation of events.)"
+        },
+        {
+          "termId": "s7-05-013",
+          "prompt": "The case analysis distinguishes an ___ from a latent condition. (Meaning: immediate error at the point of activity.)"
+        },
+        {
+          "termId": "s7-05-014",
+          "prompt": "The simulation review describes ___ during a demanding exercise. (Meaning: excessive mental processing demand.)"
+        },
+        {
+          "termId": "s7-05-015",
+          "prompt": "The seminar contrasts a ___ with a learning-oriented approach. (Meaning: environment focused on accusing people.)"
+        },
+        {
+          "termId": "s7-05-016",
+          "prompt": "The course examines ___ under pressure. (Meaning: process of selecting a course of action.)"
+        },
+        {
+          "termId": "s7-05-017",
+          "prompt": "The report identifies ___ as a contributing factor. (Meaning: limited time for a task.)"
+        },
+        {
+          "termId": "s7-05-018",
+          "prompt": "The review notes that staff had ___. (Meaning: missing relevant details.)"
+        },
+        {
+          "termId": "s7-05-019",
+          "prompt": "The fictional incident report identifies an ___ without assigning a motive. (Meaning: action that compromises safety.)"
+        },
+        {
+          "termId": "s7-05-020",
+          "prompt": "The exercise asks learners to identify ___ in a report. (Meaning: indications of danger.)"
+        },
+        {
+          "termId": "s7-05-021",
+          "prompt": "The ethics lecture distinguishes ___ from an honest mistake. (Meaning: serious disregard for risk.)"
+        },
+        {
+          "termId": "s7-05-022",
+          "prompt": "The case discussion considers whether an ___ occurred. (Meaning: unintentional good-faith error.)"
+        },
+        {
+          "termId": "s7-05-023",
+          "prompt": "The diagram uses the ___ to illustrate weaknesses in multiple defences. (Meaning: model representing weaknesses in multiple defensive layers.)"
+        },
+        {
+          "termId": "s7-05-024",
+          "prompt": "The training document summarises an ___. (Meaning: review of operational activity.)"
+        },
+        {
+          "termId": "s7-05-025",
+          "prompt": "The transcript records ___ during a fictional exercise. (Meaning: messages exchanged by radio.)"
+        },
+        {
+          "termId": "s7-05-026",
+          "prompt": "The lecture examines how familiarity can create a ___. (Meaning: unjustified feeling of safety.)"
+        },
+        {
+          "termId": "s7-05-027",
+          "prompt": "The workplace report identifies ___ as a systemic issue. (Meaning: persistent shortage of staff.)"
+        },
+        {
+          "termId": "s7-05-028",
+          "prompt": "The tutor asks students to ___ from documented evidence. (Meaning: reach findings from evidence.)"
+        },
+        {
+          "termId": "s7-05-029",
+          "prompt": "The interview describes workers ___ of service delivery. (Meaning: directly involved in frontline work.)"
+        },
+        {
+          "termId": "s7-05-030",
+          "prompt": "The reviewer distinguishes what was known then from what is clear ___. (Meaning: looking back with later knowledge.)"
+        },
+        {
+          "termId": "s7-05-031",
+          "prompt": "The investigator avoids assuming that an individual must ___. (Meaning: be responsible for a mistake.)"
+        },
+        {
+          "termId": "s7-05-032",
+          "prompt": "The exercise identifies factors that may ___ an error. (Meaning: play a part in causing something.)"
+        },
+        {
+          "termId": "s7-05-033",
+          "prompt": "The essay describes experience as a ___ when it encourages overconfidence. (Meaning: something with both benefits and drawbacks.)"
+        },
+        {
+          "termId": "s7-05-034",
+          "prompt": "The fictional scenario records a ___ made with limited information. (Meaning: choice made quickly.)"
+        },
+        {
+          "termId": "s7-05-035",
+          "prompt": "The narrator describes a ___ that distracted the observer. (Meaning: detail that strongly attracts attention.)"
+        },
+        {
+          "termId": "s7-05-036",
+          "prompt": "The review examines how organisations can ___ reported incidents. (Meaning: gain knowledge from past events.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "A near-miss investigation",
+          "cloze": "The report describes a [[s7-05-006]] (event that almost caused harm) involving an [[s7-05-013]] (immediate error). The investigator also identifies a [[s7-05-010]] (hidden weakness) and a possible [[s7-05-007]] (underlying cause). The seminar contrasts a [[s7-05-008]] (fair approach to accountability) with a [[s7-05-015]] (environment focused on blaming). It warns against [[s7-05-009]] (judging with knowledge of the outcome) and discusses the [[s7-05-023]] (model of imperfect defensive layers).",
+          "readingTitle": "A near-miss investigation",
+          "reading": "A fictional training exercise ended without injury, but a report revealed that two teams had used different versions of the same planning document. The reviewer first considered whether a single person had made an error. Further investigation revealed that the electronic folder contained outdated copies with almost identical names. Several employees had previously raised questions about the filing system, but the issue had not been resolved. The reviewer therefore recorded both the immediate error and an organisational weakness. The final report recommended a separate examination of the document control process. It did not conclude that individual responsibility was irrelevant. Instead, it explained why identifying the person who selected a file was not sufficient to understand the incident.",
+          "tf": [
+            {
+              "prompt": "The exercise resulted in a reported injury.",
+              "answer": "False",
+              "feedback": "The exercise ended without injury."
+            },
+            {
+              "prompt": "The teams used different document versions.",
+              "answer": "True",
+              "feedback": "That difference prompted the review."
+            },
+            {
+              "prompt": "Concerns about the filing system had been raised before.",
+              "answer": "True",
+              "feedback": "Several employees had questioned it."
+            },
+            {
+              "prompt": "The report dismissed individual responsibility entirely.",
+              "answer": "False",
+              "feedback": "It explicitly did not do so."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What organisational weakness emerged?",
+              "answer": "Outdated files with confusingly similar names.",
+              "options": [
+                "Outdated files with confusingly similar names.",
+                "A complete absence of written documents.",
+                "A shortage of protective clothing."
+              ],
+              "feedback": "The electronic folder contained confusing versions."
+            },
+            {
+              "prompt": "Why was identifying one person insufficient?",
+              "answer": "The document system also contributed to the error.",
+              "options": [
+                "The document system also contributed to the error.",
+                "No employees had access to the folder.",
+                "The reviewer did not know which exercise occurred."
+              ],
+              "feedback": "The immediate error did not explain the underlying weakness."
+            },
+            {
+              "prompt": "What further review was recommended?",
+              "answer": "An examination of document control.",
+              "options": [
+                "An examination of document control.",
+                "A review of staff nutrition.",
+                "A medical screening programme."
+              ],
+              "feedback": "The final report specified the document control process."
+            },
+            {
+              "prompt": "What best describes the report's approach?",
+              "answer": "It considered individual and systemic factors.",
+              "options": [
+                "It considered individual and systemic factors.",
+                "It treated every error as intentional.",
+                "It ignored earlier concerns."
+              ],
+              "feedback": "Both levels of explanation were considered."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Different mental models",
+          "cloze": "The simulation assesses [[s7-05-002]] (understanding of the current situation) and compares each participant's [[s7-05-012]] (internal representation of events). It examines [[s7-05-003]] (mental processing demand) and [[s7-05-014]] (excessive processing demand). The discussion considers [[s7-05-004]] (narrowed attention) under [[s7-05-017]] (limited time). It also analyses [[s7-05-018]] (missing details) and [[s7-05-016]] (the process of selecting a course of action).",
+          "readingTitle": "Different mental models",
+          "reading": "In a classroom simulation, two groups were asked to interpret the same set of fictional incident messages. Both received identical information, but they organised it differently. One group arranged messages chronologically, while the other grouped them by topic. The first group noticed a change in conditions that the second group initially overlooked. The second group identified a contradiction between two messages more quickly. When the tutor asked the groups to exchange their notes, they discovered that each method had advantages and limitations. The exercise did not establish that one group was generally better at making decisions. Its purpose was to show how the presentation of information can affect attention and interpretation, even when the underlying information is unchanged.",
+          "tf": [
+            {
+              "prompt": "The groups received different original messages.",
+              "answer": "False",
+              "feedback": "Both received identical information."
+            },
+            {
+              "prompt": "One group organised messages by time.",
+              "answer": "True",
+              "feedback": "It arranged them chronologically."
+            },
+            {
+              "prompt": "The topic-based group identified a contradiction first.",
+              "answer": "True",
+              "feedback": "The text states that it did so more quickly."
+            },
+            {
+              "prompt": "The exercise proved that one group always made better decisions.",
+              "answer": "False",
+              "feedback": "The tutor did not draw that conclusion."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What differed between the two groups?",
+              "answer": "How they organised the information.",
+              "options": [
+                "How they organised the information.",
+                "The number of original messages.",
+                "The subject of the exercise."
+              ],
+              "feedback": "The information was identical; its organisation differed."
+            },
+            {
+              "prompt": "What did the chronological group notice?",
+              "answer": "A change in conditions.",
+              "options": [
+                "A change in conditions.",
+                "A contradiction before the other group.",
+                "An error in the tutor's instructions."
+              ],
+              "feedback": "The change was initially overlooked by the second group."
+            },
+            {
+              "prompt": "Why did the groups exchange notes?",
+              "answer": "To compare their interpretations and methods.",
+              "options": [
+                "To compare their interpretations and methods.",
+                "To replace the original messages with new ones.",
+                "To calculate physical fitness scores."
+              ],
+              "feedback": "The exchange exposed the strengths and limits of each approach."
+            },
+            {
+              "prompt": "What was the main lesson?",
+              "answer": "Information presentation affects attention and interpretation.",
+              "options": [
+                "Information presentation affects attention and interpretation.",
+                "Chronological lists are always superior.",
+                "Identical information guarantees identical conclusions."
+              ],
+              "feedback": "The purpose is stated in the final sentence."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Experience and judgement",
+          "cloze": "The seminar on [[s7-05-001]] (human performance in systems) considers [[s7-05-011]] (overconfidence arising from familiarity) and a [[s7-05-026]] (unjustified feeling of safety). The report records [[s7-05-020]] (indications of danger) before an [[s7-05-019]] (action that compromises safety). The lecturer distinguishes [[s7-05-021]] (serious disregard for risk) from an [[s7-05-022]] (unintentional good-faith error), asking how reviewers can [[s7-05-028]] (reach evidence-based findings) from the records.",
+          "readingTitle": "Experience and judgement",
+          "reading": "A fictional service asked experienced staff and recent recruits to review an anonymised set of training records. The experienced staff recognised several familiar patterns immediately. The recruits, however, asked questions about details that the experienced staff had treated as routine. During the discussion, the facilitator explained that familiarity could be valuable without making every familiar situation identical. The group identified a statement in one record that had been accepted without verification. They agreed that the review should distinguish the information available at the time from information discovered afterwards. The final learning note described the advantages of experience and the importance of questioning assumptions. It did not recommend replacing experienced staff with recruits or ignoring professional judgement.",
+          "tf": [
+            {
+              "prompt": "Both experienced staff and recruits took part.",
+              "answer": "True",
+              "feedback": "The service invited both groups."
+            },
+            {
+              "prompt": "The recruits accepted all routine details without question.",
+              "answer": "False",
+              "feedback": "They questioned details others treated as routine."
+            },
+            {
+              "prompt": "The review distinguished information available then from later findings.",
+              "answer": "True",
+              "feedback": "The group agreed to make this distinction."
+            },
+            {
+              "prompt": "The note recommended replacing experienced staff.",
+              "answer": "False",
+              "feedback": "The final sentence rejects that recommendation."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What advantage did the experienced staff demonstrate?",
+              "answer": "They recognised familiar patterns quickly.",
+              "options": [
+                "They recognised familiar patterns quickly.",
+                "They had access to extra records.",
+                "They never made assumptions."
+              ],
+              "feedback": "They recognised several patterns immediately."
+            },
+            {
+              "prompt": "What contribution did the recruits make?",
+              "answer": "They questioned apparently routine details.",
+              "options": [
+                "They questioned apparently routine details.",
+                "They proved experience had no value.",
+                "They removed the anonymised records."
+              ],
+              "feedback": "Their questions were valuable to the discussion."
+            },
+            {
+              "prompt": "Why distinguish earlier and later information?",
+              "answer": "To avoid judging decisions solely using knowledge gained afterwards.",
+              "options": [
+                "To avoid judging decisions solely using knowledge gained afterwards.",
+                "To conceal all later findings.",
+                "To eliminate individual judgement."
+              ],
+              "feedback": "The group wanted to distinguish what was known at the time."
+            },
+            {
+              "prompt": "What did the learning note emphasise?",
+              "answer": "Experience and the need to question assumptions.",
+              "options": [
+                "Experience and the need to question assumptions.",
+                "Recruitment without training.",
+                "A ban on professional judgement."
+              ],
+              "feedback": "The final note combined both considerations."
+            }
+          ]
+        }
+      ]
+    },
+    "s7-06": {
+      "gaps": [
+        {
+          "termId": "s7-06-001",
+          "prompt": "The survey measured ___ after night work. (Meaning: tiredness affecting capacity.)"
+        },
+        {
+          "termId": "s7-06-002",
+          "prompt": "The lecture explains ___. (Meaning: daily biological cycle.)"
+        },
+        {
+          "termId": "s7-06-003",
+          "prompt": "The study investigates ___. (Meaning: insufficient sleep.)"
+        },
+        {
+          "termId": "s7-06-004",
+          "prompt": "The students revised the concept of ___. (Meaning: accumulated sleep shortfall.)"
+        },
+        {
+          "termId": "s7-06-005",
+          "prompt": "The experiment measured ___. (Meaning: ability to remain attentive.)"
+        },
+        {
+          "termId": "s7-06-006",
+          "prompt": "The safety presentation discussed ___. (Meaning: very brief episode of sleep.)"
+        },
+        {
+          "termId": "s7-06-007",
+          "prompt": "The report examines the effects of ___. (Meaning: employment organised in shifts.)"
+        },
+        {
+          "termId": "s7-06-008",
+          "prompt": "The test measures ___. (Meaning: delay between stimulus and response.)"
+        },
+        {
+          "termId": "s7-06-009",
+          "prompt": "The study assessed ___ after prolonged wakefulness. (Meaning: reduced functioning.)"
+        },
+        {
+          "termId": "s7-06-010",
+          "prompt": "The information leaflet discusses ___. (Meaning: habits and conditions affecting sleep.)"
+        },
+        {
+          "termId": "s7-06-011",
+          "prompt": "The course introduces ___. (Meaning: sleep after a shortfall.)"
+        },
+        {
+          "termId": "s7-06-012",
+          "prompt": "The organisation reviewed its ___ policy. (Meaning: organised approach to tiredness at work.)"
+        },
+        {
+          "termId": "s7-06-013",
+          "prompt": "The rota shows who is assigned to the ___. (Meaning: overnight working period.)"
+        },
+        {
+          "termId": "s7-06-014",
+          "prompt": "The timetable records a ___ separately from duty hours. (Meaning: interval away from duty.)"
+        },
+        {
+          "termId": "s7-06-015",
+          "prompt": "The supervisor reviews the ___ with the team. (Meaning: schedule assigning personnel.)"
+        },
+        {
+          "termId": "s7-06-016",
+          "prompt": "The essay compares two examples of a ___. (Meaning: arrangement of working shifts.)"
+        },
+        {
+          "termId": "s7-06-017",
+          "prompt": "The policy explains the expression ___. (Meaning: capable of performing duties.)"
+        },
+        {
+          "termId": "s7-06-018",
+          "prompt": "The sleep lecture distinguishes ___ from general fatigue. (Meaning: temporary grogginess after waking.)"
+        },
+        {
+          "termId": "s7-06-019",
+          "prompt": "The article discusses a ___ as a topic in fatigue research. (Meaning: planned short sleep.)"
+        },
+        {
+          "termId": "s7-06-020",
+          "prompt": "The questionnaire includes a question about ___. (Meaning: consistent times for sleeping.)"
+        },
+        {
+          "termId": "s7-06-021",
+          "prompt": "The glossary defines a ___ without recommending its use. (Meaning: substance increasing arousal.)"
+        },
+        {
+          "termId": "s7-06-022",
+          "prompt": "The worksheet asks which factors may ___. (Meaning: reduce ability to perform a task.)"
+        },
+        {
+          "termId": "s7-06-023",
+          "prompt": "The seminar considers the difference between recovery and attempts to ___. (Meaning: hide signs of tiredness.)"
+        },
+        {
+          "termId": "s7-06-024",
+          "prompt": "The interview discusses why it can be difficult to ___ during long shifts. (Meaning: remain attentive.)"
+        },
+        {
+          "termId": "s7-06-025",
+          "prompt": "The fictional duty log records a ___ after midnight. (Meaning: dispatch to an incident.)"
+        },
+        {
+          "termId": "s7-06-026",
+          "prompt": "The diary covers an entire ___. (Meaning: complete period on duty.)"
+        },
+        {
+          "termId": "s7-06-027",
+          "prompt": "The interviewee describes trying to ___. (Meaning: make up lost sleep.)"
+        },
+        {
+          "termId": "s7-06-028",
+          "prompt": "The diagram illustrates the concept of the ___. (Meaning: internal biological timing system.)"
+        },
+        {
+          "termId": "s7-06-029",
+          "prompt": "The duty log distinguishes ___ from active calls. (Meaning: intervals without calls.)"
+        },
+        {
+          "termId": "s7-06-030",
+          "prompt": "The report describes an ___ in attention. (Meaning: unintentional brief interruption of attention.)"
+        },
+        {
+          "termId": "s7-06-031",
+          "prompt": "The graph identifies a ___ in recorded sleep time. (Meaning: considerable shortfall.)"
+        },
+        {
+          "termId": "s7-06-032",
+          "prompt": "The policy distinguishes a ___ from long-term arrangements. (Meaning: short-term action rather than lasting arrangement.)"
+        },
+        {
+          "termId": "s7-06-033",
+          "prompt": "The staff survey asks about opportunities for ___. (Meaning: adequate rest.)"
+        },
+        {
+          "termId": "s7-06-034",
+          "prompt": "The lecture examines behaviours described as ___. (Meaning: determined by biological processes.)"
+        },
+        {
+          "termId": "s7-06-035",
+          "prompt": "The interview describes how difficult it is to ___. (Meaning: remain awake without sleeping.)"
+        },
+        {
+          "termId": "s7-06-036",
+          "prompt": "The study discusses whether fatigue represents a ___. (Meaning: quantifiable danger to safe functioning.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "Understanding a fatigue study",
+          "cloze": "The study measures [[s7-06-001]] (tiredness affecting capacity) and [[s7-06-005]] (ability to remain attentive). The glossary distinguishes [[s7-06-003]] (insufficient sleep) from [[s7-06-004]] (accumulated sleep shortfall). A diagram illustrates [[s7-06-002]] (daily biological cycle). The researcher compares [[s7-06-008]] (delay before a response), [[s7-06-009]] (reduced functioning) and [[s7-06-006]] (a very brief episode of sleep).",
+          "readingTitle": "Understanding a fatigue study",
+          "reading": "A fictional research team compared reaction-time measurements taken at the beginning and end of a training day. Participants also completed a questionnaire about their perceived alertness. The researchers found that the two measures did not always tell the same story. Some participants described themselves as alert even when their recorded responses were slower than earlier in the day. The report therefore presented self-reported alertness and measured performance separately. It also explained that the study had not recorded every participant's sleep history. The researchers did not claim that their results applied to all emergency workers or every shift pattern. Instead, they suggested that a larger study should collect additional information before drawing broader conclusions about fatigue.",
+          "tf": [
+            {
+              "prompt": "Reaction time was measured at two points in the day.",
+              "answer": "True",
+              "feedback": "Measurements were taken at the start and end."
+            },
+            {
+              "prompt": "Self-reports always matched measured performance.",
+              "answer": "False",
+              "feedback": "The measures sometimes differed."
+            },
+            {
+              "prompt": "Every participant's complete sleep history was recorded.",
+              "answer": "False",
+              "feedback": "This information was incomplete."
+            },
+            {
+              "prompt": "The researchers proposed collecting more information.",
+              "answer": "True",
+              "feedback": "A larger study was suggested."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What discrepancy did researchers observe?",
+              "answer": "Some people felt alert despite slower measured responses.",
+              "options": [
+                "Some people felt alert despite slower measured responses.",
+                "All participants reported identical sleep times.",
+                "Questionnaires contained no responses."
+              ],
+              "feedback": "The subjective and measured results sometimes differed."
+            },
+            {
+              "prompt": "How were the two measures presented?",
+              "answer": "Separately.",
+              "options": [
+                "Separately.",
+                "As a single medical diagnosis.",
+                "Only as a combined average."
+              ],
+              "feedback": "The report kept them separate."
+            },
+            {
+              "prompt": "What information was missing?",
+              "answer": "Complete individual sleep histories.",
+              "options": [
+                "Complete individual sleep histories.",
+                "All reaction-time measurements.",
+                "The date of the training day only."
+              ],
+              "feedback": "The passage identifies incomplete sleep histories."
+            },
+            {
+              "prompt": "Why did the researchers avoid broader claims?",
+              "answer": "Their study had limitations.",
+              "options": [
+                "Their study had limitations.",
+                "They had proved all shift patterns identical.",
+                "They had no interest in fatigue."
+              ],
+              "feedback": "Additional evidence was needed before generalising."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Reading duty records",
+          "cloze": "The timetable shows the [[s7-06-015]] (schedule assigning staff) and identifies the [[s7-06-013]] (overnight working period). It also records a [[s7-06-014]] (interval away from duty) and the [[s7-06-026]] (complete duty period). The diary distinguishes [[s7-06-029]] (intervals without calls) from a [[s7-06-025]] (dispatch to an incident). The review compares [[s7-06-007]] (employment organised in shifts) and the overall [[s7-06-016]] (arrangement of shifts).",
+          "readingTitle": "Reading duty records",
+          "reading": "A group of students analysed fictional duty records from two stations. Both stations used the same scheduled shift length, but the records showed different levels of activity. At one station, several calls interrupted the recorded quiet periods. At the other, the log contained fewer calls. A student initially treated every quiet period as time spent asleep. The tutor pointed out that the duty logs recorded activity, not actual sleep. The group revised its table to describe call frequency and scheduled rest opportunities without estimating sleep duration. They also noted that the records covered only a short observation period. The final comparison was intended to practise accurate reporting, not determine which shift system was safest.",
+          "tf": [
+            {
+              "prompt": "Both stations had the same scheduled shift length.",
+              "answer": "True",
+              "feedback": "The passage states this explicitly."
+            },
+            {
+              "prompt": "The logs measured actual sleep duration.",
+              "answer": "False",
+              "feedback": "They recorded activity, not sleep."
+            },
+            {
+              "prompt": "One station had fewer calls than the other.",
+              "answer": "True",
+              "feedback": "The logs showed different activity levels."
+            },
+            {
+              "prompt": "The study established the safest shift system.",
+              "answer": "False",
+              "feedback": "That was not its intended purpose."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What assumption did the tutor challenge?",
+              "answer": "Every quiet period represented sleep.",
+              "options": [
+                "Every quiet period represented sleep.",
+                "The stations had different names.",
+                "Duty records can contain dates."
+              ],
+              "feedback": "The student had equated quiet periods with sleep."
+            },
+            {
+              "prompt": "What did the revised table report?",
+              "answer": "Call frequency and scheduled rest opportunities.",
+              "options": [
+                "Call frequency and scheduled rest opportunities.",
+                "Individual sleep diagnoses.",
+                "The exact sleep duration of every worker."
+              ],
+              "feedback": "These were the documented variables."
+            },
+            {
+              "prompt": "What was another limitation?",
+              "answer": "The short observation period.",
+              "options": [
+                "The short observation period.",
+                "No duty records were supplied.",
+                "The two stations used no shifts."
+              ],
+              "feedback": "The group explicitly noted the limited period."
+            },
+            {
+              "prompt": "What was the learning objective?",
+              "answer": "Accurate reporting of available evidence.",
+              "options": [
+                "Accurate reporting of available evidence.",
+                "Choosing a universally safe roster.",
+                "Recommending a stimulant."
+              ],
+              "feedback": "The final sentence states the objective."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Distinguishing fatigue terminology",
+          "cloze": "The course introduces [[s7-06-012]] (organised approach to fatigue) and [[s7-06-010]] (habits and conditions affecting sleep). The glossary distinguishes [[s7-06-011]] (sleep after a shortfall) from [[s7-06-018]] (temporary grogginess after waking). It identifies a [[s7-06-021]] (substance increasing arousal) and a [[s7-06-019]] (planned short sleep). The discussion compares attempts to [[s7-06-023]] (hide signs of tiredness) with opportunities for [[s7-06-033]] (adequate rest).",
+          "readingTitle": "Distinguishing fatigue terminology",
+          "reading": "A language tutor gave students three fictional extracts: a scientific abstract, a staff policy and an interview about fatigue. The abstract used technical terms for sleep and alertness, while the policy described organisational responsibilities. The interview contained informal expressions about feeling tired. Students were asked to identify which statements were observations, which were personal opinions and which belonged to an institutional policy. One group initially treated the interview as scientific evidence because the speaker had considerable experience. The tutor explained that experience could provide useful context without turning a personal account into a controlled study. The final exercise required students to rewrite informal expressions in neutral professional language while preserving the original meaning and source type.",
+          "tf": [
+            {
+              "prompt": "All three extracts belonged to the same genre.",
+              "answer": "False",
+              "feedback": "They were an abstract, a policy and an interview."
+            },
+            {
+              "prompt": "The policy concerned organisational responsibilities.",
+              "answer": "True",
+              "feedback": "This was its stated focus."
+            },
+            {
+              "prompt": "One group treated the interview as scientific evidence initially.",
+              "answer": "True",
+              "feedback": "The speaker's experience influenced that interpretation."
+            },
+            {
+              "prompt": "The tutor asked the students to change the meaning of the interview.",
+              "answer": "False",
+              "feedback": "The final task required preservation of meaning."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What distinguished the abstract?",
+              "answer": "Its technical scientific terminology.",
+              "options": [
+                "Its technical scientific terminology.",
+                "Its informal personal opinions.",
+                "Its list of individual duties only."
+              ],
+              "feedback": "The abstract used technical terms."
+            },
+            {
+              "prompt": "Why did the group overestimate the interview's evidential value?",
+              "answer": "The speaker had substantial experience.",
+              "options": [
+                "The speaker had substantial experience.",
+                "The interview was a controlled experiment.",
+                "The policy had no author."
+              ],
+              "feedback": "The speaker's experience led to the initial assumption."
+            },
+            {
+              "prompt": "What was the tutor's distinction?",
+              "answer": "Personal experience and controlled scientific evidence.",
+              "options": [
+                "Personal experience and controlled scientific evidence.",
+                "Written and spoken Polish only.",
+                "Long and short shift lengths."
+              ],
+              "feedback": "Experience is context, not necessarily controlled evidence."
+            },
+            {
+              "prompt": "What was required in the final rewrite?",
+              "answer": "Neutral language with the meaning and source type preserved.",
+              "options": [
+                "Neutral language with the meaning and source type preserved.",
+                "A new diagnosis for the speaker.",
+                "A new staffing policy."
+              ],
+              "feedback": "The exercise specified those requirements."
+            }
+          ]
+        }
+      ]
+    },
+    "s7-07": {
+      "gaps": [
+        {
+          "termId": "s7-07-001",
+          "prompt": "The course introduces ___. (Meaning: coordinating available crew resources.)"
+        },
+        {
+          "termId": "s7-07-002",
+          "prompt": "The simulation assessed ___. (Meaning: communication with confirmation.)"
+        },
+        {
+          "termId": "s7-07-003",
+          "prompt": "The workshop focused on ___. (Meaning: confident and respectful expression.)"
+        },
+        {
+          "termId": "s7-07-004",
+          "prompt": "The crew attended a ___. (Meaning: meeting before an activity.)"
+        },
+        {
+          "termId": "s7-07-005",
+          "prompt": "The exercise included a ___. (Meaning: repetition of a received message.)"
+        },
+        {
+          "termId": "s7-07-006",
+          "prompt": "The students evaluated ___ in the simulation. (Meaning: working together.)"
+        },
+        {
+          "termId": "s7-07-007",
+          "prompt": "The seminar examined the ___. (Meaning: difference in authority between ranks.)"
+        },
+        {
+          "termId": "s7-07-008",
+          "prompt": "The coordinator reviewed ___. (Meaning: assigning duties.)"
+        },
+        {
+          "termId": "s7-07-009",
+          "prompt": "The participant was asked to ___ the message. (Meaning: confirm receipt.)"
+        },
+        {
+          "termId": "s7-07-010",
+          "prompt": "The exercise asks participants to ___ information. (Meaning: verify each other's information.)"
+        },
+        {
+          "termId": "s7-07-011",
+          "prompt": "The briefing helped establish ___. (Meaning: common interpretation.)"
+        },
+        {
+          "termId": "s7-07-012",
+          "prompt": "The report identified a ___. (Meaning: failure of communication.)"
+        },
+        {
+          "termId": "s7-07-013",
+          "prompt": "The role-play gives every participant a chance to ___. (Meaning: express a concern.)"
+        },
+        {
+          "termId": "s7-07-014",
+          "prompt": "The seminar describes ___ as a team skill. (Meaning: recognising and handling errors.)"
+        },
+        {
+          "termId": "s7-07-015",
+          "prompt": "The chart illustrates the organisational ___. (Meaning: ordered levels of authority.)"
+        },
+        {
+          "termId": "s7-07-016",
+          "prompt": "The fictional briefing gives a ___ time to ask a question. (Meaning: less senior teammate.)"
+        },
+        {
+          "termId": "s7-07-017",
+          "prompt": "The meeting minutes record the ___. (Meaning: ultimate choice.)"
+        },
+        {
+          "termId": "s7-07-018",
+          "prompt": "The crew review discusses ___ across several roles. (Meaning: amount of work.)"
+        },
+        {
+          "termId": "s7-07-019",
+          "prompt": "The course identifies communication among the ___. (Meaning: fundamental abilities.)"
+        },
+        {
+          "termId": "s7-07-020",
+          "prompt": "The reading explains the origins of CRM on the ___. (Meaning: aircraft cockpit.)"
+        },
+        {
+          "termId": "s7-07-021",
+          "prompt": "The aviation case study follows a fictional ___. (Meaning: personnel operating an aircraft.)"
+        },
+        {
+          "termId": "s7-07-022",
+          "prompt": "The introductory reading traces CRM in ___. (Meaning: commercial air transport.)"
+        },
+        {
+          "termId": "s7-07-023",
+          "prompt": "The classroom dialogue illustrates a ___. (Meaning: exchange involving three stages.)"
+        },
+        {
+          "termId": "s7-07-024",
+          "prompt": "The discussion considers why some team members ___. (Meaning: say nothing.)"
+        },
+        {
+          "termId": "s7-07-025",
+          "prompt": "The exercise invites peers to ___ respectfully. (Meaning: identify mistakes explicitly.)"
+        },
+        {
+          "termId": "s7-07-026",
+          "prompt": "The role cards explain what each member will ___. (Meaning: have responsibility for.)"
+        },
+        {
+          "termId": "s7-07-027",
+          "prompt": "The team report explains how participants can ___ available information. (Meaning: use resources efficiently.)"
+        },
+        {
+          "termId": "s7-07-028",
+          "prompt": "The fictional duty roster identifies the ___. (Meaning: person commanding a shift.)"
+        },
+        {
+          "termId": "s7-07-029",
+          "prompt": "The role glossary includes ___ as an English equivalent. (Meaning: person commanding a sector.)"
+        },
+        {
+          "termId": "s7-07-030",
+          "prompt": "The report uses ___ as the English title of a role. (Meaning: person directing an incident.)"
+        },
+        {
+          "termId": "s7-07-031",
+          "prompt": "The exercise includes a written record of ___. (Meaning: details about dangers.)"
+        },
+        {
+          "termId": "s7-07-032",
+          "prompt": "The fictional interview features an ___. (Meaning: person examining an accident.)"
+        },
+        {
+          "termId": "s7-07-033",
+          "prompt": "The museum display contains a photograph of a ___. (Meaning: device reproducing flight conditions.)"
+        },
+        {
+          "termId": "s7-07-034",
+          "prompt": "The expression ___ appears in the chapter on assertive communication. (Meaning: have an opportunity to express an opinion.)"
+        },
+        {
+          "termId": "s7-07-035",
+          "prompt": "The review identifies ___ as an area for improvement. (Meaning: organising team activities together.)"
+        },
+        {
+          "termId": "s7-07-036",
+          "prompt": "The minutes record a request for ___. (Meaning: explanation that removes ambiguity.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "A communication transcript",
+          "cloze": "The training course introduces [[s7-07-001]] (coordinating available crew resources) and [[s7-07-002]] (communication with confirmation). The transcript begins with a [[s7-07-004]] (meeting before an activity) and a [[s7-07-005]] (repetition of a received message). Participants are asked to [[s7-07-009]] (confirm receipt) and [[s7-07-010]] (verify each other's information). The review discusses [[s7-07-011]] (a common interpretation) and a [[s7-07-012]] (failure of communication).",
+          "readingTitle": "A communication transcript",
+          "reading": "During a fictional classroom exercise, students worked with a transcript of messages exchanged between members of a rescue team. The tutor asked them to mark each message as an instruction, an acknowledgement or a request for clarification. One response sounded polite but did not show that the recipient had understood the instruction. A second response repeated the relevant information, allowing the speaker to identify a misunderstanding. The students compared the two exchanges and discussed why a friendly tone alone did not establish shared understanding. Their written analysis identified which information had been confirmed and which remained uncertain. The exercise assessed professional English and the interpretation of dialogue rather than competence in managing an actual incident.",
+          "tf": [
+            {
+              "prompt": "The tutor asked students to classify messages.",
+              "answer": "True",
+              "feedback": "Three message types were specified."
+            },
+            {
+              "prompt": "Both responses demonstrated complete understanding.",
+              "answer": "False",
+              "feedback": "One polite response did not demonstrate understanding."
+            },
+            {
+              "prompt": "Repetition helped reveal a misunderstanding.",
+              "answer": "True",
+              "feedback": "The second response enabled its identification."
+            },
+            {
+              "prompt": "The lesson assessed real incident management competence.",
+              "answer": "False",
+              "feedback": "It assessed language and dialogue interpretation."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Which response revealed more information about understanding?",
+              "answer": "The response that repeated relevant information.",
+              "options": [
+                "The response that repeated relevant information.",
+                "The response that was merely polite.",
+                "A message that was absent from the transcript."
+              ],
+              "feedback": "The repeated information exposed a misunderstanding."
+            },
+            {
+              "prompt": "What did the group identify in writing?",
+              "answer": "Confirmed and uncertain information.",
+              "options": [
+                "Confirmed and uncertain information.",
+                "The cost of radio equipment.",
+                "The personal qualifications of every speaker."
+              ],
+              "feedback": "Their analysis distinguished confirmed information from uncertainty."
+            },
+            {
+              "prompt": "What did the tutor distinguish from understanding?",
+              "answer": "A friendly tone.",
+              "options": [
+                "A friendly tone.",
+                "A request for clarification.",
+                "The content of a message."
+              ],
+              "feedback": "Politeness alone did not establish understanding."
+            },
+            {
+              "prompt": "What was the exercise designed to assess?",
+              "answer": "Professional English and interpretation of dialogue.",
+              "options": [
+                "Professional English and interpretation of dialogue.",
+                "Operational command qualifications.",
+                "The maintenance of communication equipment."
+              ],
+              "feedback": "The final sentence defines its scope."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Speaking across a hierarchy",
+          "cloze": "The seminar examines [[s7-07-003]] (confident and respectful expression) and the [[s7-07-007]] (difference in authority between ranks). A [[s7-07-016]] (less senior teammate) is invited to [[s7-07-013]] (express a concern). The group discusses [[s7-07-015]] (ordered levels of authority) and the [[s7-07-017]] (ultimate choice). Its aim is [[s7-07-014]] (recognising and handling errors) without expecting anyone to [[s7-07-024]] (say nothing).",
+          "readingTitle": "Speaking across a hierarchy",
+          "reading": "A training team prepared a fictional dialogue for a seminar on communication across professional hierarchies. In the first version, a junior participant noticed an inconsistency in a written summary but said nothing. In the second version, the participant asked a respectful question about the inconsistency. The senior participant checked the document and acknowledged that a detail required clarification. Students were asked to compare the language used in both versions, not to decide who should command a real operation. They identified expressions that allowed a concern to be raised without making a personal accusation. The final discussion distinguished an individual's opportunity to contribute information from the authority to make the final decision. Both concepts were considered important.",
+          "tf": [
+            {
+              "prompt": "The junior participant spoke up in the first version.",
+              "answer": "False",
+              "feedback": "The participant remained silent in the first version."
+            },
+            {
+              "prompt": "The senior participant checked the document in the second version.",
+              "answer": "True",
+              "feedback": "The senior participant checked it after the question."
+            },
+            {
+              "prompt": "The class selected language that avoided personal accusations.",
+              "answer": "True",
+              "feedback": "This was part of its analysis."
+            },
+            {
+              "prompt": "The lesson treated speaking up and final authority as identical.",
+              "answer": "False",
+              "feedback": "The final discussion distinguished them."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What changed between the two dialogue versions?",
+              "answer": "The junior participant raised a question in the second.",
+              "options": [
+                "The junior participant raised a question in the second.",
+                "The senior participant was replaced by a machine.",
+                "The subject of the document changed completely."
+              ],
+              "feedback": "The second version illustrates speaking up."
+            },
+            {
+              "prompt": "What did the senior participant acknowledge?",
+              "answer": "A detail needed clarification.",
+              "options": [
+                "A detail needed clarification.",
+                "All concerns were unnecessary.",
+                "The junior participant held final command authority."
+              ],
+              "feedback": "The passage says the detail needed clarification."
+            },
+            {
+              "prompt": "What type of expressions did students identify?",
+              "answer": "Respectful ways of raising concerns.",
+              "options": [
+                "Respectful ways of raising concerns.",
+                "Personal accusations against colleagues.",
+                "Unrelated informal jokes."
+              ],
+              "feedback": "The students focused on professional wording."
+            },
+            {
+              "prompt": "What distinction concluded the discussion?",
+              "answer": "Contributing information versus making the final decision.",
+              "options": [
+                "Contributing information versus making the final decision.",
+                "Writing versus printing documents.",
+                "Aviation versus road transport only."
+              ],
+              "feedback": "The text explicitly contrasts these roles."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Transferring lessons between professions",
+          "cloze": "The lecture traces CRM to [[s7-07-022]] (commercial air transport) and the [[s7-07-020]] (aircraft cockpit). It discusses the [[s7-07-021]] (personnel operating the aircraft) and a [[s7-07-033]] (device that reproduces flight conditions). The seminar compares [[s7-07-006]] (working together), [[s7-07-008]] (assigning duties), [[s7-07-018]] (amount of work) and [[s7-07-035]] (organising team activities together).",
+          "readingTitle": "Transferring lessons between professions",
+          "reading": "An English lecturer compared two fictional training reports, one from an aviation course and one from a fire service course. Both discussed communication, workload and the distribution of tasks. However, the organisations used different job titles and worked in different environments. The lecturer asked the students to identify shared concepts while preserving the original professional roles. One group initially replaced every aviation title with a fire service title. The tutor explained that this created a false impression that the roles were equivalent. The revised comparison retained the job titles and described the common communication principles in a separate paragraph. Its conclusion was that useful concepts can be shared across professions without assuming that every procedure or responsibility transfers directly.",
+          "tf": [
+            {
+              "prompt": "Both reports discussed workload.",
+              "answer": "True",
+              "feedback": "Workload was a shared topic."
+            },
+            {
+              "prompt": "The organisations used identical job titles.",
+              "answer": "False",
+              "feedback": "Their titles differed."
+            },
+            {
+              "prompt": "The revised comparison replaced all aviation titles.",
+              "answer": "False",
+              "feedback": "It retained the original job titles."
+            },
+            {
+              "prompt": "The conclusion allowed concepts to be shared across professions.",
+              "answer": "True",
+              "feedback": "It distinguished shared concepts from direct transfer of duties."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did the reports have in common?",
+              "answer": "Communication, workload and task distribution.",
+              "options": [
+                "Communication, workload and task distribution.",
+                "Identical professional environments.",
+                "The same titles for all staff."
+              ],
+              "feedback": "These are the shared concepts listed in the passage."
+            },
+            {
+              "prompt": "Why was the initial replacement of job titles problematic?",
+              "answer": "It implied that different roles were equivalent.",
+              "options": [
+                "It implied that different roles were equivalent.",
+                "It preserved the original roles too accurately.",
+                "It made the texts shorter."
+              ],
+              "feedback": "The tutor warned about false equivalence."
+            },
+            {
+              "prompt": "How did the students revise the comparison?",
+              "answer": "They retained titles and discussed shared principles separately.",
+              "options": [
+                "They retained titles and discussed shared principles separately.",
+                "They removed every reference to aviation.",
+                "They combined the reports into one official procedure."
+              ],
+              "feedback": "The revised comparison separated roles and shared principles."
+            },
+            {
+              "prompt": "What broader principle did the lecturer emphasise?",
+              "answer": "Shared concepts do not establish identical responsibilities.",
+              "options": [
+                "Shared concepts do not establish identical responsibilities.",
+                "Every aviation procedure can be adopted unchanged.",
+                "Different professions cannot learn from each other."
+              ],
+              "feedback": "The final sentence gives this principle."
+            }
+          ]
+        }
+      ]
+    },
+    "s7-08": {
+      "gaps": [
+        {
+          "termId": "s7-08-001",
+          "prompt": "The lecture examines the commander's ___. (Meaning: responsibility for others' safety.)"
+        },
+        {
+          "termId": "s7-08-002",
+          "prompt": "The supervisor discussed staff ___. (Meaning: health and wellbeing of personnel.)"
+        },
+        {
+          "termId": "s7-08-003",
+          "prompt": "The report identifies an additional ___. (Meaning: preventive action.)"
+        },
+        {
+          "termId": "s7-08-004",
+          "prompt": "The seminar discusses the meaning of ___. (Meaning: risk considered tolerable in context.)"
+        },
+        {
+          "termId": "s7-08-005",
+          "prompt": "The course introduces ___. (Meaning: ongoing reassessment as circumstances change.)"
+        },
+        {
+          "termId": "s7-08-006",
+          "prompt": "The assessment identifies a ___. (Meaning: action reducing risk.)"
+        },
+        {
+          "termId": "s7-08-007",
+          "prompt": "The ___ attended the briefing. (Meaning: person assigned to safety.)"
+        },
+        {
+          "termId": "s7-08-008",
+          "prompt": "The exercise evaluated the ___. (Meaning: system for tracking staff.)"
+        },
+        {
+          "termId": "s7-08-009",
+          "prompt": "The students discussed the meaning of ___. (Meaning: risk assessed before acceptance.)"
+        },
+        {
+          "termId": "s7-08-010",
+          "prompt": "The supervisor had a responsibility to ___. (Meaning: step in when action is needed.)"
+        },
+        {
+          "termId": "s7-08-011",
+          "prompt": "The leadership course encourages officers to ___. (Meaning: demonstrate expected behaviour personally.)"
+        },
+        {
+          "termId": "s7-08-012",
+          "prompt": "The exercise included a review of ___. (Meaning: keeping track of personnel.)"
+        },
+        {
+          "termId": "s7-08-013",
+          "prompt": "The case analysis considers the meaning of ___. (Meaning: risk that can be anticipated.)"
+        },
+        {
+          "termId": "s7-08-014",
+          "prompt": "The fictional record documents a ___ and its stated reasons. (Meaning: choice made by a commander.)"
+        },
+        {
+          "termId": "s7-08-015",
+          "prompt": "The report refers to an entry in the ___. (Meaning: chronological record of events.)"
+        },
+        {
+          "termId": "s7-08-016",
+          "prompt": "The exercise record includes a ___. (Meaning: attendance check.)"
+        },
+        {
+          "termId": "s7-08-017",
+          "prompt": "The legal English seminar examines the expression ___. (Meaning: feasible in a reasonable way.)"
+        },
+        {
+          "termId": "s7-08-018",
+          "prompt": "The leadership discussion considers whether supervisors can ___ openly. (Meaning: acknowledge one's own errors.)"
+        },
+        {
+          "termId": "s7-08-019",
+          "prompt": "The fictional interview features an ___. (Meaning: person directing an incident.)"
+        },
+        {
+          "termId": "s7-08-020",
+          "prompt": "The vocabulary diagram labels the ___ without specifying operational procedures. (Meaning: crew available to support another team.)"
+        },
+        {
+          "termId": "s7-08-021",
+          "prompt": "The equipment glossary defines ___. (Meaning: remaining supply of breathing air.)"
+        },
+        {
+          "termId": "s7-08-022",
+          "prompt": "The training map identifies a fictional ___. (Meaning: area identified as dangerous.)"
+        },
+        {
+          "termId": "s7-08-023",
+          "prompt": "The seminar compares the roles of the ___. (Meaning: organisations responding to emergencies.)"
+        },
+        {
+          "termId": "s7-08-024",
+          "prompt": "The interview describes how new leaders may ___. (Meaning: encounter problems.)"
+        },
+        {
+          "termId": "s7-08-025",
+          "prompt": "The reading asks which provisions ___ the fictional situation. (Meaning: be relevant to.)"
+        },
+        {
+          "termId": "s7-08-026",
+          "prompt": "The tutor asks what evidence a decision should ___. (Meaning: have as a foundation.)"
+        },
+        {
+          "termId": "s7-08-027",
+          "prompt": "The inspection schedule uses ___ for recorded reviews. (Meaning: regularly established time gaps.)"
+        },
+        {
+          "termId": "s7-08-028",
+          "prompt": "The workplace survey examines ___ across departments. (Meaning: shared organisational attitudes towards safety.)"
+        },
+        {
+          "termId": "s7-08-029",
+          "prompt": "The fictional inspection report records a ___. (Meaning: wall that has sustained damage.)"
+        },
+        {
+          "termId": "s7-08-030",
+          "prompt": "The report describes a ___ in general terms. (Meaning: failure of part of a structure.)"
+        },
+        {
+          "termId": "s7-08-031",
+          "prompt": "The catalogue lists a ___ under specialist equipment. (Meaning: device displaying differences in temperature.)"
+        },
+        {
+          "termId": "s7-08-032",
+          "prompt": "The ethics discussion examines the difference between a ___ and a justified professional decision. (Meaning: act regarded as heroic.)"
+        },
+        {
+          "termId": "s7-08-033",
+          "prompt": "The scenario asks students to discuss the expression ___. (Meaning: accept danger to oneself.)"
+        },
+        {
+          "termId": "s7-08-034",
+          "prompt": "The task asks which details ___ deterioration in the fictional report. (Meaning: display indications of.)"
+        },
+        {
+          "termId": "s7-08-035",
+          "prompt": "The lecturer describes the checklist as a ___ for discussion. (Meaning: instrument useful in practice.)"
+        },
+        {
+          "termId": "s7-08-036",
+          "prompt": "The essay explores ___ for staff welfare. (Meaning: responsibility associated with leading.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "Reading an accountability record",
+          "cloze": "The fictional documentation concerns [[s7-08-012]] (keeping track of personnel) and an [[s7-08-008]] (system for tracking staff). The [[s7-08-015]] (chronological record of events) contains a [[s7-08-016]] (attendance check). It records a [[s7-08-014]] (choice made by a commander) and names the [[s7-08-019]] (person directing the incident). The review identifies the [[s7-08-007]] (person assigned to safety) and discusses [[s7-08-001]] (responsibility for others' safety).",
+          "readingTitle": "Reading an accountability record",
+          "reading": "A group of cadets examined a fictional incident log and a separate personnel register. The incident log described the sequence of recorded events, while the register recorded the names assigned to different teams. The instructor asked which document could support each statement in a draft report. One student assumed that a missing entry in the incident log proved that an event had not occurred. Another student noted that the absence of a written entry did not necessarily establish what had happened. The group marked the claim as unconfirmed and identified the missing information. The instructor then asked them to distinguish the purpose of an accountability record from that of a chronological log. The task focused on accurate interpretation of records and transparent uncertainty.",
+          "tf": [
+            {
+              "prompt": "The personnel register recorded team assignments.",
+              "answer": "True",
+              "feedback": "Names assigned to teams appeared in it."
+            },
+            {
+              "prompt": "The class treated missing entries as conclusive proof.",
+              "answer": "False",
+              "feedback": "A student challenged that interpretation."
+            },
+            {
+              "prompt": "The draft claim was marked as unconfirmed.",
+              "answer": "True",
+              "feedback": "The group identified it as unconfirmed."
+            },
+            {
+              "prompt": "The two documents had exactly the same purpose.",
+              "answer": "False",
+              "feedback": "The instructor asked students to distinguish their purposes."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did the incident log record?",
+              "answer": "The sequence of documented events.",
+              "options": [
+                "The sequence of documented events.",
+                "Only team membership.",
+                "Medical diagnoses."
+              ],
+              "feedback": "The log was chronological."
+            },
+            {
+              "prompt": "What did the missing entry establish?",
+              "answer": "That information was absent from the log.",
+              "options": [
+                "That information was absent from the log.",
+                "That the event definitely did not happen.",
+                "That the personnel register was incorrect."
+              ],
+              "feedback": "Absence of documentation did not prove the event had not occurred."
+            },
+            {
+              "prompt": "How did the group handle uncertainty?",
+              "answer": "It marked the claim as unconfirmed.",
+              "options": [
+                "It marked the claim as unconfirmed.",
+                "It deleted all records.",
+                "It presented the claim as a fact."
+              ],
+              "feedback": "The group explicitly marked the claim as unconfirmed."
+            },
+            {
+              "prompt": "What was the purpose of the task?",
+              "answer": "Accurate interpretation of documents and uncertainty.",
+              "options": [
+                "Accurate interpretation of documents and uncertainty.",
+                "Selecting equipment for an incident.",
+                "Evaluating individual medical fitness."
+              ],
+              "feedback": "The final sentence describes its purpose."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Language of risk in a policy review",
+          "cloze": "The review explains [[s7-08-013]] (risk that can be anticipated) and [[s7-08-004]] (risk considered tolerable in context). It distinguishes a [[s7-08-009]] (risk assessed before acceptance) from a [[s7-08-003]] (preventive action). A [[s7-08-006]] (action reducing risk) appears alongside [[s7-08-005]] (ongoing reassessment as circumstances change). The glossary explains the phrase [[s7-08-017]] (feasible in a reasonable way) and the concept of staff [[s7-08-002]] (health and wellbeing at work).",
+          "readingTitle": "Language of risk in a policy review",
+          "reading": "Students compared two fictional policy extracts in a lesson about the language of risk. One extract described a responsibility in general terms, while the other included definitions and examples. A student argued that the longer extract must impose more duties simply because it contained more words. The tutor asked the class to distinguish an obligation from an explanation of that obligation. The groups then underlined phrases expressing requirements and marked explanatory examples in a different colour. They discovered that several paragraphs in the longer extract clarified an existing duty rather than introduced a new one. The final summary identified which wording expressed a requirement and which provided context. The students did not attempt to determine the legal requirements of any real jurisdiction.",
+          "tf": [
+            {
+              "prompt": "The longer extract contained definitions and examples.",
+              "answer": "True",
+              "feedback": "The passage describes its additional detail."
+            },
+            {
+              "prompt": "The tutor agreed that length alone determined the number of duties.",
+              "answer": "False",
+              "feedback": "The tutor challenged that assumption."
+            },
+            {
+              "prompt": "Students distinguished requirements from explanatory examples.",
+              "answer": "True",
+              "feedback": "They marked the two categories separately."
+            },
+            {
+              "prompt": "The exercise established current law in a real jurisdiction.",
+              "answer": "False",
+              "feedback": "The final sentence rules that out."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the initial unsupported assumption?",
+              "answer": "More words necessarily meant more duties.",
+              "options": [
+                "More words necessarily meant more duties.",
+                "Both texts contained language about risk.",
+                "Examples can clarify meaning."
+              ],
+              "feedback": "The student equated length with obligations."
+            },
+            {
+              "prompt": "What distinction did the tutor request?",
+              "answer": "Obligations versus explanations of obligations.",
+              "options": [
+                "Obligations versus explanations of obligations.",
+                "Public versus private vehicles.",
+                "Staff versus equipment inventories."
+              ],
+              "feedback": "This distinction guided the exercise."
+            },
+            {
+              "prompt": "What did several additional paragraphs do?",
+              "answer": "Clarified an existing duty.",
+              "options": [
+                "Clarified an existing duty.",
+                "Introduced a new duty in every sentence.",
+                "Removed all requirements."
+              ],
+              "feedback": "The longer extract contained clarifying material."
+            },
+            {
+              "prompt": "What did the final summary identify?",
+              "answer": "Requirements and contextual explanations.",
+              "options": [
+                "Requirements and contextual explanations.",
+                "A binding interpretation of national law.",
+                "The names of actual policy authors."
+              ],
+              "feedback": "The class classified the wording by function."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Leadership in a learning organisation",
+          "cloze": "The leadership course examines [[s7-08-036]] (responsibility associated with leading) and [[s7-08-028]] (shared organisational attitudes towards safety). The tutor asks how leaders can [[s7-08-011]] (demonstrate expected behaviour personally) and [[s7-08-018]] (acknowledge their own errors). The discussion considers a duty to [[s7-08-010]] (act when action is needed) and what it means to [[s7-08-024]] (encounter problems). It contrasts a [[s7-08-032]] (act regarded as heroic) with a decision to [[s7-08-033]] (accept danger to oneself).",
+          "readingTitle": "Leadership in a learning organisation",
+          "reading": "A fictional station prepared a learning note after an internal review of its training programme. The first draft described leadership only in terms of individual courage. During the review meeting, staff asked the author to include communication, accountability and the welfare of colleagues. They also suggested replacing language that treated every mistake as a personal failure with wording that distinguished mistakes from deliberate disregard of responsibilities. The revised note retained the importance of individual responsibility but emphasised the role of leaders in creating an environment where concerns could be reported. The commander approved the document as a basis for a language discussion. It did not award medals, assess operational qualifications or describe a specific emergency response.",
+          "tf": [
+            {
+              "prompt": "The first draft focused exclusively on individual courage.",
+              "answer": "True",
+              "feedback": "This was the original emphasis."
+            },
+            {
+              "prompt": "Staff asked the author to omit welfare.",
+              "answer": "False",
+              "feedback": "They requested its inclusion."
+            },
+            {
+              "prompt": "The revised note eliminated individual responsibility.",
+              "answer": "False",
+              "feedback": "It retained its importance."
+            },
+            {
+              "prompt": "The document was approved for a language discussion.",
+              "answer": "True",
+              "feedback": "The commander approved it for this purpose."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did staff want to add to the first draft?",
+              "answer": "Communication, accountability and colleagues' welfare.",
+              "options": [
+                "Communication, accountability and colleagues' welfare.",
+                "Equipment prices and purchase orders.",
+                "A list of medal recipients."
+              ],
+              "feedback": "These were the suggested additional topics."
+            },
+            {
+              "prompt": "What language change did the staff request?",
+              "answer": "Distinguishing mistakes from deliberate disregard of responsibility.",
+              "options": [
+                "Distinguishing mistakes from deliberate disregard of responsibility.",
+                "Labelling every error as intentional.",
+                "Removing any mention of mistakes."
+              ],
+              "feedback": "The review distinguished different types of behaviour."
+            },
+            {
+              "prompt": "What organisational role did the revised note emphasise?",
+              "answer": "Creating an environment where concerns could be reported.",
+              "options": [
+                "Creating an environment where concerns could be reported.",
+                "Preventing staff from raising questions.",
+                "Rewarding every risky decision."
+              ],
+              "feedback": "The revised text focused on an open reporting environment."
+            },
+            {
+              "prompt": "What was outside the document's purpose?",
+              "answer": "Assessing operational qualifications.",
+              "options": [
+                "Assessing operational qualifications.",
+                "Discussing leadership language.",
+                "Describing accountability and welfare."
+              ],
+              "feedback": "The final sentence excludes qualification assessment."
+            }
+          ]
+        }
+      ]
     }
   }
 }
