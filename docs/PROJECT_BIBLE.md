@@ -1,5 +1,5 @@
 # LEXICON | Project Bible
-**v0.11 · 2026-12-15 · EXAM FACTORY**
+**v0.12 · 2026-12-15 · INFERNO**
 English for Fire & Safety Professionals
 
 ## 01. Wizja i tożsamość
@@ -410,3 +410,13 @@ Bazowy commit main: `9d862e0d732c5b8296b51ce96da732439f9592f8`. Zachować dział
 - 935 pozycji słownikowych (615 Essential) bez zmian liczebności. Doprecyzowano uwagę przy railway guard (SOK w skrypcie, możliwe inne rozumienie w UK), odpowiednik roboczy nie jest punktowany w nowych kolokwiach. Pozostałe terminy, ID, gramatyka, CSS i oba silniki niezmienione. Materiały wymagają akceptacji terminologicznej i dydaktycznej, nie są formalnym egzaminem.
 - Testy: Node 4500 arkuszy, 2400 zestawów rozszerzenia i support PASS; Chromium in-memory 45 pełnych arkuszy 390 px, 30 rozszerzonych/startowych jednostek, 27 menu kolokwiów semestru 3, podpis PL/EN PASS. Test 4800 zestawów bazowych nie zakończył się przed limitem czasu połączonego uruchomienia, nie uznajemy za zaliczony w tym buildzie. HTTP/Safari/PWA/offline, głos urządzenia i akceptacja merytoryczna nadal otwarte.
 - Bazowy commit e23323ecb692245ab199735e2464e61af1b7d53e. Następny etap: pogłębienie semestru 4, później semestrów 5 i 7 oraz gramatyki.
+
+---
+
+## 18. Aktualizacja 15.12.2026 — BUILD 001.10 / INFERNO (Project Bible v0.12)
+
+- Właściciel zatwierdził kontynuację. D-032 (design lock), D-033, D-034 obowiązują. Bez zmian CSS, silników, UI kolokwiów, syntezy, nawigacji, logo i podpisów.
+- Skontrolowano spis treści i Vocabulary Reference wszystkich siedmiu rozdziałów Fire University Part 4 (drukowane s. 5–46). Selekcja własna i słownictwo uzupełniające, własne przykłady; nie kopiowano tekstów, ćwiczeń ani pełnych glosariuszy. 168 nowych pozycji (112 Essential), każdy rozdział 36/24. Semestr 4: 252/168. Razem 1103/727, 36 jednostek. Wszystkie poprzednie 935 pozycji oraz ID zachowane. Semestry 5 i 7 nadal startowe, 2 i 6 oczekują na skrypt.
+- 21 autorskich kolokwiów (A/B/C w siedmiu rozdziałach), 252 kontekstowe pozycje B z angielskimi wskazówkami, 21 cloze, 21 tekstów czytania (118–135 słów), 84 T/F i 84 MC; razem 66 arkuszy. Zachowano wszystkie poprzednie 45 arkuszy. Teksty fikcyjne, nacisk na dokumentację, terminologię, interpretację i odpowiedzialność, bez instruktażu operacyjnego i rekonstrukcji tragedii. 40 punktów, 36 odpowiedzi, pięć sekcji. Wymagana niezależna weryfikacja dydaktyczna i terminologiczna oraz ocena trafności dystraktorów; nie deklarujemy pełnej realizacji sylabusa ani formalnej walidacji egzaminacyjnej.
+- Node: 6600 arkuszy, 4800 zestawów bazowych, 2400 rozszerzenia, support PASS; Chromium in-memory: 66 pełnych przebiegów kolokwiów 390 px, 30 rozszerzonych/startowych jednostek, 16 ekranów nawigacji 320/390 px, podpis PL/EN PASS. Porównanie poprzednich danych i zamrożonego wyglądu PASS. HTTP, Safari/PWA/offline, faktyczna wymowa i zapis na urządzeniu niezweryfikowane w tym buildzie.
+- Bazowy commit ac60d21f492317a6dc288c24e8d396b3c570d74c; wydanie lokalne v0.10 przed chronioną publikacją. Następny etap: semestr 5 (Fire Science), następnie 7 i WORLD OF GRAMMAR.

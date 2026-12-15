@@ -20,3 +20,5 @@ labels.set('Expanded vocabulary · Under academic review','Rozbudowana baza sło
 labels.set('001.8 · Depth — expanded Semester 3 and Road Accidents exams','001.8 · Depth — rozbudowany semestr 3 i kolokwia Road Accidents');
 
 labels.set('001.9 · Exam Factory — all Semester 3 practice exams','001.9 · Exam Factory — wszystkie próbne kolokwia semestru 3');
+
+labels.set('001.10 · Inferno — expanded Semester 4 and its practice exams','001.10 · Inferno — rozbudowa semestru 4 i jego próbne kolokwia');

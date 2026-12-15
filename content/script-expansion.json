@@ -1,6 +1,6 @@
 {
-  "version": "0.8",
-  "status": "Semester 3 expanded draft; semesters 4, 5 and 7 starter banks. Academic review pending.",
+  "version": "0.10",
+  "status": "Semesters 3 and 4 expanded draft; semesters 5 and 7 starter banks. Academic review pending.",
   "units": [
     {
       "id": "s3-01",
@@ -3510,6 +3510,249 @@
           "essential": false,
           "source": "Part 4, Chapter 1 (thematic reference)",
           "variants": []
+        },
+        {
+          "id": "s4-01-013",
+          "category": "Core terminology",
+          "en": "premises",
+          "pl": "lokal / obiekt",
+          "example": "The premises remained closed during the inspection.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": [
+            "lokal",
+            "obiekt"
+          ]
+        },
+        {
+          "id": "s4-01-014",
+          "category": "Core terminology",
+          "en": "administrative decision",
+          "pl": "decyzja administracyjna",
+          "example": "The operator received an administrative decision in writing.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-015",
+          "category": "Core terminology",
+          "en": "remedial measures",
+          "pl": "działania naprawcze",
+          "example": "The report listed remedial measures for each deficiency.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-016",
+          "category": "Core terminology",
+          "en": "breach of fire-safety requirements",
+          "pl": "naruszenie wymagań ochrony przeciwpożarowej",
+          "example": "The inspector documented a breach of fire-safety requirements.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-017",
+          "category": "Core terminology",
+          "en": "member of staff on duty",
+          "pl": "pracownik pełniący dyżur",
+          "example": "A member of staff on duty answered the inspector's questions.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-018",
+          "category": "Core terminology",
+          "en": "adjoining room",
+          "pl": "sąsiednie pomieszczenie",
+          "example": "The floor plan identifies an adjoining room.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-019",
+          "category": "Core terminology",
+          "en": "breathing apparatus",
+          "pl": "aparat oddechowy",
+          "example": "The equipment record lists breathing apparatus separately.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-020",
+          "category": "Core terminology",
+          "en": "trapped",
+          "pl": "uwięziony",
+          "example": "The exercise report describes a person who was trapped.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-021",
+          "category": "Core terminology",
+          "en": "appeal against a decision",
+          "pl": "odwołać się od decyzji",
+          "example": "The owner asked how to appeal against a decision.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-022",
+          "category": "Core terminology",
+          "en": "Fire Protection Act",
+          "pl": "ustawa o ochronie przeciwpożarowej",
+          "example": "The law seminar refers to the Fire Protection Act.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-023",
+          "category": "Core terminology",
+          "en": "escape room",
+          "pl": "pokój zagadek",
+          "example": "The business register identifies the venue as an escape room.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-024",
+          "category": "Core terminology",
+          "en": "waiting room",
+          "pl": "poczekalnia",
+          "example": "The diagram labels the waiting room near reception.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-025",
+          "category": "Core terminology",
+          "en": "evacuation drill",
+          "pl": "próbna ewakuacja",
+          "example": "The school recorded an evacuation drill in its safety log.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-026",
+          "category": "Core terminology",
+          "en": "fire exit sign",
+          "pl": "znak wyjścia ewakuacyjnego",
+          "example": "A fire exit sign was missing from the inventory.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-027",
+          "category": "Core terminology",
+          "en": "fire alarm system",
+          "pl": "system sygnalizacji pożarowej",
+          "example": "The maintenance log includes the fire alarm system.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-028",
+          "category": "Core terminology",
+          "en": "assembly point",
+          "pl": "miejsce zbiórki do ewakuacji",
+          "example": "The evacuation plan identifies the assembly point.",
+          "essential": true,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-029",
+          "category": "Extended terminology",
+          "en": "barred",
+          "pl": "okratowany",
+          "example": "The photograph shows a barred window.",
+          "essential": false,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-030",
+          "category": "Extended terminology",
+          "en": "boarded up",
+          "pl": "zabity deskami",
+          "example": "The survey records a boarded up window.",
+          "essential": false,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-031",
+          "category": "Extended terminology",
+          "en": "breach in a cylinder",
+          "pl": "rozszczelnienie butli",
+          "example": "The technical glossary distinguishes a breach in a cylinder from a faulty valve.",
+          "essential": false,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-032",
+          "category": "Extended terminology",
+          "en": "gas heater",
+          "pl": "piecyk gazowy",
+          "example": "The inventory includes a gas heater.",
+          "essential": false,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-033",
+          "category": "Extended terminology",
+          "en": "propane-butane",
+          "pl": "propan-butan",
+          "example": "The label identifies propane-butane as the product.",
+          "essential": false,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-034",
+          "category": "Extended terminology",
+          "en": "carry out an inspection",
+          "pl": "przeprowadzić kontrolę",
+          "example": "The authority arranged to carry out an inspection.",
+          "essential": false,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-035",
+          "category": "Extended terminology",
+          "en": "issue a prohibition notice",
+          "pl": "wydać decyzję o zakazie eksploatacji",
+          "example": "The case study asks when an authority may issue a prohibition notice.",
+          "essential": false,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-01-036",
+          "category": "Extended terminology",
+          "en": "amendment to the regulations",
+          "pl": "nowelizacja przepisów",
+          "example": "The lecturer compared the amendment to the regulations with the earlier wording.",
+          "essential": false,
+          "source": "Part 4, Chapter 1 (thematic reference; original example)",
+          "variants": []
         }
       ]
     },
@@ -3640,6 +3883,252 @@
           "example": "The report contains an estimate of property loss.",
           "essential": false,
           "source": "Part 4, Chapter 2 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-013",
+          "category": "Core terminology",
+          "en": "deliberate ignition",
+          "pl": "umyślne wzniecenie ognia",
+          "example": "The investigators considered deliberate ignition as an unconfirmed possibility.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-014",
+          "category": "Core terminology",
+          "en": "defensive attack",
+          "pl": "natarcie zewnętrzne / działania obronne",
+          "example": "The glossary contrasts defensive attack with interior attack.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": [
+            "natarcie zewnętrzne",
+            "działania obronne"
+          ]
+        },
+        {
+          "id": "s4-02-015",
+          "category": "Core terminology",
+          "en": "interior attack",
+          "pl": "natarcie wewnętrzne",
+          "example": "The training report identifies interior attack as a separate category.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-016",
+          "category": "Core terminology",
+          "en": "court-appointed fire expert",
+          "pl": "biegły sądowy z zakresu pożarnictwa",
+          "example": "A court-appointed fire expert prepared an independent opinion.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-017",
+          "category": "Core terminology",
+          "en": "preserve evidence",
+          "pl": "zabezpieczyć dowody",
+          "example": "The course discusses the duty to preserve evidence.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-018",
+          "category": "Core terminology",
+          "en": "particulate levels",
+          "pl": "stężenia pyłu zawieszonego",
+          "example": "The environmental report compares particulate levels at monitoring stations.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-019",
+          "category": "Core terminology",
+          "en": "rapid fire spread",
+          "pl": "szybkie rozprzestrzenianie się pożaru",
+          "example": "The report refers to rapid fire spread without identifying its cause.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-020",
+          "category": "Core terminology",
+          "en": "thermal imaging",
+          "pl": "termowizja",
+          "example": "The equipment presentation introduces thermal imaging.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-021",
+          "category": "Core terminology",
+          "en": "trading hall",
+          "pl": "hala handlowa",
+          "example": "The property register describes the building as a trading hall.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-022",
+          "category": "Core terminology",
+          "en": "seat of fire",
+          "pl": "ognisko pożaru",
+          "example": "The investigation distinguishes the seat of fire from the suspected cause.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-023",
+          "category": "Core terminology",
+          "en": "operational group",
+          "pl": "grupa operacyjna",
+          "example": "The organisational chart includes an operational group.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-024",
+          "category": "Core terminology",
+          "en": "monitor",
+          "pl": "działko wodne",
+          "example": "The equipment catalogue identifies the monitor as a firefighting appliance component.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-025",
+          "category": "Core terminology",
+          "en": "appliance",
+          "pl": "samochód pożarniczy",
+          "example": "The fleet inventory lists each appliance by registration number.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-026",
+          "category": "Core terminology",
+          "en": "crew",
+          "pl": "zastęp / obsada",
+          "example": "The attendance sheet identifies each crew.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": [
+            "zastęp",
+            "obsada"
+          ]
+        },
+        {
+          "id": "s4-02-027",
+          "category": "Core terminology",
+          "en": "video monitoring system",
+          "pl": "system monitoringu wizyjnego",
+          "example": "The building records include a video monitoring system.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-028",
+          "category": "Core terminology",
+          "en": "Government Centre for Security",
+          "pl": "Rządowe Centrum Bezpieczeństwa",
+          "example": "The translation task includes Government Centre for Security.",
+          "essential": true,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-029",
+          "category": "Extended terminology",
+          "en": "still smouldering",
+          "pl": "wciąż tlący się",
+          "example": "The descriptive phrase still smouldering appears in the vocabulary exercise.",
+          "essential": false,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-030",
+          "category": "Extended terminology",
+          "en": "structural assessment",
+          "pl": "ocena stanu konstrukcji",
+          "example": "A structural assessment was requested before the property was reopened.",
+          "essential": false,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-031",
+          "category": "Extended terminology",
+          "en": "environmental impact",
+          "pl": "oddziaływanie na środowisko",
+          "example": "The environmental impact of the incident was reviewed separately.",
+          "essential": false,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-032",
+          "category": "Extended terminology",
+          "en": "evidence log",
+          "pl": "rejestr dowodów",
+          "example": "The evidence log records the reference number of each item.",
+          "essential": false,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-033",
+          "category": "Extended terminology",
+          "en": "confirmed finding",
+          "pl": "potwierdzone ustalenie",
+          "example": "The editor distinguished a confirmed finding from a hypothesis.",
+          "essential": false,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-034",
+          "category": "Extended terminology",
+          "en": "unverified report",
+          "pl": "niezweryfikowana informacja",
+          "example": "The spokesperson marked the social media claim as an unverified report.",
+          "essential": false,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-035",
+          "category": "Extended terminology",
+          "en": "incident command",
+          "pl": "dowodzenie działaniami",
+          "example": "The diagram explains incident command in general terms.",
+          "essential": false,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-02-036",
+          "category": "Extended terminology",
+          "en": "business continuity",
+          "pl": "ciągłość działania przedsiębiorstwa",
+          "example": "The council discussed business continuity with affected traders.",
+          "essential": false,
+          "source": "Part 4, Chapter 2 (thematic reference; original example)",
           "variants": []
         }
       ]
@@ -3772,6 +4261,246 @@
           "essential": false,
           "source": "Part 4, Chapter 3 (thematic reference)",
           "variants": []
+        },
+        {
+          "id": "s4-03-013",
+          "category": "Core terminology",
+          "en": "ground fire",
+          "pl": "pożar podpowierzchniowy",
+          "example": "The ecology lesson distinguishes a ground fire from burning surface vegetation.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-014",
+          "category": "Core terminology",
+          "en": "canopy",
+          "pl": "okap drzewostanu",
+          "example": "The illustration labels the canopy above the forest floor.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-015",
+          "category": "Core terminology",
+          "en": "duff",
+          "pl": "rozłożona warstwa organiczna ściółki",
+          "example": "The soil diagram identifies duff beneath fresh leaves.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-016",
+          "category": "Core terminology",
+          "en": "leaf litter",
+          "pl": "świeża ściółka liściasta",
+          "example": "The field survey records leaf litter separately from mineral soil.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-017",
+          "category": "Core terminology",
+          "en": "spot fire",
+          "pl": "ognisko wtórne",
+          "example": "The terminology card defines a spot fire as a separate fire started by transported burning material.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-018",
+          "category": "Core terminology",
+          "en": "burnover",
+          "pl": "przejście pożaru nad stanowiskiem",
+          "example": "The safety lecture discusses the meaning of burnover.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-019",
+          "category": "Core terminology",
+          "en": "flank",
+          "pl": "skrzydło pożaru",
+          "example": "The map legend identifies the flank of a fictional fire.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-020",
+          "category": "Core terminology",
+          "en": "radiant heat",
+          "pl": "ciepło promieniowania",
+          "example": "The physics lesson explains radiant heat as energy transferred by radiation.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-021",
+          "category": "Core terminology",
+          "en": "situational awareness",
+          "pl": "świadomość sytuacyjna",
+          "example": "The debrief emphasised situational awareness and accurate information.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-022",
+          "category": "Core terminology",
+          "en": "snag",
+          "pl": "martwe stojące drzewo",
+          "example": "The woodland survey marks a snag on the map.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-023",
+          "category": "Core terminology",
+          "en": "heavy timber",
+          "pl": "gruby materiał drzewny",
+          "example": "The fuel catalogue distinguishes heavy timber from grass.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-024",
+          "category": "Core terminology",
+          "en": "forest fire danger rating",
+          "pl": "stopień zagrożenia pożarowego lasu",
+          "example": "The forestry bulletin includes the forest fire danger rating.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-025",
+          "category": "Core terminology",
+          "en": "Forest Research Institute",
+          "pl": "Instytut Badawczy Leśnictwa",
+          "example": "The glossary expands Forest Research Institute in Polish.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-026",
+          "category": "Core terminology",
+          "en": "fuel moisture",
+          "pl": "wilgotność materiału palnego",
+          "example": "The field study compares fuel moisture across samples.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-027",
+          "category": "Core terminology",
+          "en": "slope",
+          "pl": "nachylenie terenu",
+          "example": "The survey records slope as a terrain characteristic.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-028",
+          "category": "Core terminology",
+          "en": "fire behaviour",
+          "pl": "zachowanie pożaru",
+          "example": "The module introduces fire behaviour through diagrams and vocabulary.",
+          "essential": true,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-029",
+          "category": "Extended terminology",
+          "en": "tinder-dry",
+          "pl": "przesuszony",
+          "example": "The weather report describes the grass as tinder-dry.",
+          "essential": false,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-030",
+          "category": "Extended terminology",
+          "en": "torching",
+          "pl": "zapalenie pojedynczego drzewa",
+          "example": "The terminology worksheet distinguishes torching from a continuous crown fire.",
+          "essential": false,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-031",
+          "category": "Extended terminology",
+          "en": "mineral soil",
+          "pl": "grunt mineralny",
+          "example": "The sample contains mineral soil rather than organic litter.",
+          "essential": false,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-032",
+          "category": "Extended terminology",
+          "en": "weather observation",
+          "pl": "obserwacja meteorologiczna",
+          "example": "The research record includes a weather observation at each sampling time.",
+          "essential": false,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-033",
+          "category": "Extended terminology",
+          "en": "wind direction",
+          "pl": "kierunek wiatru",
+          "example": "The chart records wind direction using compass points.",
+          "essential": false,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-034",
+          "category": "Extended terminology",
+          "en": "fuel type",
+          "pl": "rodzaj materiału palnego",
+          "example": "The survey identifies fuel type for each plot.",
+          "essential": false,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-035",
+          "category": "Extended terminology",
+          "en": "forest floor",
+          "pl": "dno lasu",
+          "example": "The illustration shows the forest floor below the canopy.",
+          "essential": false,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-03-036",
+          "category": "Extended terminology",
+          "en": "convective column",
+          "pl": "kolumna konwekcyjna",
+          "example": "The diagram uses convective column to label rising heated gases.",
+          "essential": false,
+          "source": "Part 4, Chapter 3 (thematic reference; original example)",
+          "variants": []
         }
       ]
     },
@@ -3902,6 +4631,249 @@
           "example": "The coordinator discussed crew rotation at the briefing.",
           "essential": false,
           "source": "Part 4, Chapter 4 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-013",
+          "category": "Core terminology",
+          "en": "direct attack",
+          "pl": "natarcie bezpośrednie",
+          "example": "The glossary lists direct attack as a wildland firefighting term.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-014",
+          "category": "Core terminology",
+          "en": "indirect attack",
+          "pl": "natarcie pośrednie",
+          "example": "The lecture contrasts indirect attack with direct attack.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-015",
+          "category": "Core terminology",
+          "en": "flanking",
+          "pl": "działanie na skrzydłach pożaru",
+          "example": "The terminology exercise includes flanking as a tactic name.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-016",
+          "category": "Core terminology",
+          "en": "backfire",
+          "pl": "ogień przeciwny / wypalanie",
+          "example": "The textbook discussion distinguishes backfire from an uncontrolled spot fire.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": [
+            "ogień przeciwny",
+            "wypalanie"
+          ]
+        },
+        {
+          "id": "s4-04-017",
+          "category": "Core terminology",
+          "en": "burning edge",
+          "pl": "krawędź pożaru",
+          "example": "The map legend marks the burning edge.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-018",
+          "category": "Core terminology",
+          "en": "burnt ground",
+          "pl": "pogorzelisko",
+          "example": "The survey distinguishes burnt ground from unaffected woodland.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-019",
+          "category": "Core terminology",
+          "en": "mineral soil",
+          "pl": "grunt mineralny",
+          "example": "The soil sample contains mineral soil with little organic matter.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-020",
+          "category": "Core terminology",
+          "en": "swatter",
+          "pl": "tłumica",
+          "example": "The museum catalogue identifies the swatter as a hand tool.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-021",
+          "category": "Core terminology",
+          "en": "wet lining",
+          "pl": "linia zwilżona",
+          "example": "The glossary lists wet lining among wildland terminology.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-022",
+          "category": "Core terminology",
+          "en": "water main",
+          "pl": "magistrala wodna",
+          "example": "The infrastructure plan shows a water main.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-023",
+          "category": "Core terminology",
+          "en": "water supply",
+          "pl": "zaopatrzenie wodne",
+          "example": "The logistics record includes a section on water supply.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-024",
+          "category": "Core terminology",
+          "en": "pumping appliance",
+          "pl": "samochód gaśniczy z autopompą",
+          "example": "The fleet list identifies a pumping appliance.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-025",
+          "category": "Core terminology",
+          "en": "sector",
+          "pl": "odcinek bojowy",
+          "example": "The organisational map gives each sector a reference number.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-026",
+          "category": "Core terminology",
+          "en": "reconnaissance",
+          "pl": "rozpoznanie",
+          "example": "The course explains the term reconnaissance in incident reports.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-027",
+          "category": "Core terminology",
+          "en": "patrol",
+          "pl": "dozorować",
+          "example": "The exercise asks students to translate the verb patrol.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-028",
+          "category": "Core terminology",
+          "en": "reignite",
+          "pl": "ponownie się zapalić",
+          "example": "The vocabulary task contrasts reignite with extinguish.",
+          "essential": true,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-029",
+          "category": "Extended terminology",
+          "en": "damping down",
+          "pl": "dogaszanie i schładzanie",
+          "example": "The translation exercise contrasts damping down with other stages of incident work.",
+          "essential": false,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-030",
+          "category": "Extended terminology",
+          "en": "hand crew",
+          "pl": "pieszy zespół strażaków",
+          "example": "The resource list includes a hand crew.",
+          "essential": false,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-031",
+          "category": "Extended terminology",
+          "en": "resource allocation",
+          "pl": "przydział zasobów",
+          "example": "The briefing record includes resource allocation.",
+          "essential": false,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-032",
+          "category": "Extended terminology",
+          "en": "incident map",
+          "pl": "mapa miejsca zdarzenia",
+          "example": "The fictional incident map uses a clear legend.",
+          "essential": false,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-033",
+          "category": "Extended terminology",
+          "en": "aerial support",
+          "pl": "wsparcie lotnicze",
+          "example": "The exercise discusses aerial support in general terms.",
+          "essential": false,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-034",
+          "category": "Extended terminology",
+          "en": "ground resources",
+          "pl": "siły i środki naziemne",
+          "example": "The inventory distinguishes ground resources from aircraft.",
+          "essential": false,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-035",
+          "category": "Extended terminology",
+          "en": "containment status",
+          "pl": "stan opanowania pożaru",
+          "example": "The daily report records containment status as a separate field.",
+          "essential": false,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-04-036",
+          "category": "Extended terminology",
+          "en": "equipment inventory",
+          "pl": "wykaz wyposażenia",
+          "example": "The equipment inventory includes vehicle and tool categories.",
+          "essential": false,
+          "source": "Part 4, Chapter 4 (thematic reference; original example)",
           "variants": []
         }
       ]
@@ -4034,6 +5006,255 @@
           "essential": false,
           "source": "Part 4, Chapter 5 (thematic reference)",
           "variants": []
+        },
+        {
+          "id": "s4-05-013",
+          "category": "Core terminology",
+          "en": "Emergency Response Coordination Centre",
+          "pl": "Centrum Koordynacji Reagowania Kryzysowego",
+          "example": "The EU glossary expands Emergency Response Coordination Centre as ERCC.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": [],
+          "variantsEn": [
+            "ERCC"
+          ]
+        },
+        {
+          "id": "s4-05-014",
+          "category": "Core terminology",
+          "en": "EU Civil Protection Mechanism",
+          "pl": "Unijny Mechanizm Ochrony Ludności",
+          "example": "The seminar examines the EU Civil Protection Mechanism.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-015",
+          "category": "Core terminology",
+          "en": "Ground Forest Fire Fighting",
+          "pl": "moduł naziemnego gaszenia pożarów lasów bez pojazdów",
+          "example": "The document introduces Ground Forest Fire Fighting as GFFF.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": [],
+          "variantsEn": [
+            "GFFF"
+          ]
+        },
+        {
+          "id": "s4-05-016",
+          "category": "Core terminology",
+          "en": "Ground Forest Fire Fighting with Vehicles",
+          "pl": "moduł naziemnego gaszenia pożarów lasów z pojazdami",
+          "example": "The resource list includes Ground Forest Fire Fighting with Vehicles.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": [],
+          "variantsEn": [
+            "GFFFV"
+          ]
+        },
+        {
+          "id": "s4-05-017",
+          "category": "Core terminology",
+          "en": "command component",
+          "pl": "element dowodzenia",
+          "example": "The module structure includes a command component.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-018",
+          "category": "Core terminology",
+          "en": "field kitchen",
+          "pl": "kuchnia polowa",
+          "example": "The camp inventory includes a field kitchen.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-019",
+          "category": "Core terminology",
+          "en": "medical post",
+          "pl": "punkt medyczny",
+          "example": "The site plan identifies a medical post.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-020",
+          "category": "Core terminology",
+          "en": "reconnaissance",
+          "pl": "rozpoznanie",
+          "example": "The briefing report uses reconnaissance in its task summary.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-021",
+          "category": "Core terminology",
+          "en": "sector",
+          "pl": "odcinek bojowy",
+          "example": "The map assigns a number to each sector.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-022",
+          "category": "Core terminology",
+          "en": "tasking",
+          "pl": "przydział zadań",
+          "example": "The liaison report records tasking for the following shift.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-023",
+          "category": "Core terminology",
+          "en": "thermal imaging",
+          "pl": "termowizja",
+          "example": "The equipment list includes thermal imaging devices.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-024",
+          "category": "Core terminology",
+          "en": "National Headquarters of the State Fire Service",
+          "pl": "Komenda Główna Państwowej Straży Pożarnej",
+          "example": "The organisational glossary lists National Headquarters of the State Fire Service.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-025",
+          "category": "Core terminology",
+          "en": "request for assistance",
+          "pl": "wniosek o pomoc",
+          "example": "The coordination record contains a request for assistance.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-026",
+          "category": "Core terminology",
+          "en": "offer of assistance",
+          "pl": "oferta pomocy",
+          "example": "The meeting notes include an offer of assistance.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-027",
+          "category": "Core terminology",
+          "en": "mobilisation",
+          "pl": "mobilizacja",
+          "example": "The logistics schedule documents mobilisation of resources.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-028",
+          "category": "Core terminology",
+          "en": "interoperability",
+          "pl": "interoperacyjność",
+          "example": "The seminar discusses interoperability between national teams.",
+          "essential": true,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-029",
+          "category": "Extended terminology",
+          "en": "water main",
+          "pl": "magistrala wodna",
+          "example": "The infrastructure inventory identifies a water main.",
+          "essential": false,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-030",
+          "category": "Extended terminology",
+          "en": "burnt ground",
+          "pl": "pogorzelisko",
+          "example": "The survey refers to burnt ground in its land description.",
+          "essential": false,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-031",
+          "category": "Extended terminology",
+          "en": "damping down",
+          "pl": "dogaszanie i schładzanie",
+          "example": "The bilingual report includes damping down as an incident term.",
+          "essential": false,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-032",
+          "category": "Extended terminology",
+          "en": "reignite",
+          "pl": "ponownie się zapalić",
+          "example": "The language worksheet defines reignite.",
+          "essential": false,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-033",
+          "category": "Extended terminology",
+          "en": "briefing",
+          "pl": "odprawa",
+          "example": "The programme lists a briefing before each exercise.",
+          "essential": false,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-034",
+          "category": "Extended terminology",
+          "en": "language barrier",
+          "pl": "bariera językowa",
+          "example": "The evaluation identifies a language barrier between participants.",
+          "essential": false,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-035",
+          "category": "Extended terminology",
+          "en": "resource request",
+          "pl": "zapotrzebowanie na zasoby",
+          "example": "The team sent a resource request through the coordination channel.",
+          "essential": false,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-05-036",
+          "category": "Extended terminology",
+          "en": "demobilisation",
+          "pl": "demobilizacja",
+          "example": "The final schedule includes demobilisation.",
+          "essential": false,
+          "source": "Part 4, Chapter 5 (thematic reference; original example)",
+          "variants": []
         }
       ]
     },
@@ -4165,6 +5386,254 @@
           "essential": false,
           "source": "Part 4, Chapter 6 (thematic reference)",
           "variants": []
+        },
+        {
+          "id": "s4-06-013",
+          "category": "Core terminology",
+          "en": "attack stairwell",
+          "pl": "klatka schodowa do natarcia",
+          "example": "The training diagram labels the attack stairwell.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-014",
+          "category": "Core terminology",
+          "en": "evacuation stairwell",
+          "pl": "klatka schodowa ewakuacyjna",
+          "example": "The design brief identifies an evacuation stairwell.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-015",
+          "category": "Core terminology",
+          "en": "protected stairwell",
+          "pl": "obudowana klatka schodowa",
+          "example": "The building survey records a protected stairwell.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-016",
+          "category": "Core terminology",
+          "en": "fire-stopping",
+          "pl": "uszczelnienia i zabezpieczenia ogniochronne",
+          "example": "The inspection checklist covers fire-stopping around services.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-017",
+          "category": "Core terminology",
+          "en": "friction loss",
+          "pl": "straty ciśnienia wskutek tarcia",
+          "example": "The hydraulics lesson explains friction loss in pipes.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-018",
+          "category": "Core terminology",
+          "en": "high-rise pack",
+          "pl": "zestaw wężowy wysokościowy",
+          "example": "The equipment catalogue lists a high-rise pack.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-019",
+          "category": "Core terminology",
+          "en": "height group",
+          "pl": "grupa wysokości budynku",
+          "example": "The building record identifies its height group.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-020",
+          "category": "Core terminology",
+          "en": "sprinkler",
+          "pl": "tryskacz",
+          "example": "The diagram labels an individual sprinkler.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-021",
+          "category": "Core terminology",
+          "en": "pumping appliance",
+          "pl": "samochód gaśniczy z autopompą",
+          "example": "The inventory identifies the pumping appliance.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-022",
+          "category": "Core terminology",
+          "en": "structural engineer",
+          "pl": "inżynier konstruktor",
+          "example": "A structural engineer reviewed the drawings.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-023",
+          "category": "Core terminology",
+          "en": "stay-put policy",
+          "pl": "zasada pozostania w lokalu",
+          "example": "The building safety seminar examines the term stay-put policy in its context.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-024",
+          "category": "Core terminology",
+          "en": "wind-driven fire",
+          "pl": "pożar potęgowany wiatrem",
+          "example": "The terminology exercise defines wind-driven fire.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-025",
+          "category": "Core terminology",
+          "en": "expanded polystyrene",
+          "pl": "polistyren ekspandowany / styropian",
+          "example": "The material catalogue describes expanded polystyrene.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": [
+            "polistyren ekspandowany",
+            "styropian"
+          ]
+        },
+        {
+          "id": "s4-06-026",
+          "category": "Core terminology",
+          "en": "render",
+          "pl": "tynk",
+          "example": "The specification lists the external render separately from insulation.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-027",
+          "category": "Core terminology",
+          "en": "large-panel block",
+          "pl": "budynek z wielkiej płyty",
+          "example": "The housing survey includes a large-panel block.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-028",
+          "category": "Core terminology",
+          "en": "Incident Commander",
+          "pl": "kierujący działaniem ratowniczym",
+          "example": "The role chart identifies the Incident Commander.",
+          "essential": true,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-029",
+          "category": "Extended terminology",
+          "en": "standpipe system",
+          "pl": "instalacja hydrantowa z pionami (US)",
+          "example": "The comparison table labels standpipe system as American terminology.",
+          "essential": false,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": [
+            "instalacja hydrantowa z pionami"
+          ]
+        },
+        {
+          "id": "s4-06-030",
+          "category": "Extended terminology",
+          "en": "External Thermal Insulation Composite System",
+          "pl": "bezspoinowy system ociepleń",
+          "example": "The building specification expands External Thermal Insulation Composite System as ETICS.",
+          "essential": false,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": [],
+          "variantsEn": [
+            "ETICS"
+          ]
+        },
+        {
+          "id": "s4-06-031",
+          "category": "Extended terminology",
+          "en": "fire compartment",
+          "pl": "strefa pożarowa",
+          "example": "The drawing labels each fire compartment.",
+          "essential": false,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-032",
+          "category": "Extended terminology",
+          "en": "fire-resisting construction",
+          "pl": "konstrukcja o odporności ogniowej",
+          "example": "The assessment identifies fire-resisting construction.",
+          "essential": false,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-033",
+          "category": "Extended terminology",
+          "en": "service penetration",
+          "pl": "przejście instalacyjne",
+          "example": "The survey records each service penetration through the wall.",
+          "essential": false,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-034",
+          "category": "Extended terminology",
+          "en": "floor plan",
+          "pl": "rzut kondygnacji",
+          "example": "The building file contains a floor plan.",
+          "essential": false,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-035",
+          "category": "Extended terminology",
+          "en": "water pressure",
+          "pl": "ciśnienie wody",
+          "example": "The technical note records water pressure in the system.",
+          "essential": false,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-06-036",
+          "category": "Extended terminology",
+          "en": "design specification",
+          "pl": "specyfikacja projektowa",
+          "example": "The reviewer checked the design specification against the drawings.",
+          "essential": false,
+          "source": "Part 4, Chapter 6 (thematic reference; original example)",
+          "variants": []
         }
       ]
     },
@@ -4295,6 +5764,249 @@
           "example": "The students prepared a summary of lessons learned.",
           "essential": false,
           "source": "Part 4, Chapter 7 (thematic reference)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-013",
+          "category": "Core terminology",
+          "en": "polyethylene core",
+          "pl": "rdzeń polietylenowy",
+          "example": "The material glossary identifies a polyethylene core as a component of certain panels.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-014",
+          "category": "Core terminology",
+          "en": "public housing",
+          "pl": "mieszkalnictwo komunalne",
+          "example": "The policy seminar considers public housing and residents' rights.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-015",
+          "category": "Core terminology",
+          "en": "stay-put advice",
+          "pl": "zalecenie pozostania w lokalu",
+          "example": "The language seminar compares stay-put advice with other building-specific evacuation messages.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-016",
+          "category": "Core terminology",
+          "en": "self-evacuate",
+          "pl": "ewakuować się samodzielnie",
+          "example": "The report uses self-evacuate to describe leaving without rescue assistance.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-017",
+          "category": "Core terminology",
+          "en": "fire-resistant door",
+          "pl": "drzwi ognioodporne",
+          "example": "The product catalogue includes a fire-resistant door.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-018",
+          "category": "Core terminology",
+          "en": "falling debris",
+          "pl": "spadające szczątki",
+          "example": "The safety report identifies falling debris as a hazard.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-019",
+          "category": "Core terminology",
+          "en": "aerial platform",
+          "pl": "podnośnik hydrauliczny",
+          "example": "The equipment catalogue illustrates an aerial platform.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-020",
+          "category": "Core terminology",
+          "en": "extended-duration breathing apparatus",
+          "pl": "aparat oddechowy o wydłużonym czasie pracy",
+          "example": "The equipment glossary lists extended-duration breathing apparatus.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-021",
+          "category": "Core terminology",
+          "en": "mains pressure",
+          "pl": "ciśnienie w sieci wodociągowej",
+          "example": "The engineering report records mains pressure.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-022",
+          "category": "Core terminology",
+          "en": "drone",
+          "pl": "dron",
+          "example": "The technology seminar discusses the use of a drone for surveying.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-023",
+          "category": "Core terminology",
+          "en": "zero visibility",
+          "pl": "zerowa widoczność",
+          "example": "The safety glossary uses zero visibility to describe the absence of usable vision.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-024",
+          "category": "Core terminology",
+          "en": "burnt-out shell",
+          "pl": "wypalony szkielet budynku",
+          "example": "The building assessment describes a burnt-out shell.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-025",
+          "category": "Core terminology",
+          "en": "high-rise",
+          "pl": "wieżowiec / budynek wysokościowy",
+          "example": "The survey includes a residential high-rise.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": [
+            "wieżowiec",
+            "budynek wysokościowy"
+          ]
+        },
+        {
+          "id": "s4-07-026",
+          "category": "Core terminology",
+          "en": "statutory inquiry",
+          "pl": "dochodzenie ustanowione na podstawie ustawy",
+          "example": "The law lecture distinguishes a statutory inquiry from an informal review.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-027",
+          "category": "Core terminology",
+          "en": "accountability",
+          "pl": "rozliczalność",
+          "example": "The policy discussion emphasises accountability for decisions.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-028",
+          "category": "Core terminology",
+          "en": "resident communication",
+          "pl": "komunikacja z mieszkańcami",
+          "example": "The review recommends clearer resident communication.",
+          "essential": true,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-029",
+          "category": "Extended terminology",
+          "en": "fridge-freezer",
+          "pl": "chłodziarko-zamrażarka",
+          "example": "The domestic equipment list includes a fridge-freezer.",
+          "essential": false,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-030",
+          "category": "Extended terminology",
+          "en": "battering ram",
+          "pl": "taran do drzwi",
+          "example": "The equipment glossary includes a battering ram.",
+          "essential": false,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-031",
+          "category": "Extended terminology",
+          "en": "inspect the structure",
+          "pl": "sprawdzić stan konstrukcji",
+          "example": "The surveyor was asked to inspect the structure.",
+          "essential": false,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-032",
+          "category": "Extended terminology",
+          "en": "lead to changes in procedure",
+          "pl": "doprowadzić do zmian w procedurach",
+          "example": "The report may lead to changes in procedure after review.",
+          "essential": false,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-033",
+          "category": "Extended terminology",
+          "en": "building safety",
+          "pl": "bezpieczeństwo budynku",
+          "example": "The committee discussed building safety as its main priority.",
+          "essential": false,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-034",
+          "category": "Extended terminology",
+          "en": "material classification",
+          "pl": "klasyfikacja materiału",
+          "example": "The reviewer requested the material classification for each product.",
+          "essential": false,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-035",
+          "category": "Extended terminology",
+          "en": "resident consultation",
+          "pl": "konsultacje z mieszkańcami",
+          "example": "The housing authority scheduled a resident consultation.",
+          "essential": false,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
+          "variants": []
+        },
+        {
+          "id": "s4-07-036",
+          "category": "Extended terminology",
+          "en": "recommendation",
+          "pl": "zalecenie",
+          "example": "The report contains a recommendation on record keeping.",
+          "essential": false,
+          "source": "Part 4, Chapter 7 (thematic reference; original example)",
           "variants": []
         }
       ]

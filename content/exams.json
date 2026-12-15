@@ -5125,6 +5125,2547 @@
           "prompt": "The inventory includes a ___ (item protecting a rope against abrasion)."
         }
       ]
+    },
+    "s4-01": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "An inspection report",
+          "cloze": "The report identifies the [[s4-01-013]] (building or part used by a business) and records a [[s4-01-003]] (formal examination of fire safety). The inspector examined the [[s4-01-001]] (provisions allowing safe evacuation), noted a [[s4-01-008]] (exit obstructed by an object) and checked the [[s4-01-012]] (lighting for loss of normal supply). An [[s4-01-014]] (formal decision of an authority) listed [[s4-01-015]] (actions to correct faults) and referred to the [[s4-01-022]] (Polish statute concerning fire protection).",
+          "readingTitle": "A community venue reopens",
+          "reading": "A community centre planned to reopen after several months of renovation. The manager requested a review of the premises before accepting bookings. During the visit, an inspector compared the current floor plan with the evacuation plan. The two documents used different room names, which made it difficult to identify locations in the report. The inspector also noted that the emergency lighting records were incomplete. The manager supplied a corrected plan the following week, but the missing test records were still being collected. The authority had not yet made a final decision about reopening. At a staff meeting, the manager asked colleagues to distinguish completed repairs from outstanding administrative requirements. A dated checklist was agreed for the next review.",
+          "tf": [
+            {
+              "prompt": "The centre had already reopened when the inspector arrived.",
+              "answer": "False",
+              "feedback": "It was planning to reopen."
+            },
+            {
+              "prompt": "The lighting records were complete.",
+              "answer": "False",
+              "feedback": "They were incomplete."
+            },
+            {
+              "prompt": "A dated checklist was agreed.",
+              "answer": "True",
+              "feedback": "The final sentence confirms this."
+            },
+            {
+              "prompt": "Room names differed between the plans.",
+              "answer": "True",
+              "feedback": "The two documents used different names."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was the visit requested?",
+              "answer": "To review the premises before bookings",
+              "options": [
+                "To review the premises before bookings",
+                "To advertise a new course",
+                "To replace the authority"
+              ],
+              "feedback": "The manager wanted a review before accepting bookings."
+            },
+            {
+              "prompt": "What made locations difficult to identify?",
+              "answer": "Inconsistent room names",
+              "options": [
+                "Inconsistent room names",
+                "The absence of any floor plan",
+                "A missing street name"
+              ],
+              "feedback": "The plans used different names."
+            },
+            {
+              "prompt": "What did the manager supply the following week?",
+              "answer": "A corrected plan",
+              "options": [
+                "A corrected plan",
+                "A final reopening decision",
+                "A new booking contract"
+              ],
+              "feedback": "The report explicitly mentions a corrected plan."
+            },
+            {
+              "prompt": "What distinction did the staff meeting emphasise?",
+              "answer": "Finished repairs versus outstanding requirements",
+              "options": [
+                "Finished repairs versus outstanding requirements",
+                "Large rooms versus small rooms",
+                "Employees versus visitors"
+              ],
+              "feedback": "The manager asked staff to separate completed repairs from requirements still open."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Safety vocabulary in a building file",
+          "cloze": "The revised [[s4-01-009]] (evaluation of fire hazards and risk) lists an [[s4-01-002]] (path used to leave a building in an emergency), a [[s4-01-026]] (sign identifying an emergency exit) and an [[s4-01-028]] (designated place to gather after evacuation). The reception [[s4-01-024]] (area for people waiting) is shown beside the entrance. A [[s4-01-017]] (employee working at that time) checks the [[s4-01-011]] (maximum permitted number of people), and the file records an [[s4-01-025]] (practice leaving a building).",
+          "readingTitle": "A clearer evacuation document",
+          "reading": "A college invited students to review a bilingual evacuation document for a fictional training centre. The English version had been written several years earlier and contained inconsistent translations of the Polish room names. The students were given a drawing and a list of authorised labels, rather than a real evacuation task. One group checked signs and room names, while another examined whether the vocabulary matched the fire risk assessment. They found that the term assembly point had been used for two unrelated places. Their lecturer asked them to correct the translation, not to redesign the building. At the end, a second group checked the revised document independently. The final file included a short terminology index and a date for the next language review.",
+          "tf": [
+            {
+              "prompt": "No independent check took place.",
+              "answer": "False",
+              "feedback": "A second group checked the document."
+            },
+            {
+              "prompt": "Students were asked to redesign the building.",
+              "answer": "False",
+              "feedback": "They were asked to correct translations."
+            },
+            {
+              "prompt": "Two places had the same assembly point label.",
+              "answer": "True",
+              "feedback": "The text identifies this inconsistency."
+            },
+            {
+              "prompt": "The centre was fictional.",
+              "answer": "True",
+              "feedback": "The exercise concerns a fictional centre."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the original problem?",
+              "answer": "Inconsistent English translations",
+              "options": [
+                "Inconsistent English translations",
+                "A missing classroom lecturer",
+                "A new building contract"
+              ],
+              "feedback": "The English room names were inconsistent."
+            },
+            {
+              "prompt": "What did students receive?",
+              "answer": "A drawing and authorised labels",
+              "options": [
+                "A drawing and authorised labels",
+                "A construction licence",
+                "An incident command radio"
+              ],
+              "feedback": "The text names the drawing and list."
+            },
+            {
+              "prompt": "What did the second team examine?",
+              "answer": "Consistency with the fire risk assessment",
+              "options": [
+                "Consistency with the fire risk assessment",
+                "The cost of rebuilding",
+                "The number of students enrolled"
+              ],
+              "feedback": "The group compared the vocabulary with the assessment."
+            },
+            {
+              "prompt": "What accompanied the final file?",
+              "answer": "A terminology index and review date",
+              "options": [
+                "A terminology index and review date",
+                "A new building layout",
+                "A list of emergency telephone numbers"
+              ],
+              "feedback": "These were included in the final file."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Legal language and responsibility",
+          "cloze": "The case file concerns [[s4-01-006]] (implementation of legal requirements) and a [[s4-01-016]] (failure to meet fire safety rules). It contains a [[s4-01-007]] (official notice prohibiting use), a note on how to [[s4-01-021]] (formally challenge an official ruling), and an [[s4-01-036]] (change to existing rules). The owner agreed to [[s4-01-034]] (perform a formal examination); the equipment register includes a [[s4-01-027]] (equipment detecting or signalling a fire) and [[s4-01-019]] (equipment supplying breathable air).",
+          "readingTitle": "Reading an administrative record",
+          "reading": "A training group studied a fictional administrative file concerning a small business. The file contained a notice issued by an authority, a letter from the owner and a later inspection record. The notice used formal language, while the letter expressed the owner's disagreement with one of its findings. Students were asked to identify which document contained a binding decision and which merely stated a person's opinion. They also compared two versions of a regulation, but the lecturer warned that the exercise was not legal advice. One student initially translated enforcement as punishment. The class discussed why that translation was too narrow and amended the bilingual glossary. The completed worksheet recorded the author, date and purpose of each document, helping readers understand the difference between a claim and an official finding.",
+          "tf": [
+            {
+              "prompt": "The exercise was presented as legal advice.",
+              "answer": "False",
+              "feedback": "The lecturer explicitly said it was not."
+            },
+            {
+              "prompt": "Students compared two versions of a regulation.",
+              "answer": "True",
+              "feedback": "The lecturer provided the comparison."
+            },
+            {
+              "prompt": "The glossary was amended.",
+              "answer": "True",
+              "feedback": "The class revised the translation."
+            },
+            {
+              "prompt": "The owner's letter was the binding decision.",
+              "answer": "False",
+              "feedback": "It expressed the owner's disagreement."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Which document expressed disagreement?",
+              "answer": "The owner's letter",
+              "options": [
+                "The owner's letter",
+                "The equipment inventory",
+                "The bilingual glossary"
+              ],
+              "feedback": "The letter stated the owner's opinion."
+            },
+            {
+              "prompt": "Which term was initially translated too narrowly?",
+              "answer": "Enforcement",
+              "options": [
+                "Enforcement",
+                "Premises",
+                "Inspection"
+              ],
+              "feedback": "A student translated enforcement as punishment."
+            },
+            {
+              "prompt": "What did the completed worksheet identify?",
+              "answer": "Author, date and purpose of documents",
+              "options": [
+                "Author, date and purpose of documents",
+                "The business's future income",
+                "The details of a building redesign"
+              ],
+              "feedback": "The final sentence states the three fields."
+            },
+            {
+              "prompt": "What was the principal skill?",
+              "answer": "Distinguishing claims from formal findings",
+              "options": [
+                "Distinguishing claims from formal findings",
+                "Issuing actual administrative decisions",
+                "Choosing firefighting equipment"
+              ],
+              "feedback": "The task focused on reading legal and administrative language."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s4-01-001",
+          "prompt": "The inspector reviewed the ___ in the building (provisions allowing safe evacuation)."
+        },
+        {
+          "termId": "s4-01-002",
+          "prompt": "The plan shows the nearest ___ (path used to leave a building in an emergency)."
+        },
+        {
+          "termId": "s4-01-003",
+          "prompt": "The manager arranged a ___ (formal examination of fire safety)."
+        },
+        {
+          "termId": "s4-01-004",
+          "prompt": "The health lesson discussed ___ (illness caused by inhaling carbon monoxide)."
+        },
+        {
+          "termId": "s4-01-005",
+          "prompt": "The inventory included a ___ (pressurised container for gas)."
+        },
+        {
+          "termId": "s4-01-006",
+          "prompt": "The seminar examined ___ of safety legislation (implementation of legal requirements)."
+        },
+        {
+          "termId": "s4-01-007",
+          "prompt": "The case study discusses the meaning of a ___ (official notice prohibiting use)."
+        },
+        {
+          "termId": "s4-01-008",
+          "prompt": "The inspection report identified a ___ (exit obstructed by an object)."
+        },
+        {
+          "termId": "s4-01-009",
+          "prompt": "The owner reviewed the ___ (evaluation of fire hazards and risk)."
+        },
+        {
+          "termId": "s4-01-010",
+          "prompt": "The report records damage associated with ___ (entry by physical force)."
+        },
+        {
+          "termId": "s4-01-011",
+          "prompt": "The venue displayed its ___ (maximum permitted number of people)."
+        },
+        {
+          "termId": "s4-01-012",
+          "prompt": "The technician tested the ___ (lighting for loss of normal supply)."
+        },
+        {
+          "termId": "s4-01-013",
+          "prompt": "The ___ remained closed during the inspection (building or part used by a business)."
+        },
+        {
+          "termId": "s4-01-014",
+          "prompt": "The operator received an ___ in writing (formal decision of an authority)."
+        },
+        {
+          "termId": "s4-01-015",
+          "prompt": "The report listed ___ for each deficiency (actions to correct faults)."
+        },
+        {
+          "termId": "s4-01-016",
+          "prompt": "The inspector documented a ___ (failure to meet fire safety rules)."
+        },
+        {
+          "termId": "s4-01-017",
+          "prompt": "A ___ answered the inspector's questions (employee working at that time)."
+        },
+        {
+          "termId": "s4-01-018",
+          "prompt": "The floor plan identifies an ___ (room next to another room)."
+        },
+        {
+          "termId": "s4-01-019",
+          "prompt": "The equipment record lists ___ separately (equipment supplying breathable air)."
+        },
+        {
+          "termId": "s4-01-020",
+          "prompt": "The exercise report describes a person who was ___ (unable to get out)."
+        },
+        {
+          "termId": "s4-01-021",
+          "prompt": "The owner asked how to ___ (formally challenge an official ruling)."
+        },
+        {
+          "termId": "s4-01-022",
+          "prompt": "The law seminar refers to the ___ (Polish statute concerning fire protection)."
+        },
+        {
+          "termId": "s4-01-023",
+          "prompt": "The business register identifies the venue as an ___ (venue for a timed puzzle game)."
+        },
+        {
+          "termId": "s4-01-024",
+          "prompt": "The diagram labels the ___ near reception (area for people waiting)."
+        },
+        {
+          "termId": "s4-01-025",
+          "prompt": "The school recorded an ___ in its safety log (practice leaving a building)."
+        },
+        {
+          "termId": "s4-01-026",
+          "prompt": "A ___ was missing from the inventory (sign identifying an emergency exit)."
+        },
+        {
+          "termId": "s4-01-027",
+          "prompt": "The maintenance log includes the ___ (equipment detecting or signalling a fire)."
+        },
+        {
+          "termId": "s4-01-028",
+          "prompt": "The evacuation plan identifies the ___ (designated place to gather after evacuation)."
+        },
+        {
+          "termId": "s4-01-029",
+          "prompt": "The photograph shows a ___ window (fitted with metal bars)."
+        },
+        {
+          "termId": "s4-01-030",
+          "prompt": "The survey records a ___ window (covered with wooden boards)."
+        },
+        {
+          "termId": "s4-01-031",
+          "prompt": "The technical glossary distinguishes a ___ from a faulty valve (loss of cylinder integrity)."
+        },
+        {
+          "termId": "s4-01-032",
+          "prompt": "The inventory includes a ___ (heater using gaseous fuel)."
+        },
+        {
+          "termId": "s4-01-033",
+          "prompt": "The label identifies ___ as the product (mixture of two gaseous hydrocarbons)."
+        },
+        {
+          "termId": "s4-01-034",
+          "prompt": "The authority arranged to ___ (perform a formal examination)."
+        },
+        {
+          "termId": "s4-01-035",
+          "prompt": "The case study asks when an authority may ___ (formally prohibit use through a notice)."
+        },
+        {
+          "termId": "s4-01-036",
+          "prompt": "The lecturer compared the ___ with the earlier wording (change to existing rules)."
+        }
+      ]
+    },
+    "s4-02": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "Evidence and findings",
+          "cloze": "The file contains a [[s4-02-004]] (formal investigation of a fire), a [[s4-02-011]] (account given by a witness) and an [[s4-02-032]] (document listing evidence items). A [[s4-02-016]] (specialist formally appointed by a court) considered the [[s4-02-022]] (location of the main burning area); the report distinguishes a [[s4-02-033]] (result supported by verified information) from an [[s4-02-034]] (account not yet checked for accuracy) and explains the duty to [[s4-02-017]] (protect material for an investigation).",
+          "readingTitle": "An investigation summary",
+          "reading": "Following a fictional commercial fire, a local authority commissioned a summary for a language training exercise. The initial document recorded extensive property loss, but contained no established cause. A witness had described hearing an unusual sound; the investigator included the statement without treating it as proof of deliberate ignition. A second document dealt with environmental monitoring and did not comment on the cause. The students received both documents in an anonymised form. Their task was to produce a short public summary that separated the witness account from confirmed findings. They also identified several technical expressions that needed explanation for non-specialist readers. The final version retained the uncertainty rather than replacing it with a more dramatic conclusion, and the lecturer praised that distinction as a feature of reliable reporting.",
+          "tf": [
+            {
+              "prompt": "The witness account was included.",
+              "answer": "True",
+              "feedback": "The investigator included it."
+            },
+            {
+              "prompt": "The cause had been established in the initial document.",
+              "answer": "False",
+              "feedback": "No cause was established."
+            },
+            {
+              "prompt": "The final summary retained uncertainty.",
+              "answer": "True",
+              "feedback": "It avoided an unsupported conclusion."
+            },
+            {
+              "prompt": "The environmental document established the cause.",
+              "answer": "False",
+              "feedback": "It did not comment on the cause."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What kind of incident was described?",
+              "answer": "A fictional commercial fire",
+              "options": [
+                "A fictional commercial fire",
+                "A railway derailment",
+                "A medical appointment"
+              ],
+              "feedback": "The opening sentence identifies the scenario."
+            },
+            {
+              "prompt": "What was the second document about?",
+              "answer": "Environmental monitoring",
+              "options": [
+                "Environmental monitoring",
+                "Building ownership",
+                "An employment contract"
+              ],
+              "feedback": "It focused on monitoring."
+            },
+            {
+              "prompt": "Who needed the technical expressions explained?",
+              "answer": "Non-specialist readers",
+              "options": [
+                "Non-specialist readers",
+                "Only fire experts",
+                "Only the witness"
+              ],
+              "feedback": "The expressions needed clarification for general readers."
+            },
+            {
+              "prompt": "What did the lecturer praise?",
+              "answer": "Distinguishing uncertainty from findings",
+              "options": [
+                "Distinguishing uncertainty from findings",
+                "A dramatic conclusion",
+                "Removing all witness statements"
+              ],
+              "feedback": "Reliable reporting retained uncertainty."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Environmental documentation",
+          "cloze": "The fictional [[s4-02-021]] (large indoor commercial space) incident prompted a [[s4-02-005]] (warning addressed to the population). The report distinguishes [[s4-02-006]] (measurement of air conditions) and [[s4-02-018]] (concentrations of airborne particles) from observations of [[s4-02-007]] (water flowing away from firefighting). It also discusses [[s4-02-031]] (effect on the natural environment), [[s4-02-036]] (ability of a business to continue functioning) and [[s4-02-012]] (economic loss of property).",
+          "readingTitle": "Communicating with the public",
+          "reading": "A council communication team received three reports concerning a fictional warehouse incident. The first described business disruption, the second recorded environmental measurements and the third summarised residents' questions. The team noticed that a draft announcement treated all the measurements as if they referred to the same location. In fact, the monitoring stations were situated in different areas. A specialist therefore checked the draft and recommended that every measurement be linked to its own record. The council also prepared a separate update for traders affected by the temporary closure. It avoided giving a date for reopening because the necessary assessments had not been completed. Students reviewing the material were asked to explain how the audience and purpose of each document affected its vocabulary.",
+          "tf": [
+            {
+              "prompt": "All monitoring stations were in the same place.",
+              "answer": "False",
+              "feedback": "They were in different areas."
+            },
+            {
+              "prompt": "Three reports were provided.",
+              "answer": "True",
+              "feedback": "The opening sentence states this."
+            },
+            {
+              "prompt": "A separate update was prepared for traders.",
+              "answer": "True",
+              "feedback": "The council prepared one."
+            },
+            {
+              "prompt": "The council announced a reopening date.",
+              "answer": "False",
+              "feedback": "It avoided doing so."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was wrong with the draft announcement?",
+              "answer": "Measurements were linked to the wrong shared location",
+              "options": [
+                "Measurements were linked to the wrong shared location",
+                "The font was too small",
+                "All reports were missing"
+              ],
+              "feedback": "The draft treated measurements as coming from one location."
+            },
+            {
+              "prompt": "Who checked the draft?",
+              "answer": "A specialist",
+              "options": [
+                "A specialist",
+                "A shop customer",
+                "A journalist from abroad"
+              ],
+              "feedback": "The specialist recommended linking measurements to records."
+            },
+            {
+              "prompt": "Why was a reopening date omitted?",
+              "answer": "Assessments were incomplete",
+              "options": [
+                "Assessments were incomplete",
+                "The shops were permanently closed",
+                "The monitoring stations were removed"
+              ],
+              "feedback": "The assessments had not been completed."
+            },
+            {
+              "prompt": "What were students asked to analyse?",
+              "answer": "How audience and purpose affect vocabulary",
+              "options": [
+                "How audience and purpose affect vocabulary",
+                "How to operate monitoring equipment",
+                "How to calculate business income"
+              ],
+              "feedback": "The final sentence states the language task."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Reading a technical inventory",
+          "cloze": "The catalogue lists an [[s4-02-025]] (British term for a firefighting vehicle), a [[s4-02-009]] (robot used by fire services) and a [[s4-02-024]] (device delivering a large water stream). Its images are labelled using [[s4-02-020]] (visual representation of temperature differences); the lesson compares [[s4-02-014]] (firefighting approach from outside) with [[s4-02-015]] (firefighting inside a structure). A separate note explains [[s4-02-002]] (physical barrier limiting fire spread) and [[s4-02-003]] (failure and collapse of a structure).",
+          "readingTitle": "A review of response terminology",
+          "reading": "A fire service museum planned an educational display about the language used in reports of large commercial incidents. The curator wanted visitors to understand the difference between the names of equipment, descriptions of structural damage and the names of operational approaches. The display used photographs of museum exhibits rather than incident footage. A volunteer initially placed structural collapse under equipment, although the phrase describes a condition rather than an object. Another volunteer suggested adding a glossary of British firefighting terms. The curator approved this idea and asked a language tutor to check the definitions. The completed display avoided practical instructions, since its purpose was to explain vocabulary to visitors. A separate panel acknowledged that terminology may vary between countries and organisations.",
+          "tf": [
+            {
+              "prompt": "A language tutor checked definitions.",
+              "answer": "True",
+              "feedback": "The curator requested this."
+            },
+            {
+              "prompt": "The display used museum photographs.",
+              "answer": "True",
+              "feedback": "It used exhibit photographs."
+            },
+            {
+              "prompt": "The display provided operational instructions.",
+              "answer": "False",
+              "feedback": "It intentionally avoided them."
+            },
+            {
+              "prompt": "Structural collapse is a piece of equipment.",
+              "answer": "False",
+              "feedback": "It describes a condition."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the curator's aim?",
+              "answer": "Explain categories of report vocabulary",
+              "options": [
+                "Explain categories of report vocabulary",
+                "Train visitors to command incidents",
+                "Investigate a real fire"
+              ],
+              "feedback": "The exhibit explained language categories."
+            },
+            {
+              "prompt": "Who suggested a glossary?",
+              "answer": "A volunteer",
+              "options": [
+                "A volunteer",
+                "A building owner",
+                "A court expert"
+              ],
+              "feedback": "A volunteer made the suggestion."
+            },
+            {
+              "prompt": "Why was structural collapse moved?",
+              "answer": "It describes damage rather than equipment",
+              "options": [
+                "It describes damage rather than equipment",
+                "It was an American spelling",
+                "It was a personal name"
+              ],
+              "feedback": "The phrase is not an object."
+            },
+            {
+              "prompt": "What did the additional panel acknowledge?",
+              "answer": "Terminology varies by country and organisation",
+              "options": [
+                "Terminology varies by country and organisation",
+                "All countries use identical terms",
+                "Only museum staff use English"
+              ],
+              "feedback": "The final sentence states the variation."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s4-02-001",
+          "prompt": "The engineer estimated the ___ of the warehouse (potential heat from combustible contents)."
+        },
+        {
+          "termId": "s4-02-002",
+          "prompt": "The design review examined ___ (physical barrier limiting fire spread)."
+        },
+        {
+          "termId": "s4-02-003",
+          "prompt": "The report assessed the risk of ___ (failure and collapse of a structure)."
+        },
+        {
+          "termId": "s4-02-004",
+          "prompt": "The university offers a lecture on ___ (formal investigation of a fire)."
+        },
+        {
+          "termId": "s4-02-005",
+          "prompt": "The authority issued a ___ (warning addressed to the population)."
+        },
+        {
+          "termId": "s4-02-006",
+          "prompt": "The incident report includes ___ results (measurement of air conditions)."
+        },
+        {
+          "termId": "s4-02-007",
+          "prompt": "The environmental team assessed the ___ (water flowing away from firefighting)."
+        },
+        {
+          "termId": "s4-02-008",
+          "prompt": "The surveyor documented the ___ (harm caused by fire)."
+        },
+        {
+          "termId": "s4-02-009",
+          "prompt": "A ___ was displayed at the exhibition (robot used by fire services)."
+        },
+        {
+          "termId": "s4-02-010",
+          "prompt": "The investigators documented the ___ (location of an incident)."
+        },
+        {
+          "termId": "s4-02-011",
+          "prompt": "The investigator reviewed a ___ (account given by a witness)."
+        },
+        {
+          "termId": "s4-02-012",
+          "prompt": "The report contains an estimate of ___ (economic loss of property)."
+        },
+        {
+          "termId": "s4-02-013",
+          "prompt": "The investigators considered ___ as an unconfirmed possibility (intentionally starting a fire)."
+        },
+        {
+          "termId": "s4-02-014",
+          "prompt": "The glossary contrasts ___ with interior attack (firefighting approach from outside)."
+        },
+        {
+          "termId": "s4-02-015",
+          "prompt": "The training report identifies ___ as a separate category (firefighting inside a structure)."
+        },
+        {
+          "termId": "s4-02-016",
+          "prompt": "A ___ prepared an independent opinion (specialist formally appointed by a court)."
+        },
+        {
+          "termId": "s4-02-017",
+          "prompt": "The course discusses the duty to ___ (protect material for an investigation)."
+        },
+        {
+          "termId": "s4-02-018",
+          "prompt": "The environmental report compares ___ at monitoring stations (concentrations of airborne particles)."
+        },
+        {
+          "termId": "s4-02-019",
+          "prompt": "The report refers to ___ without identifying its cause (fast extension of a fire)."
+        },
+        {
+          "termId": "s4-02-020",
+          "prompt": "The equipment presentation introduces ___ (visual representation of temperature differences)."
+        },
+        {
+          "termId": "s4-02-021",
+          "prompt": "The property register describes the building as a ___ (large indoor commercial space)."
+        },
+        {
+          "termId": "s4-02-022",
+          "prompt": "The investigation distinguishes the ___ from the suspected cause (location of the main burning area)."
+        },
+        {
+          "termId": "s4-02-023",
+          "prompt": "The organisational chart includes an ___ (group assigned to operational work)."
+        },
+        {
+          "termId": "s4-02-024",
+          "prompt": "The equipment catalogue identifies the ___ as a firefighting appliance component (device delivering a large water stream)."
+        },
+        {
+          "termId": "s4-02-025",
+          "prompt": "The fleet inventory lists each ___ by registration number (British term for a firefighting vehicle)."
+        },
+        {
+          "termId": "s4-02-026",
+          "prompt": "The attendance sheet identifies each ___ (team assigned to a vehicle or task)."
+        },
+        {
+          "termId": "s4-02-027",
+          "prompt": "The building records include a ___ (equipment for recording or observing video)."
+        },
+        {
+          "termId": "s4-02-028",
+          "prompt": "The translation task includes ___ (Polish national crisis communication institution)."
+        },
+        {
+          "termId": "s4-02-029",
+          "prompt": "The descriptive phrase ___ appears in the vocabulary exercise (continuing to burn without visible flames)."
+        },
+        {
+          "termId": "s4-02-030",
+          "prompt": "A ___ was requested before the property was reopened (evaluation of a building's structural condition)."
+        },
+        {
+          "termId": "s4-02-031",
+          "prompt": "The ___ of the incident was reviewed separately (effect on the natural environment)."
+        },
+        {
+          "termId": "s4-02-032",
+          "prompt": "The ___ records the reference number of each item (document listing evidence items)."
+        },
+        {
+          "termId": "s4-02-033",
+          "prompt": "The editor distinguished a ___ from a hypothesis (result supported by verified information)."
+        },
+        {
+          "termId": "s4-02-034",
+          "prompt": "The spokesperson marked the social media claim as an ___ (account not yet checked for accuracy)."
+        },
+        {
+          "termId": "s4-02-035",
+          "prompt": "The diagram explains ___ in general terms (management of an emergency response)."
+        },
+        {
+          "termId": "s4-02-036",
+          "prompt": "The council discussed ___ with affected traders (ability of a business to continue functioning)."
+        }
+      ]
+    },
+    "s4-03": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "Forest fuels",
+          "cloze": "The survey distinguishes [[s4-03-016]] (fallen leaves on the forest floor), [[s4-03-015]] (partly decomposed organic forest layer) and [[s4-03-031]] (soil composed predominantly of inorganic particles). The diagram labels the [[s4-03-035]] (ground layer of woodland) and the [[s4-03-014]] (upper layer formed by tree crowns). Its tables compare [[s4-03-026]] (water content of combustible material), [[s4-03-034]] (category of combustible material) and [[s4-03-001]] (quantity of available combustible material).",
+          "readingTitle": "An educational field survey",
+          "reading": "A university ecology group collected samples from three woodland plots as part of a fictional English-language field course. The aim was to describe the materials accurately rather than conduct a fire experiment. Students identified fallen leaves, partly decomposed organic matter and mineral soil in separate containers. One group had labelled all three samples as litter, so the lecturer asked them to compare the definitions in a glossary. They revised their labels and recorded the moisture measurements in a table. The results differed between plots, but the class did not use this limited sample to draw conclusions about the whole forest. At the final meeting, they prepared bilingual captions for a cross-section drawing. The captions distinguished physical location from the type of material present.",
+          "tf": [
+            {
+              "prompt": "Bilingual captions were produced.",
+              "answer": "True",
+              "feedback": "The final meeting produced captions."
+            },
+            {
+              "prompt": "Students generalised the results to the whole forest.",
+              "answer": "False",
+              "feedback": "They avoided that conclusion."
+            },
+            {
+              "prompt": "Three materials were kept in separate containers.",
+              "answer": "True",
+              "feedback": "The text lists them separately."
+            },
+            {
+              "prompt": "The group conducted a fire experiment.",
+              "answer": "False",
+              "feedback": "The course focused on describing samples."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why were labels revised?",
+              "answer": "Three different materials had been called litter",
+              "options": [
+                "Three different materials had been called litter",
+                "The containers had disappeared",
+                "The plots were renamed"
+              ],
+              "feedback": "The original labels were inaccurate."
+            },
+            {
+              "prompt": "What was entered in a table?",
+              "answer": "Moisture measurements",
+              "options": [
+                "Moisture measurements",
+                "Student attendance",
+                "Vehicle registration numbers"
+              ],
+              "feedback": "The students recorded moisture data."
+            },
+            {
+              "prompt": "Which resource helped correct the labels?",
+              "answer": "A glossary",
+              "options": [
+                "A glossary",
+                "A newspaper report",
+                "A road map"
+              ],
+              "feedback": "The lecturer referred them to definitions."
+            },
+            {
+              "prompt": "What did the captions distinguish?",
+              "answer": "Location from material type",
+              "options": [
+                "Location from material type",
+                "Countries from cities",
+                "Personnel from vehicles"
+              ],
+              "feedback": "The last sentence explains the distinction."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Describing fire behaviour",
+          "cloze": "The legend distinguishes [[s4-03-002]] (fire burning surface vegetation), [[s4-03-013]] (fire within organic material beneath the surface) and [[s4-03-003]] (fire in tree crowns). It labels the [[s4-03-007]] (leading part of a fire), a [[s4-03-019]] (side of a fire perimeter) and a [[s4-03-017]] (separate ignition away from the main fire). The lecture also explains the terms [[s4-03-005]] (transport of burning particles producing new ignitions) and [[s4-03-020]] (thermal energy transmitted by radiation).",
+          "readingTitle": "A map legend for a lecture",
+          "reading": "A lecturer prepared a fictional set of maps for a lesson on describing wildland fires. Each map was intended to illustrate a different type of information, not to represent an actual incident. The first showed vegetation categories, the second displayed a simplified fire perimeter and the third recorded general weather observations. Students worked in pairs to write captions for the maps. A pair confused the term flank with front, while another treated a spot fire as a separate type of vegetation. The lecturer corrected both errors using the glossary. Later, the students exchanged captions and identified which statements could be supported by the relevant map. They were reminded that a diagram cannot establish every feature of a real fire, and that labels should not be treated as operational predictions.",
+          "tf": [
+            {
+              "prompt": "The maps represented an actual incident.",
+              "answer": "False",
+              "feedback": "They were fictional teaching diagrams."
+            },
+            {
+              "prompt": "The diagrams were presented as operational predictions.",
+              "answer": "False",
+              "feedback": "The lecturer warned against that."
+            },
+            {
+              "prompt": "The third map contained weather observations.",
+              "answer": "True",
+              "feedback": "The passage identifies its subject."
+            },
+            {
+              "prompt": "Both terminology errors were corrected.",
+              "answer": "True",
+              "feedback": "The lecturer corrected them."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did the first map show?",
+              "answer": "Vegetation categories",
+              "options": [
+                "Vegetation categories",
+                "A real command post",
+                "Traffic routes"
+              ],
+              "feedback": "The opening paragraph identifies vegetation."
+            },
+            {
+              "prompt": "Which two terms were confused?",
+              "answer": "Flank and front",
+              "options": [
+                "Flank and front",
+                "Fuel and water",
+                "Map and report"
+              ],
+              "feedback": "The first pair confused these terms."
+            },
+            {
+              "prompt": "What did the second pair misclassify?",
+              "answer": "A spot fire",
+              "options": [
+                "A spot fire",
+                "A weather station",
+                "A vehicle"
+              ],
+              "feedback": "They treated a spot fire as vegetation."
+            },
+            {
+              "prompt": "Why did students exchange captions?",
+              "answer": "To check support from the relevant map",
+              "options": [
+                "To check support from the relevant map",
+                "To choose an actual tactic",
+                "To count fire engines"
+              ],
+              "feedback": "They checked whether statements were supported."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Safety language",
+          "cloze": "The training document distinguishes [[s4-03-008]] (situation in which escape is cut off) from [[s4-03-018]] (event in which fire passes over a location). It explains [[s4-03-021]] (understanding current circumstances and their significance), lists a [[s4-03-010]] (personal protective shelter for a fire emergency) in the equipment glossary and defines a [[s4-03-022]] (dead tree that remains standing). A separate section compares [[s4-03-006]] (change in wind direction), [[s4-03-027]] (inclination of the ground) and [[s4-03-024]] (classification of forest fire danger).",
+          "readingTitle": "An evidence-based safety review",
+          "reading": "A safety committee reviewed an anonymised fictional training exercise to improve its English-language glossary. Several participants had used the same word for a dangerous condition, an equipment item and an organisational concept. The committee therefore asked the language tutor to organise the terms into three categories. One section dealt with environmental observations, while another explained the vocabulary of personal safety. A third section collected statements about communication and situational awareness. The committee did not attempt to turn the glossary into a field manual. Instead, it added a note that real safety decisions depend on appropriate training and current conditions. During a final review, students were asked to identify whether each sentence described a physical object, a condition or an abstract concept. Their corrections improved the clarity of the handout.",
+          "tf": [
+            {
+              "prompt": "The glossary covered communication.",
+              "answer": "True",
+              "feedback": "The third section addressed communication."
+            },
+            {
+              "prompt": "The committee wanted a field manual.",
+              "answer": "False",
+              "feedback": "It explicitly avoided that purpose."
+            },
+            {
+              "prompt": "The exercise was anonymised and fictional.",
+              "answer": "True",
+              "feedback": "The first sentence states both."
+            },
+            {
+              "prompt": "Students made no corrections.",
+              "answer": "False",
+              "feedback": "Their corrections improved clarity."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What prompted the review?",
+              "answer": "Confusion between different categories of words",
+              "options": [
+                "Confusion between different categories of words",
+                "A request to buy vehicles",
+                "A new examination timetable"
+              ],
+              "feedback": "Participants had confused categories."
+            },
+            {
+              "prompt": "Who was asked to organise the terms?",
+              "answer": "The language tutor",
+              "options": [
+                "The language tutor",
+                "A weather presenter",
+                "A museum visitor"
+              ],
+              "feedback": "The committee asked the tutor."
+            },
+            {
+              "prompt": "What did the note emphasise?",
+              "answer": "Training and current conditions matter for safety decisions",
+              "options": [
+                "Training and current conditions matter for safety decisions",
+                "The glossary replaces training",
+                "Every fire behaves identically"
+              ],
+              "feedback": "The note explicitly rejected a field-manual role."
+            },
+            {
+              "prompt": "What was the final language task?",
+              "answer": "Classify sentences by what they describe",
+              "options": [
+                "Classify sentences by what they describe",
+                "Predict the development of a fire",
+                "Choose equipment for an incident"
+              ],
+              "feedback": "The task classified objects, conditions and concepts."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s4-03-001",
+          "prompt": "The survey assessed the ___ in the forest (quantity of available combustible material)."
+        },
+        {
+          "termId": "s4-03-002",
+          "prompt": "The textbook diagram shows a ___ (fire burning surface vegetation)."
+        },
+        {
+          "termId": "s4-03-003",
+          "prompt": "The students compared a ___ with other vegetation fires (fire in tree crowns)."
+        },
+        {
+          "termId": "s4-03-004",
+          "prompt": "An ___ can remain hot after visible flames disappear (glowing piece of burning material)."
+        },
+        {
+          "termId": "s4-03-005",
+          "prompt": "The lesson explains the term ___ in wildland fire science (transport of burning particles producing new ignitions)."
+        },
+        {
+          "termId": "s4-03-006",
+          "prompt": "The weather report recorded a ___ (change in wind direction)."
+        },
+        {
+          "termId": "s4-03-007",
+          "prompt": "The map identifies the reported ___ (leading part of a fire)."
+        },
+        {
+          "termId": "s4-03-008",
+          "prompt": "The safety seminar considered the risk of ___ (situation in which escape is cut off)."
+        },
+        {
+          "termId": "s4-03-009",
+          "prompt": "A ___ was visible above the woodland (rising column from a fire)."
+        },
+        {
+          "termId": "s4-03-010",
+          "prompt": "The equipment display included a ___ (personal protective shelter for a fire emergency)."
+        },
+        {
+          "termId": "s4-03-011",
+          "prompt": "The survey describes the local ___ (plants of an area)."
+        },
+        {
+          "termId": "s4-03-012",
+          "prompt": "The course includes a lecture on ___ (weather conditions associated with fire danger)."
+        },
+        {
+          "termId": "s4-03-013",
+          "prompt": "The ecology lesson distinguishes a ___ from burning surface vegetation (fire within organic material beneath the surface)."
+        },
+        {
+          "termId": "s4-03-014",
+          "prompt": "The illustration labels the ___ above the forest floor (upper layer formed by tree crowns)."
+        },
+        {
+          "termId": "s4-03-015",
+          "prompt": "The soil diagram identifies ___ beneath fresh leaves (partly decomposed organic forest layer)."
+        },
+        {
+          "termId": "s4-03-016",
+          "prompt": "The field survey records ___ separately from mineral soil (fallen leaves on the forest floor)."
+        },
+        {
+          "termId": "s4-03-017",
+          "prompt": "The terminology card defines a ___ as a separate fire started by transported burning material (separate ignition away from the main fire)."
+        },
+        {
+          "termId": "s4-03-018",
+          "prompt": "The safety lecture discusses the meaning of ___ (event in which fire passes over a location)."
+        },
+        {
+          "termId": "s4-03-019",
+          "prompt": "The map legend identifies the ___ of a fictional fire (side of a fire perimeter)."
+        },
+        {
+          "termId": "s4-03-020",
+          "prompt": "The physics lesson explains ___ as energy transferred by radiation (thermal energy transmitted by radiation)."
+        },
+        {
+          "termId": "s4-03-021",
+          "prompt": "The debrief emphasised ___ and accurate information (understanding current circumstances and their significance)."
+        },
+        {
+          "termId": "s4-03-022",
+          "prompt": "The woodland survey marks a ___ on the map (dead tree that remains standing)."
+        },
+        {
+          "termId": "s4-03-023",
+          "prompt": "The fuel catalogue distinguishes ___ from grass (large woody material)."
+        },
+        {
+          "termId": "s4-03-024",
+          "prompt": "The forestry bulletin includes the ___ (classification of forest fire danger)."
+        },
+        {
+          "termId": "s4-03-025",
+          "prompt": "The glossary expands ___ in Polish (Polish forest research institution)."
+        },
+        {
+          "termId": "s4-03-026",
+          "prompt": "The field study compares ___ across samples (water content of combustible material)."
+        },
+        {
+          "termId": "s4-03-027",
+          "prompt": "The survey records ___ as a terrain characteristic (inclination of the ground)."
+        },
+        {
+          "termId": "s4-03-028",
+          "prompt": "The module introduces ___ through diagrams and vocabulary (how a fire develops and changes)."
+        },
+        {
+          "termId": "s4-03-029",
+          "prompt": "The weather report describes the grass as ___ (extremely dry and readily ignitable)."
+        },
+        {
+          "termId": "s4-03-030",
+          "prompt": "The terminology worksheet distinguishes ___ from a continuous crown fire (burning of an individual tree crown)."
+        },
+        {
+          "termId": "s4-03-031",
+          "prompt": "The sample contains ___ rather than organic litter (soil composed predominantly of inorganic particles)."
+        },
+        {
+          "termId": "s4-03-032",
+          "prompt": "The research record includes a ___ at each sampling time (record of measured weather conditions)."
+        },
+        {
+          "termId": "s4-03-033",
+          "prompt": "The chart records ___ using compass points (direction from which wind blows)."
+        },
+        {
+          "termId": "s4-03-034",
+          "prompt": "The survey identifies ___ for each plot (category of combustible material)."
+        },
+        {
+          "termId": "s4-03-035",
+          "prompt": "The illustration shows the ___ below the canopy (ground layer of woodland)."
+        },
+        {
+          "termId": "s4-03-036",
+          "prompt": "The diagram uses ___ to label rising heated gases (rising mass of heated air and gases)."
+        }
+      ]
+    },
+    "s4-04": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "Reading a situation report",
+          "cloze": "The [[s4-04-032]] (map documenting an incident area) shows the [[s4-04-011]] (outer boundary of a fire), a [[s4-04-002]] (gap or strip limiting fire spread) and the [[s4-04-001]] (boundary established for control of fire). The written record includes [[s4-04-035]] (reported degree of control of spread), [[s4-04-026]] (collection of information about conditions), [[s4-04-025]] (defined part of an incident area) and [[s4-04-031]] (distribution of available people and equipment).",
+          "readingTitle": "A map and a written summary",
+          "reading": "A training coordinator supplied a fictional daily situation report and an accompanying map for an English lesson. The map legend identified several boundaries, but the written summary used an outdated reference number for one of them. A group of students checked the dates on both documents and found that the map had been revised later than the report. They added a note explaining the discrepancy instead of silently changing the source document. The coordinator also asked them to distinguish the reported containment status from a statement that all work had finished. At the end of the session, students prepared a brief summary for a reader who had not attended the exercise. Their summary identified the most recent document and listed the remaining points requiring clarification.",
+          "tf": [
+            {
+              "prompt": "Students silently edited the source report.",
+              "answer": "False",
+              "feedback": "They added an explanatory note."
+            },
+            {
+              "prompt": "The map had been revised later than the report.",
+              "answer": "True",
+              "feedback": "Students compared the dates."
+            },
+            {
+              "prompt": "The summary listed unresolved points.",
+              "answer": "True",
+              "feedback": "The last sentence confirms this."
+            },
+            {
+              "prompt": "The report and map had identical reference numbers.",
+              "answer": "False",
+              "feedback": "One reference was outdated."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What documents were supplied?",
+              "answer": "A situation report and map",
+              "options": [
+                "A situation report and map",
+                "An actual equipment order",
+                "A legal judgement"
+              ],
+              "feedback": "The coordinator supplied the two documents."
+            },
+            {
+              "prompt": "How was the discrepancy found?",
+              "answer": "By checking document dates",
+              "options": [
+                "By checking document dates",
+                "By measuring water pressure",
+                "By interviewing residents"
+              ],
+              "feedback": "The students compared dates."
+            },
+            {
+              "prompt": "Which distinction did the coordinator emphasise?",
+              "answer": "Containment versus completion of all work",
+              "options": [
+                "Containment versus completion of all work",
+                "Map size versus paper size",
+                "Training versus employment"
+              ],
+              "feedback": "Containment does not mean all work has finished."
+            },
+            {
+              "prompt": "Who was the summary intended for?",
+              "answer": "A reader absent from the exercise",
+              "options": [
+                "A reader absent from the exercise",
+                "Only the original map author",
+                "The owner of a vehicle"
+              ],
+              "feedback": "The final task targeted a reader who had not attended."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Resource vocabulary",
+          "cloze": "The [[s4-04-036]] (list of available equipment) separates [[s4-04-034]] (personnel and equipment on the ground) from [[s4-04-033]] (assistance provided by aircraft). The list includes a [[s4-04-030]] (firefighters working on foot with hand tools), a [[s4-04-010]] (implement operated by hand), a [[s4-04-020]] (tool with a flexible beating head), a [[s4-04-008]] (container suspended beneath a helicopter) and an [[s4-04-009]] (aircraft used for firefighting drops).",
+          "readingTitle": "An inventory with two categories",
+          "reading": "A fictional training centre compiled a catalogue of resources used in wildland firefighting. The project was intended to help English learners identify equipment and personnel categories. Photographs showed items from a teaching collection, and a separate list contained labels supplied by instructors. One student placed hand crew in the equipment column, although the expression refers to people rather than an object. Another student used aircraft as the name of a specific attachment. The tutor asked both groups to revise the captions using the catalogue definitions. The final version separated personnel, vehicles, aircraft and individual tools. It also included a note explaining that the list was educational and did not represent the resources required for any particular incident. Students then tested the index by searching for terms in either language.",
+          "tf": [
+            {
+              "prompt": "The final index could be searched in two languages.",
+              "answer": "True",
+              "feedback": "The closing sentence confirms this."
+            },
+            {
+              "prompt": "The photographs came from a live emergency.",
+              "answer": "False",
+              "feedback": "They showed teaching collection items."
+            },
+            {
+              "prompt": "Hand crew was initially classified incorrectly.",
+              "answer": "True",
+              "feedback": "It refers to people."
+            },
+            {
+              "prompt": "The catalogue specified required resources for actual incidents.",
+              "answer": "False",
+              "feedback": "It was only educational."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the project intended to teach?",
+              "answer": "Equipment and personnel categories",
+              "options": [
+                "Equipment and personnel categories",
+                "How to operate aircraft",
+                "How to select real incident resources"
+              ],
+              "feedback": "The goal was English terminology."
+            },
+            {
+              "prompt": "What did hand crew refer to?",
+              "answer": "People",
+              "options": [
+                "People",
+                "A single hand tool",
+                "An aircraft attachment"
+              ],
+              "feedback": "The text explicitly distinguishes people from objects."
+            },
+            {
+              "prompt": "What helped revise captions?",
+              "answer": "Catalogue definitions",
+              "options": [
+                "Catalogue definitions",
+                "An incident alarm",
+                "A weather forecast"
+              ],
+              "feedback": "The tutor directed students to definitions."
+            },
+            {
+              "prompt": "Which category appeared in the final version?",
+              "answer": "Individual tools",
+              "options": [
+                "Individual tools",
+                "Hospital departments",
+                "Railway platforms"
+              ],
+              "feedback": "The final list separated four resource categories."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Terminology in a debrief",
+          "cloze": "The debrief includes [[s4-04-013]] (approach addressing the burning edge), [[s4-04-014]] (approach operating away from the immediate burning edge) and [[s4-04-015]] (operations associated with the sides of a fire) as terminology headings. It records [[s4-04-018]] (land already affected by fire) and a [[s4-04-006]] (local area of residual heat or burning) in descriptive sections. The vocabulary appendix defines [[s4-04-005]] (work dealing with residual burning after containment) and [[s4-04-028]] (catch fire again), and the equipment register lists [[s4-04-023]] (provision of water for operations).",
+          "readingTitle": "A distinction between stages",
+          "reading": "After a classroom simulation, a tutor asked students to produce a glossary for a short debriefing document. Some students had translated several different wildland terms using the same Polish expression. The tutor explained that a convenient translation may not preserve every distinction made in English. The group compared definitions, example sentences and the context in which each expression appeared. They then prepared short descriptions of the concepts without providing instructions for carrying out firefighting operations. A separate table dealt with reported conditions after an incident. The tutor reviewed the draft and asked students to mark any expression for which they were uncertain about the equivalent. The final glossary therefore included both suggested translations and notes for further checking, rather than presenting every translation as definitive.",
+          "tf": [
+            {
+              "prompt": "The tutor demanded that every translation be final.",
+              "answer": "False",
+              "feedback": "The tutor requested uncertainty notes."
+            },
+            {
+              "prompt": "The exercise provided operational instructions.",
+              "answer": "False",
+              "feedback": "The descriptions avoided instructions."
+            },
+            {
+              "prompt": "The final glossary included notes for checking.",
+              "answer": "True",
+              "feedback": "Uncertain translations were marked."
+            },
+            {
+              "prompt": "Some terms shared a Polish translation.",
+              "answer": "True",
+              "feedback": "Students had used the same expression."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "When did the task take place?",
+              "answer": "After a classroom simulation",
+              "options": [
+                "After a classroom simulation",
+                "During a real incident",
+                "During a recruitment interview"
+              ],
+              "feedback": "The opening states the context."
+            },
+            {
+              "prompt": "What sources did students compare?",
+              "answer": "Definitions, examples and context",
+              "options": [
+                "Definitions, examples and context",
+                "Weather forecasts only",
+                "Financial statements"
+              ],
+              "feedback": "The passage lists the three resources."
+            },
+            {
+              "prompt": "What did a separate table describe?",
+              "answer": "Reported conditions after an incident",
+              "options": [
+                "Reported conditions after an incident",
+                "Student examination marks",
+                "Museum opening hours"
+              ],
+              "feedback": "The separate table dealt with conditions."
+            },
+            {
+              "prompt": "What principle guided the final glossary?",
+              "answer": "Preserve distinctions and mark uncertainty",
+              "options": [
+                "Preserve distinctions and mark uncertainty",
+                "Use the shortest translation regardless of meaning",
+                "Remove all specialist expressions"
+              ],
+              "feedback": "The final glossary reflected distinctions and uncertainty."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s4-04-001",
+          "prompt": "The classroom map identifies a ___ (boundary established for control of fire)."
+        },
+        {
+          "termId": "s4-04-002",
+          "prompt": "The forest management plan includes a ___ (gap or strip limiting fire spread)."
+        },
+        {
+          "termId": "s4-04-003",
+          "prompt": "The training glossary explains the term ___ (reference point for suppression activities)."
+        },
+        {
+          "termId": "s4-04-004",
+          "prompt": "The incident report records the stage of ___ (control of fire spread)."
+        },
+        {
+          "termId": "s4-04-005",
+          "prompt": "The debriefing included a discussion of ___ (work dealing with residual burning after containment)."
+        },
+        {
+          "termId": "s4-04-006",
+          "prompt": "A thermal image showed a ___ (local area of residual heat or burning)."
+        },
+        {
+          "termId": "s4-04-007",
+          "prompt": "The lesson compared water with a ___ (substance delaying combustion)."
+        },
+        {
+          "termId": "s4-04-008",
+          "prompt": "The exhibition displayed a ___ (container suspended beneath a helicopter)."
+        },
+        {
+          "termId": "s4-04-009",
+          "prompt": "The aviation unit operates an ___ (aircraft used for firefighting drops)."
+        },
+        {
+          "termId": "s4-04-010",
+          "prompt": "The instructor showed the students a ___ (implement operated by hand)."
+        },
+        {
+          "termId": "s4-04-011",
+          "prompt": "The survey recorded the ___ (outer boundary of a fire)."
+        },
+        {
+          "termId": "s4-04-012",
+          "prompt": "The coordinator discussed ___ at the briefing (relief of working crews)."
+        },
+        {
+          "termId": "s4-04-013",
+          "prompt": "The glossary lists ___ as a wildland firefighting term (approach addressing the burning edge)."
+        },
+        {
+          "termId": "s4-04-014",
+          "prompt": "The lecture contrasts ___ with direct attack (approach operating away from the immediate burning edge)."
+        },
+        {
+          "termId": "s4-04-015",
+          "prompt": "The terminology exercise includes ___ as a tactic name (operations associated with the sides of a fire)."
+        },
+        {
+          "termId": "s4-04-016",
+          "prompt": "The textbook discussion distinguishes ___ from an uncontrolled spot fire (term for intentionally used counter-fire in suppression)."
+        },
+        {
+          "termId": "s4-04-017",
+          "prompt": "The map legend marks the ___ (boundary where active combustion occurs)."
+        },
+        {
+          "termId": "s4-04-018",
+          "prompt": "The survey distinguishes ___ from unaffected woodland (land already affected by fire)."
+        },
+        {
+          "termId": "s4-04-019",
+          "prompt": "The soil sample contains ___ with little organic matter (inorganic ground layer)."
+        },
+        {
+          "termId": "s4-04-020",
+          "prompt": "The museum catalogue identifies the ___ as a hand tool (tool with a flexible beating head)."
+        },
+        {
+          "termId": "s4-04-021",
+          "prompt": "The glossary lists ___ among wildland terminology (line of wetted material)."
+        },
+        {
+          "termId": "s4-04-022",
+          "prompt": "The infrastructure plan shows a ___ (main water supply pipe)."
+        },
+        {
+          "termId": "s4-04-023",
+          "prompt": "The logistics record includes a section on ___ (provision of water for operations)."
+        },
+        {
+          "termId": "s4-04-024",
+          "prompt": "The fleet list identifies a ___ (fire engine equipped with a pump)."
+        },
+        {
+          "termId": "s4-04-025",
+          "prompt": "The organisational map gives each ___ a reference number (defined part of an incident area)."
+        },
+        {
+          "termId": "s4-04-026",
+          "prompt": "The course explains the term ___ in incident reports (collection of information about conditions)."
+        },
+        {
+          "termId": "s4-04-027",
+          "prompt": "The exercise asks students to translate the verb ___ (move through an area to observe it)."
+        },
+        {
+          "termId": "s4-04-028",
+          "prompt": "The vocabulary task contrasts ___ with extinguish (catch fire again)."
+        },
+        {
+          "termId": "s4-04-029",
+          "prompt": "The translation exercise contrasts ___ with other stages of incident work (wetting and cooling residual heated material)."
+        },
+        {
+          "termId": "s4-04-030",
+          "prompt": "The resource list includes a ___ (firefighters working on foot with hand tools)."
+        },
+        {
+          "termId": "s4-04-031",
+          "prompt": "The briefing record includes ___ (distribution of available people and equipment)."
+        },
+        {
+          "termId": "s4-04-032",
+          "prompt": "The fictional ___ uses a clear legend (map documenting an incident area)."
+        },
+        {
+          "termId": "s4-04-033",
+          "prompt": "The exercise discusses ___ in general terms (assistance provided by aircraft)."
+        },
+        {
+          "termId": "s4-04-034",
+          "prompt": "The inventory distinguishes ___ from aircraft (personnel and equipment on the ground)."
+        },
+        {
+          "termId": "s4-04-035",
+          "prompt": "The daily report records ___ as a separate field (reported degree of control of spread)."
+        },
+        {
+          "termId": "s4-04-036",
+          "prompt": "The ___ includes vehicle and tool categories (list of available equipment)."
+        }
+      ]
+    },
+    "s4-05": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "European cooperation",
+          "cloze": "The case file introduces the [[s4-05-014]] (European framework for civil protection cooperation) and the [[s4-05-013]] (European emergency coordination centre). It records a [[s4-05-025]] (formal request for support), an [[s4-05-026]] (proposal to provide support) and the [[s4-05-003]] (country receiving assistance). The report describes [[s4-05-012]] (support provided across national borders), a [[s4-05-002]] (organised response unit) and its [[s4-05-001]] (dispatch of resources for a mission).",
+          "readingTitle": "A request and an offer",
+          "reading": "A university seminar examined a fictional exchange of documents concerning international emergency assistance. The first document was a request from a country seeking support. The second was an offer from a participating country, and the third recorded acceptance of that offer. Students were asked to identify which document represented each stage. One group initially described the offer as a completed deployment, even though no departure had been recorded. The lecturer emphasised the difference between an administrative decision and an activity that has already occurred. The class also examined the names of European coordination bodies and added their abbreviations to a glossary. The finished summary presented the documents in chronological order and clearly identified the information that remained unknown. It did not claim that a real international mission had taken place.",
+          "tf": [
+            {
+              "prompt": "The offer proved that departure had occurred.",
+              "answer": "False",
+              "feedback": "No departure had been recorded."
+            },
+            {
+              "prompt": "The exchange was fictional.",
+              "answer": "True",
+              "feedback": "The opening sentence says so."
+            },
+            {
+              "prompt": "The summary was ordered alphabetically.",
+              "answer": "False",
+              "feedback": "It was chronological."
+            },
+            {
+              "prompt": "The students included abbreviations in the glossary.",
+              "answer": "True",
+              "feedback": "They added them."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did the first document contain?",
+              "answer": "A request for support",
+              "options": [
+                "A request for support",
+                "A final mission report",
+                "A vehicle catalogue"
+              ],
+              "feedback": "The opening describes the request."
+            },
+            {
+              "prompt": "What did the third record?",
+              "answer": "Acceptance of the offer",
+              "options": [
+                "Acceptance of the offer",
+                "A rejected invoice",
+                "Arrival at an operations base"
+              ],
+              "feedback": "It recorded acceptance."
+            },
+            {
+              "prompt": "What distinction did the lecturer emphasise?",
+              "answer": "A decision versus an activity already completed",
+              "options": [
+                "A decision versus an activity already completed",
+                "A vehicle versus an aircraft",
+                "A large country versus a small country"
+              ],
+              "feedback": "The lecturer explained the distinction."
+            },
+            {
+              "prompt": "What did the final summary identify?",
+              "answer": "Information that remained unknown",
+              "options": [
+                "Information that remained unknown",
+                "Exact details of a real mission",
+                "Personal details of participants"
+              ],
+              "feedback": "Unknown information was clearly marked."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Module organisation",
+          "cloze": "The map labels the [[s4-05-005]] (facility supporting operations), [[s4-05-018]] (temporary facility for preparing meals) and [[s4-05-019]] (designated facility providing medical support). Its legend identifies the [[s4-05-017]] (part of a module responsible for command) and the [[s4-05-009]] (officer facilitating communication). The accompanying notes mention [[s4-05-010]] (support with supplies and transport) and [[s4-05-007]] (system for alternating work shifts), and describe the module as [[s4-05-006]] (able to meet own needs).",
+          "readingTitle": "A bilingual camp plan",
+          "reading": "A language tutor prepared a fictional camp plan for students studying international deployment vocabulary. The plan contained symbols for accommodation, food provision and medical facilities. A separate organisational chart described the roles of the people working at the base. Students initially combined the chart and the plan into a single list, which made some locations appear to be job titles. The tutor asked them to separate physical facilities from personnel and organisational arrangements. A second group checked the English labels against the Polish equivalents and identified two inconsistent abbreviations. The class corrected these and added a legend to the finished teaching document. The plan was deliberately simplified and was not intended to serve as a real logistical plan. Its purpose was to help learners communicate accurately about the different parts of a deployment.",
+          "tf": [
+            {
+              "prompt": "Facilities and roles were separated from the start.",
+              "answer": "False",
+              "feedback": "Students initially combined them."
+            },
+            {
+              "prompt": "The plan was intended for actual logistics.",
+              "answer": "False",
+              "feedback": "It was a simplified teaching resource."
+            },
+            {
+              "prompt": "The plan was a fictional teaching resource.",
+              "answer": "True",
+              "feedback": "The opening states this."
+            },
+            {
+              "prompt": "Two abbreviations were inconsistent.",
+              "answer": "True",
+              "feedback": "The second group found two."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did the organisational chart describe?",
+              "answer": "People's roles",
+              "options": [
+                "People's roles",
+                "Weather conditions",
+                "Road surface damage"
+              ],
+              "feedback": "The chart described roles."
+            },
+            {
+              "prompt": "What error resulted from combining the lists?",
+              "answer": "Locations appeared to be job titles",
+              "options": [
+                "Locations appeared to be job titles",
+                "All labels disappeared",
+                "The base changed country"
+              ],
+              "feedback": "The combined list confused roles and places."
+            },
+            {
+              "prompt": "What did the class add to the finished document?",
+              "answer": "A legend",
+              "options": [
+                "A legend",
+                "A real deployment order",
+                "An invoice"
+              ],
+              "feedback": "The class added a legend."
+            },
+            {
+              "prompt": "What was the learning aim?",
+              "answer": "Accurate communication about parts of deployment",
+              "options": [
+                "Accurate communication about parts of deployment",
+                "Design a real camp",
+                "Calculate fuel consumption"
+              ],
+              "feedback": "The final sentence states the aim."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Team coordination",
+          "cloze": "The debrief uses [[s4-05-028]] (ability of different organisations to work together), [[s4-05-034]] (difficulty caused by different languages) and [[s4-05-033]] (meeting providing essential information). It refers to [[s4-05-022]] (assignment of tasks), a [[s4-05-021]] (defined part of an operational area), [[s4-05-020]] (collection of information about conditions), a [[s4-05-035]] (request for equipment or personnel) and [[s4-05-036]] (organised release of deployed resources).",
+          "readingTitle": "Reviewing a multinational exercise",
+          "reading": "Several groups of students took part in a fictional multinational communication exercise. Each group received a different set of written messages and was asked to assemble a shared summary in English. One message used an abbreviation that was unfamiliar to the other groups. Another contained a request but did not say whether it had been accepted. During the debrief, students identified both difficulties as communication issues. They proposed a bilingual terminology list and agreed that future teaching exercises should label requests and confirmed decisions separately. The tutor also asked them to retain the original messages so that later readers could check the summary against the source. The exercise ended with a short discussion of interoperability, understood as the ability of different organisations to work together, rather than simply the ability to speak the same language.",
+          "tf": [
+            {
+              "prompt": "The class discarded the original messages.",
+              "answer": "False",
+              "feedback": "The tutor asked them to retain the messages."
+            },
+            {
+              "prompt": "An unfamiliar abbreviation caused difficulty.",
+              "answer": "True",
+              "feedback": "The text identifies this issue."
+            },
+            {
+              "prompt": "Every group received identical messages.",
+              "answer": "False",
+              "feedback": "Each group received a different set."
+            },
+            {
+              "prompt": "Interoperability was discussed at the end.",
+              "answer": "True",
+              "feedback": "The final sentence describes it."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the shared task?",
+              "answer": "Assemble an English summary",
+              "options": [
+                "Assemble an English summary",
+                "Build a real operations base",
+                "Choose a new national flag"
+              ],
+              "feedback": "Students assembled a summary."
+            },
+            {
+              "prompt": "What was unclear in one message?",
+              "answer": "Whether a request had been accepted",
+              "options": [
+                "Whether a request had been accepted",
+                "The name of a forest",
+                "The age of a student"
+              ],
+              "feedback": "The request lacked acceptance status."
+            },
+            {
+              "prompt": "What did students propose?",
+              "answer": "A bilingual terminology list",
+              "options": [
+                "A bilingual terminology list",
+                "A new vehicle purchase",
+                "A change in international law"
+              ],
+              "feedback": "They proposed the terminology list."
+            },
+            {
+              "prompt": "Why retain the original messages?",
+              "answer": "To check the summary against them",
+              "options": [
+                "To check the summary against them",
+                "To make the report longer",
+                "To hide the abbreviations"
+              ],
+              "feedback": "Later readers could verify the summary."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s4-05-001",
+          "prompt": "The report describes an international ___ (dispatch of resources for a mission)."
+        },
+        {
+          "termId": "s4-05-002",
+          "prompt": "The organisation registered a ___ for international assistance (organised response unit)."
+        },
+        {
+          "termId": "s4-05-003",
+          "prompt": "The ___ provided liaison officers (country receiving assistance)."
+        },
+        {
+          "termId": "s4-05-004",
+          "prompt": "The ___ arrived at the designated meeting place (group of vehicles travelling together)."
+        },
+        {
+          "termId": "s4-05-005",
+          "prompt": "The logistics officer visited the ___ (facility supporting operations)."
+        },
+        {
+          "termId": "s4-05-006",
+          "prompt": "The module is described as ___ (able to meet own needs)."
+        },
+        {
+          "termId": "s4-05-007",
+          "prompt": "The team reviewed its ___ (system for alternating work shifts)."
+        },
+        {
+          "termId": "s4-05-008",
+          "prompt": "The conference focused on ___ (protection of the population)."
+        },
+        {
+          "termId": "s4-05-009",
+          "prompt": "A ___ attended the coordination meeting (officer facilitating communication)."
+        },
+        {
+          "termId": "s4-05-010",
+          "prompt": "The request included ___ (support with supplies and transport)."
+        },
+        {
+          "termId": "s4-05-011",
+          "prompt": "The daily bulletin includes the ___ (classification of fire danger)."
+        },
+        {
+          "termId": "s4-05-012",
+          "prompt": "The authority requested ___ (support provided across national borders)."
+        },
+        {
+          "termId": "s4-05-013",
+          "prompt": "The EU glossary expands ___ as ERCC (European emergency coordination centre)."
+        },
+        {
+          "termId": "s4-05-014",
+          "prompt": "The seminar examines the ___ (European framework for civil protection cooperation)."
+        },
+        {
+          "termId": "s4-05-015",
+          "prompt": "The document introduces ___ as GFFF (forest firefighting module using teams on foot)."
+        },
+        {
+          "termId": "s4-05-016",
+          "prompt": "The resource list includes ___ (forest firefighting module designated GFFFV)."
+        },
+        {
+          "termId": "s4-05-017",
+          "prompt": "The module structure includes a ___ (part of a module responsible for command)."
+        },
+        {
+          "termId": "s4-05-018",
+          "prompt": "The camp inventory includes a ___ (temporary facility for preparing meals)."
+        },
+        {
+          "termId": "s4-05-019",
+          "prompt": "The site plan identifies a ___ (designated facility providing medical support)."
+        },
+        {
+          "termId": "s4-05-020",
+          "prompt": "The briefing report uses ___ in its task summary (collection of information about conditions)."
+        },
+        {
+          "termId": "s4-05-021",
+          "prompt": "The map assigns a number to each ___ (defined part of an operational area)."
+        },
+        {
+          "termId": "s4-05-022",
+          "prompt": "The liaison report records ___ for the following shift (assignment of tasks)."
+        },
+        {
+          "termId": "s4-05-023",
+          "prompt": "The equipment list includes ___ devices (visual representation of temperature differences)."
+        },
+        {
+          "termId": "s4-05-024",
+          "prompt": "The organisational glossary lists ___ (central headquarters of Poland's professional fire service)."
+        },
+        {
+          "termId": "s4-05-025",
+          "prompt": "The coordination record contains a ___ (formal request for support)."
+        },
+        {
+          "termId": "s4-05-026",
+          "prompt": "The meeting notes include an ___ (proposal to provide support)."
+        },
+        {
+          "termId": "s4-05-027",
+          "prompt": "The logistics schedule documents ___ of resources (process of preparing resources for deployment)."
+        },
+        {
+          "termId": "s4-05-028",
+          "prompt": "The seminar discusses ___ between national teams (ability of different organisations to work together)."
+        },
+        {
+          "termId": "s4-05-029",
+          "prompt": "The infrastructure inventory identifies a ___ (main water supply pipe)."
+        },
+        {
+          "termId": "s4-05-030",
+          "prompt": "The survey refers to ___ in its land description (land already affected by fire)."
+        },
+        {
+          "termId": "s4-05-031",
+          "prompt": "The bilingual report includes ___ as an incident term (wetting and cooling residual heated material)."
+        },
+        {
+          "termId": "s4-05-032",
+          "prompt": "The language worksheet defines ___ (catch fire again)."
+        },
+        {
+          "termId": "s4-05-033",
+          "prompt": "The programme lists a ___ before each exercise (meeting providing essential information)."
+        },
+        {
+          "termId": "s4-05-034",
+          "prompt": "The evaluation identifies a ___ between participants (difficulty caused by different languages)."
+        },
+        {
+          "termId": "s4-05-035",
+          "prompt": "The team sent a ___ through the coordination channel (request for equipment or personnel)."
+        },
+        {
+          "termId": "s4-05-036",
+          "prompt": "The final schedule includes ___ (organised release of deployed resources)."
+        }
+      ]
+    },
+    "s4-06": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "Building water systems",
+          "cloze": "The drawing distinguishes a [[s4-06-001]] (fixed vertical pipe normally empty of water) from a [[s4-06-002]] (fixed vertical pipe normally filled with water) and labels a [[s4-06-003]] (outlet valve on a building floor). The glossary explains [[s4-06-017]] (pressure decrease caused by friction), [[s4-06-035]] (pressure exerted by water) and a [[s4-06-010]] (device lowering water pressure). An equipment appendix lists a [[s4-06-021]] (fire engine equipped with a pump) and a [[s4-06-018]] (portable hose equipment set for tall buildings).",
+          "readingTitle": "Reading technical drawings",
+          "reading": "A group of safety engineering students received two fictional technical drawings for a translation exercise. Both showed fixed water systems in tall buildings, but the drawings had been prepared for different teaching topics. The first used British terminology, while the second included several American expressions. Students were asked to compare the labels without assuming that every similarly named component was identical. One group incorrectly used the term dry riser for both systems. After consulting a glossary, they corrected the distinction and added a note about the terminology used in each drawing. The lecturer also supplied a short paragraph describing pressure loss in general terms. Students attached the paragraph to the vocabulary notes, not to an operational procedure. The final exercise focused on interpreting documents and explaining the meaning of individual components.",
+          "tf": [
+            {
+              "prompt": "The pressure paragraph was an operational procedure.",
+              "answer": "False",
+              "feedback": "It was attached to vocabulary notes."
+            },
+            {
+              "prompt": "The exercise focused on document interpretation.",
+              "answer": "True",
+              "feedback": "The last sentence states the purpose."
+            },
+            {
+              "prompt": "Both drawings used exactly the same regional terminology.",
+              "answer": "False",
+              "feedback": "One included American expressions."
+            },
+            {
+              "prompt": "The students initially confused two systems.",
+              "answer": "True",
+              "feedback": "They used dry riser for both."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Who received the drawings?",
+              "answer": "Safety engineering students",
+              "options": [
+                "Safety engineering students",
+                "Building residents",
+                "A court jury"
+              ],
+              "feedback": "The opening identifies the group."
+            },
+            {
+              "prompt": "What helped correct the riser distinction?",
+              "answer": "A glossary",
+              "options": [
+                "A glossary",
+                "A road traffic report",
+                "A photograph of a forest"
+              ],
+              "feedback": "They consulted a glossary."
+            },
+            {
+              "prompt": "What note was added?",
+              "answer": "Terminology used in each drawing",
+              "options": [
+                "Terminology used in each drawing",
+                "An actual valve setting",
+                "A date of building evacuation"
+              ],
+              "feedback": "The group noted terminology differences."
+            },
+            {
+              "prompt": "What did the lecturer provide?",
+              "answer": "A general paragraph on pressure loss",
+              "options": [
+                "A general paragraph on pressure loss",
+                "A real water system design",
+                "An emergency action order"
+              ],
+              "feedback": "The paragraph discussed pressure loss generally."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Understanding building plans",
+          "cloze": "The [[s4-06-034]] (drawing of a building level viewed from above) labels an [[s4-06-013]] (stairwell designated for firefighting operations), an [[s4-06-014]] (stairwell designated for evacuation) and a [[s4-06-015]] (stairwell protected against fire or smoke by design). It identifies a [[s4-06-004]] (lift intended for firefighters) and a [[s4-06-031]] (space separated by fire-resisting construction). The review records [[s4-06-007]] (division of a building into fire compartments) and [[s4-06-016]] (materials limiting fire spread through openings).",
+          "readingTitle": "A consistent floor-plan legend",
+          "reading": "A building safety tutor created two simplified floor plans for a lesson on professional English. The drawings were based on invented buildings and did not represent plans for use during emergencies. One plan used a single label for all stairwells, whereas the other distinguished several functions. The tutor asked students to compare the legends and identify the information that each label conveyed. A group suggested replacing the specialist vocabulary with everyday words, but the class decided that the distinctions should remain visible. Instead, they added short explanations beside the original English terms. Another group examined the building file and found an inconsistency between a drawing and a written description of compartmentation. The final version marked the inconsistency for review, rather than claiming that the drawing was correct.",
+          "tf": [
+            {
+              "prompt": "The drawings represented actual buildings.",
+              "answer": "False",
+              "feedback": "They were invented teaching examples."
+            },
+            {
+              "prompt": "One plan used one label for all stairwells.",
+              "answer": "True",
+              "feedback": "The text contrasts the legends."
+            },
+            {
+              "prompt": "The specialist terms were all replaced.",
+              "answer": "False",
+              "feedback": "They were retained with explanations."
+            },
+            {
+              "prompt": "An inconsistency was marked for review.",
+              "answer": "True",
+              "feedback": "The final version marked it."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What were students comparing?",
+              "answer": "The legends of two plans",
+              "options": [
+                "The legends of two plans",
+                "Actual fire service orders",
+                "Insurance premiums"
+              ],
+              "feedback": "The tutor requested comparison of legends."
+            },
+            {
+              "prompt": "What did the class add to specialist terms?",
+              "answer": "Short explanations",
+              "options": [
+                "Short explanations",
+                "Operational commands",
+                "Building addresses"
+              ],
+              "feedback": "They retained terms and added explanations."
+            },
+            {
+              "prompt": "What subject was inconsistent in the file?",
+              "answer": "Compartmentation",
+              "options": [
+                "Compartmentation",
+                "The water bill",
+                "The lecture timetable"
+              ],
+              "feedback": "The group found a discrepancy on compartmentation."
+            },
+            {
+              "prompt": "Why did the final version not claim the drawing was correct?",
+              "answer": "The discrepancy required review",
+              "options": [
+                "The discrepancy required review",
+                "The drawing had been destroyed",
+                "The tutor had removed the legend"
+              ],
+              "feedback": "The document marked the unresolved issue."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Building materials and roles",
+          "cloze": "The [[s4-06-036]] (document defining design requirements) describes [[s4-06-025]] (foamed polymer commonly used as insulation), [[s4-06-026]] (coating applied to a wall surface) and an [[s4-06-030]] (external layered insulation system). A [[s4-06-022]] (professional specialising in structural design and assessment) reviews the [[s4-06-019]] (classification according to building height); the drawings identify a [[s4-06-033]] (opening through which building services pass) and [[s4-06-032]] (construction designed to resist fire for a specified period).",
+          "readingTitle": "A specification review",
+          "reading": "A fictional construction review was used to teach students the language of building specifications. The document included material names, a drawing legend and a list of professional roles. Students were asked to identify the difference between a named material and a claim about the performance of an entire building system. One student assumed that the presence of a particular material established the classification of every component. The tutor explained that the document did not provide enough information to reach that conclusion. The class then compared the headings in two specifications and discovered that some material descriptions had been copied into the wrong column. They corrected the headings and left a note requesting the missing classification information. The completed exercise illustrated how precise vocabulary and cautious interpretation support responsible technical communication.",
+          "tf": [
+            {
+              "prompt": "The review was fictional.",
+              "answer": "True",
+              "feedback": "The opening states this."
+            },
+            {
+              "prompt": "Some descriptions were in the wrong column.",
+              "answer": "True",
+              "feedback": "The class found this error."
+            },
+            {
+              "prompt": "Missing classification information was invented.",
+              "answer": "False",
+              "feedback": "Students requested it."
+            },
+            {
+              "prompt": "A material name alone established every classification.",
+              "answer": "False",
+              "feedback": "The tutor rejected that inference."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did the document contain?",
+              "answer": "Material names, a legend and professional roles",
+              "options": [
+                "Material names, a legend and professional roles",
+                "A real evacuation order",
+                "A list of residents"
+              ],
+              "feedback": "The passage identifies the contents."
+            },
+            {
+              "prompt": "What was the student's unsupported assumption?",
+              "answer": "One material determined every component classification",
+              "options": [
+                "One material determined every component classification",
+                "All drawings used English",
+                "The headings were too long"
+              ],
+              "feedback": "The student confused a material with system performance."
+            },
+            {
+              "prompt": "How did the class address the column error?",
+              "answer": "Corrected headings",
+              "options": [
+                "Corrected headings",
+                "Deleted every specification",
+                "Changed the building material"
+              ],
+              "feedback": "They corrected the headings."
+            },
+            {
+              "prompt": "What did the completed exercise illustrate?",
+              "answer": "Precision and cautious interpretation",
+              "options": [
+                "Precision and cautious interpretation",
+                "The importance of rapid construction",
+                "The need to avoid technical vocabulary"
+              ],
+              "feedback": "The final sentence states the lesson."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s4-06-001",
+          "prompt": "The building plan identifies the ___ (fixed vertical pipe normally empty of water)."
+        },
+        {
+          "termId": "s4-06-002",
+          "prompt": "The inspection included the ___ (fixed vertical pipe normally filled with water)."
+        },
+        {
+          "termId": "s4-06-003",
+          "prompt": "The engineer examined the ___ (outlet valve on a building floor)."
+        },
+        {
+          "termId": "s4-06-004",
+          "prompt": "The building has a designated ___ (lift intended for firefighters)."
+        },
+        {
+          "termId": "s4-06-005",
+          "prompt": "The training scenario includes a ___ (forward operational base)."
+        },
+        {
+          "termId": "s4-06-006",
+          "prompt": "The inspector examined the ___ (space containing stairs)."
+        },
+        {
+          "termId": "s4-06-007",
+          "prompt": "The design review focused on ___ (division of a building into fire compartments)."
+        },
+        {
+          "termId": "s4-06-008",
+          "prompt": "The physics lecturer explained the ___ (air movement caused by density differences in a tall space)."
+        },
+        {
+          "termId": "s4-06-009",
+          "prompt": "The incident log identifies the ___ (level affected by fire)."
+        },
+        {
+          "termId": "s4-06-010",
+          "prompt": "The maintenance report describes a ___ (device lowering water pressure)."
+        },
+        {
+          "termId": "s4-06-011",
+          "prompt": "The building's ___ system was inspected (management of smoke movement)."
+        },
+        {
+          "termId": "s4-06-012",
+          "prompt": "The manager reviewed the ___ (overall plan for evacuation)."
+        },
+        {
+          "termId": "s4-06-013",
+          "prompt": "The training diagram labels the ___ (stairwell designated for firefighting operations)."
+        },
+        {
+          "termId": "s4-06-014",
+          "prompt": "The design brief identifies an ___ (stairwell designated for evacuation)."
+        },
+        {
+          "termId": "s4-06-015",
+          "prompt": "The building survey records a ___ (stairwell protected against fire or smoke by design)."
+        },
+        {
+          "termId": "s4-06-016",
+          "prompt": "The inspection checklist covers ___ around services (materials limiting fire spread through openings)."
+        },
+        {
+          "termId": "s4-06-017",
+          "prompt": "The hydraulics lesson explains ___ in pipes (pressure decrease caused by friction)."
+        },
+        {
+          "termId": "s4-06-018",
+          "prompt": "The equipment catalogue lists a ___ (portable hose equipment set for tall buildings)."
+        },
+        {
+          "termId": "s4-06-019",
+          "prompt": "The building record identifies its ___ (classification according to building height)."
+        },
+        {
+          "termId": "s4-06-020",
+          "prompt": "The diagram labels an individual ___ (automatic water-discharge head)."
+        },
+        {
+          "termId": "s4-06-021",
+          "prompt": "The inventory identifies the ___ (fire engine equipped with a pump)."
+        },
+        {
+          "termId": "s4-06-022",
+          "prompt": "A ___ reviewed the drawings (professional specialising in structural design and assessment)."
+        },
+        {
+          "termId": "s4-06-023",
+          "prompt": "The building safety seminar examines the term ___ in its context (building-specific policy of remaining in a dwelling unless otherwise directed)."
+        },
+        {
+          "termId": "s4-06-024",
+          "prompt": "The terminology exercise defines ___ (fire whose behaviour is influenced by wind)."
+        },
+        {
+          "termId": "s4-06-025",
+          "prompt": "The material catalogue describes ___ (foamed polymer commonly used as insulation)."
+        },
+        {
+          "termId": "s4-06-026",
+          "prompt": "The specification lists the external ___ separately from insulation (coating applied to a wall surface)."
+        },
+        {
+          "termId": "s4-06-027",
+          "prompt": "The housing survey includes a ___ (building constructed with large prefabricated panels)."
+        },
+        {
+          "termId": "s4-06-028",
+          "prompt": "The role chart identifies the ___ (person responsible for command of an incident)."
+        },
+        {
+          "termId": "s4-06-029",
+          "prompt": "The comparison table labels ___ as American terminology (American term for a fixed vertical firefighting water system)."
+        },
+        {
+          "termId": "s4-06-030",
+          "prompt": "The building specification expands ___ as ETICS (external layered insulation system)."
+        },
+        {
+          "termId": "s4-06-031",
+          "prompt": "The drawing labels each ___ (space separated by fire-resisting construction)."
+        },
+        {
+          "termId": "s4-06-032",
+          "prompt": "The assessment identifies ___ (construction designed to resist fire for a specified period)."
+        },
+        {
+          "termId": "s4-06-033",
+          "prompt": "The survey records each ___ through the wall (opening through which building services pass)."
+        },
+        {
+          "termId": "s4-06-034",
+          "prompt": "The building file contains a ___ (drawing of a building level viewed from above)."
+        },
+        {
+          "termId": "s4-06-035",
+          "prompt": "The technical note records ___ in the system (pressure exerted by water)."
+        },
+        {
+          "termId": "s4-06-036",
+          "prompt": "The reviewer checked the ___ against the drawings (document defining design requirements)."
+        }
+      ]
+    },
+    "s4-07": {
+      "versions": [
+        {
+          "id": "A",
+          "title": "The language of building safety",
+          "cloze": "The material catalogue describes [[s4-07-001]] (external covering of a building), a [[s4-07-013]] (inner layer made of polyethylene) and a [[s4-07-002]] (air gap permitting ventilation). The glossary compares [[s4-07-008]] (capable of catching fire readily), [[s4-07-005]] (designed to resist fire) and [[s4-07-034]] (formal category assigned to a material). The review considers a [[s4-07-009]] (complete external wall assembly) during [[s4-07-010]] (renovation of a building).",
+          "readingTitle": "Understanding material descriptions",
+          "reading": "A group of students studying the lessons of the Grenfell Tower Fire prepared a fictional building-material glossary. Their task was not to reconstruct the incident but to understand language used in public discussions of building safety. The lecturer provided invented product descriptions and asked students to separate the names of components from statements about their fire performance. One description was incomplete, so the class refused to infer a classification from the product name alone. They identified several expressions that would require additional technical evidence in a real assessment. Another group prepared Polish equivalents and compared the wording with the English labels. At the end, the tutor emphasised that a glossary cannot replace verified product documentation or a professional building assessment. The students recorded this limitation alongside their vocabulary notes.",
+          "tf": [
+            {
+              "prompt": "One product description was incomplete.",
+              "answer": "True",
+              "feedback": "The class refused to infer classification."
+            },
+            {
+              "prompt": "Polish equivalents were prepared.",
+              "answer": "True",
+              "feedback": "Another group compared translations."
+            },
+            {
+              "prompt": "The task reconstructed the actual incident.",
+              "answer": "False",
+              "feedback": "It focused on language, not reconstruction."
+            },
+            {
+              "prompt": "The glossary was said to replace professional assessment.",
+              "answer": "False",
+              "feedback": "The tutor stated the opposite."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the main task?",
+              "answer": "Understand building safety language",
+              "options": [
+                "Understand building safety language",
+                "Recreate the fire",
+                "Select actual building products"
+              ],
+              "feedback": "The lecture focused on vocabulary."
+            },
+            {
+              "prompt": "What did students distinguish?",
+              "answer": "Components from performance claims",
+              "options": [
+                "Components from performance claims",
+                "Residents from visitors",
+                "Day shifts from night shifts"
+              ],
+              "feedback": "The task separated material names from claims."
+            },
+            {
+              "prompt": "Why did expressions require additional evidence?",
+              "answer": "The descriptions did not support every conclusion",
+              "options": [
+                "The descriptions did not support every conclusion",
+                "The product names were fictional surnames",
+                "The glossary was in alphabetical order"
+              ],
+              "feedback": "Incomplete documentation limits inference."
+            },
+            {
+              "prompt": "What limitation was recorded?",
+              "answer": "A glossary cannot replace verified documentation or assessment",
+              "options": [
+                "A glossary cannot replace verified documentation or assessment",
+                "A glossary can determine legal compliance",
+                "All material classifications are identical"
+              ],
+              "feedback": "The tutor explicitly stated the limitation."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Resident communication",
+          "cloze": "The worksheet distinguishes [[s4-07-015]] (advice to remain in a dwelling in specified circumstances), [[s4-07-004]] (evacuation of all occupants at the same time) and [[s4-07-016]] (leave a place without rescue assistance). It also uses [[s4-07-003]] (person using or occupying a building), [[s4-07-011]] (protection of residents from harm), [[s4-07-028]] (exchange of information with building residents), [[s4-07-035]] (process of seeking residents' views) and [[s4-07-014]] (housing provided through public authorities).",
+          "readingTitle": "A policy vocabulary workshop",
+          "reading": "A housing organisation invited a language class to examine fictional examples of communication with residents. The exercise concerned the terminology used to describe different building-specific evacuation policies, not advice for what to do in an emergency. Students compared three short notices written for different audiences. One notice used technical language without explaining it, while another defined its key terms before presenting the rest of the information. The class found the second easier to understand, but noted that readability alone did not establish whether the underlying policy was appropriate. The tutor asked students to identify the audience and purpose of each document, and to mark expressions that could be misunderstood. The final teaching handout emphasised clear communication, accurate translation and the need for verified, current information about individual buildings.",
+          "tf": [
+            {
+              "prompt": "The second notice defined key terms.",
+              "answer": "True",
+              "feedback": "It explained terms before other information."
+            },
+            {
+              "prompt": "The notices were fictional.",
+              "answer": "True",
+              "feedback": "The opening states this."
+            },
+            {
+              "prompt": "The exercise offered emergency advice.",
+              "answer": "False",
+              "feedback": "It concerned policy terminology only."
+            },
+            {
+              "prompt": "Readability proved the policy was appropriate.",
+              "answer": "False",
+              "feedback": "The class explicitly rejected that conclusion."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Who were the example notices intended to address?",
+              "answer": "Residents",
+              "options": [
+                "Residents",
+                "Railway operators",
+                "Museum curators"
+              ],
+              "feedback": "The exercise concerned resident communication."
+            },
+            {
+              "prompt": "What weakness did the first notice have?",
+              "answer": "Unexplained technical language",
+              "options": [
+                "Unexplained technical language",
+                "No building address in a real report",
+                "Incorrect student marks"
+              ],
+              "feedback": "The text states its language was unexplained."
+            },
+            {
+              "prompt": "What did the tutor ask students to identify?",
+              "answer": "Audience and purpose",
+              "options": [
+                "Audience and purpose",
+                "An actual evacuation route",
+                "The legal cause of an incident"
+              ],
+              "feedback": "Students analysed audience and purpose."
+            },
+            {
+              "prompt": "What did the final handout emphasise?",
+              "answer": "Clear communication and verified current information",
+              "options": [
+                "Clear communication and verified current information",
+                "A universal evacuation rule",
+                "Replacing professional assessments"
+              ],
+              "feedback": "The closing sentence identifies the priorities."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Learning from public inquiries",
+          "cloze": "The seminar discusses a [[s4-07-006]] (formal investigation open to public scrutiny) and the meaning of [[s4-07-017]] (door intended to resist fire for a specified time) in separate terminology notes. It discusses [[s4-07-027]] (obligation to explain and take responsibility for actions), a [[s4-07-036]] (proposed action based on a review), [[s4-07-012]] (knowledge gained from past events) and [[s4-07-033]] (protection from hazards associated with a building). The language file includes [[s4-07-007]] (rule governing fire safety) and the phrase [[s4-07-032]] (result in revisions to established processes).",
+          "readingTitle": "A careful summary of recommendations",
+          "reading": "A lecturer asked students to practise writing summaries of public inquiry language using invented extracts. The material concerned organisational learning and accountability after a serious building fire, but contained no details about the progression of a real incident. One extract described a recommendation to improve record keeping, while another described a planned review of communication. Students initially reported both as actions that had already been completed. The lecturer asked them to revise the summaries so that the difference between a recommendation, a plan and an implemented change was clear. The group used reporting verbs to identify which statements came from the extracts and which were its own comments. In the final discussion, students agreed that respectful reporting should be accurate, acknowledge uncertainty and avoid reducing the experiences of affected people to sensational details.",
+          "tf": [
+            {
+              "prompt": "The final discussion encouraged sensational reporting.",
+              "answer": "False",
+              "feedback": "It explicitly rejected sensational details."
+            },
+            {
+              "prompt": "The recommendation had been implemented.",
+              "answer": "False",
+              "feedback": "It was a recommendation, not completed action."
+            },
+            {
+              "prompt": "The extracts were invented.",
+              "answer": "True",
+              "feedback": "The opening says so."
+            },
+            {
+              "prompt": "Students revised their summaries.",
+              "answer": "True",
+              "feedback": "The lecturer requested a revision."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the topic of the extracts?",
+              "answer": "Organisational learning and accountability",
+              "options": [
+                "Organisational learning and accountability",
+                "Aircraft design",
+                "Vehicle maintenance"
+              ],
+              "feedback": "The passage identifies the theme."
+            },
+            {
+              "prompt": "What did one extract recommend?",
+              "answer": "Improving record keeping",
+              "options": [
+                "Improving record keeping",
+                "Removing all records",
+                "Changing examination dates"
+              ],
+              "feedback": "The first extract concerned record keeping."
+            },
+            {
+              "prompt": "What distinction did students need to make?",
+              "answer": "Recommendation, plan and implemented change",
+              "options": [
+                "Recommendation, plan and implemented change",
+                "British and American currencies",
+                "Formal and informal clothing"
+              ],
+              "feedback": "The lecturer emphasised the three stages."
+            },
+            {
+              "prompt": "Why were reporting verbs used?",
+              "answer": "To distinguish source statements from students' comments",
+              "options": [
+                "To distinguish source statements from students' comments",
+                "To hide uncertainty",
+                "To replace every specialist term"
+              ],
+              "feedback": "They identified who made each statement."
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "termId": "s4-07-001",
+          "prompt": "The inquiry examined the building's ___ (external covering of a building)."
+        },
+        {
+          "termId": "s4-07-002",
+          "prompt": "The construction diagram shows a ___ (air gap permitting ventilation)."
+        },
+        {
+          "termId": "s4-07-003",
+          "prompt": "Each ___ received updated safety information (person using or occupying a building)."
+        },
+        {
+          "termId": "s4-07-004",
+          "prompt": "The seminar compared ___ with other strategies (evacuation of all occupants at the same time)."
+        },
+        {
+          "termId": "s4-07-005",
+          "prompt": "The specification requires a ___ material (designed to resist fire)."
+        },
+        {
+          "termId": "s4-07-006",
+          "prompt": "The ___ published its findings (formal investigation open to public scrutiny)."
+        },
+        {
+          "termId": "s4-07-007",
+          "prompt": "The course examines changes to ___ (rule governing fire safety)."
+        },
+        {
+          "termId": "s4-07-008",
+          "prompt": "The product label states that the material is ___ (capable of catching fire readily)."
+        },
+        {
+          "termId": "s4-07-009",
+          "prompt": "The engineer inspected the ___ (complete external wall assembly)."
+        },
+        {
+          "termId": "s4-07-010",
+          "prompt": "The report records the history of the ___ (renovation of a building)."
+        },
+        {
+          "termId": "s4-07-011",
+          "prompt": "___ was central to the discussion (protection of residents from harm)."
+        },
+        {
+          "termId": "s4-07-012",
+          "prompt": "The students prepared a summary of ___ (knowledge gained from past events)."
+        },
+        {
+          "termId": "s4-07-013",
+          "prompt": "The material glossary identifies a ___ as a component of certain panels (inner layer made of polyethylene)."
+        },
+        {
+          "termId": "s4-07-014",
+          "prompt": "The policy seminar considers ___ and residents' rights (housing provided through public authorities)."
+        },
+        {
+          "termId": "s4-07-015",
+          "prompt": "The language seminar compares ___ with other building-specific evacuation messages (advice to remain in a dwelling in specified circumstances)."
+        },
+        {
+          "termId": "s4-07-016",
+          "prompt": "The report uses ___ to describe leaving without rescue assistance (leave a place without rescue assistance)."
+        },
+        {
+          "termId": "s4-07-017",
+          "prompt": "The product catalogue includes a ___ (door intended to resist fire for a specified time)."
+        },
+        {
+          "termId": "s4-07-018",
+          "prompt": "The safety report identifies ___ as a hazard (pieces of material falling from a structure)."
+        },
+        {
+          "termId": "s4-07-019",
+          "prompt": "The equipment catalogue illustrates an ___ (vehicle-mounted elevating work platform)."
+        },
+        {
+          "termId": "s4-07-020",
+          "prompt": "The equipment glossary lists ___ (breathing equipment designed for longer use)."
+        },
+        {
+          "termId": "s4-07-021",
+          "prompt": "The engineering report records ___ (pressure in a public water supply network)."
+        },
+        {
+          "termId": "s4-07-022",
+          "prompt": "The technology seminar discusses the use of a ___ for surveying (uncrewed aircraft)."
+        },
+        {
+          "termId": "s4-07-023",
+          "prompt": "The safety glossary uses ___ to describe the absence of usable vision (condition in which nothing can be seen)."
+        },
+        {
+          "termId": "s4-07-024",
+          "prompt": "The building assessment describes a ___ (remaining structure after extensive fire damage)."
+        },
+        {
+          "termId": "s4-07-025",
+          "prompt": "The survey includes a residential ___ (tall multi-storey building)."
+        },
+        {
+          "termId": "s4-07-026",
+          "prompt": "The law lecture distinguishes a ___ from an informal review (formal inquiry established under legislation)."
+        },
+        {
+          "termId": "s4-07-027",
+          "prompt": "The policy discussion emphasises ___ for decisions (obligation to explain and take responsibility for actions)."
+        },
+        {
+          "termId": "s4-07-028",
+          "prompt": "The review recommends clearer ___ (exchange of information with building residents)."
+        },
+        {
+          "termId": "s4-07-029",
+          "prompt": "The domestic equipment list includes a ___ (combined refrigerator and freezer)."
+        },
+        {
+          "termId": "s4-07-030",
+          "prompt": "The equipment glossary includes a ___ (heavy tool for forced entry)."
+        },
+        {
+          "termId": "s4-07-031",
+          "prompt": "The surveyor was asked to ___ (examine the condition of a building structure)."
+        },
+        {
+          "termId": "s4-07-032",
+          "prompt": "The report may ___ after review (result in revisions to established processes)."
+        },
+        {
+          "termId": "s4-07-033",
+          "prompt": "The committee discussed ___ as its main priority (protection from hazards associated with a building)."
+        },
+        {
+          "termId": "s4-07-034",
+          "prompt": "The reviewer requested the ___ for each product (formal category assigned to a material)."
+        },
+        {
+          "termId": "s4-07-035",
+          "prompt": "The housing authority scheduled a ___ (process of seeking residents' views)."
+        },
+        {
+          "termId": "s4-07-036",
+          "prompt": "The report contains a ___ on record keeping (proposed action based on a review)."
+        }
+      ]
     }
   }
 }

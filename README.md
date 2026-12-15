@@ -22,3 +22,6 @@ Semester 3 expanded by 220 independently authored entries; 935 vocabulary positi
 
 ### BUILD 001.9 — EXAM FACTORY v0.9
 All nine Semester 3 units now have A/B/C practice papers (27 Semester 3; 45 overall). 24 new reading and cloze passages, 251 contextual items with English meaning cues. Footer: designed by A.Balcerek. Design, scoring engines and previous papers retained. One provisional railway terminology note added. Academic review and real-device checks pending.
+
+### BUILD 001.10 — INFERNO v0.10
+Semester 4: 168 additional independently selected vocabulary entries, 112 Essential; seven expanded units (36 entries/24 Essential each) with three original 40-point practice papers per unit. Overall 1103 vocabulary positions, 727 Essential, 66 practice papers. Previous IDs, examples, papers, scoring engines, credit and CSS retained. All materials are draft educational content awaiting terminology and academic review. Real-device and offline checks remain pending.
