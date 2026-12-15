@@ -2010,6 +2010,365 @@
           ]
         }
       ]
+    },
+    "s3-01": {
+      "gaps": [
+        {
+          "termId": "s3-01-003",
+          "prompt": "The temporary restriction that prevents vehicles using one lane is a ___."
+        },
+        {
+          "termId": "s3-01-004",
+          "prompt": "A person injured in an incident is a ___."
+        },
+        {
+          "termId": "s3-01-006",
+          "prompt": "The topic dealing with preventing unwanted movement of a damaged car is called ___."
+        },
+        {
+          "termId": "s3-01-008",
+          "prompt": "An additional crash occurring after the original accident is a ___."
+        },
+        {
+          "termId": "s3-01-009",
+          "prompt": "A long queue of vehicles behind a blocked section of road is a ___."
+        },
+        {
+          "termId": "s3-01-010",
+          "prompt": "The protective structure installed along the edge of a road is a ___."
+        },
+        {
+          "termId": "s3-01-011",
+          "prompt": "The course calls the handling of vehicle glazing during rescue ___."
+        },
+        {
+          "termId": "s3-01-012",
+          "prompt": "The hydraulically powered tool designed to cut metal is a ___."
+        },
+        {
+          "termId": "s3-01-013",
+          "prompt": "The part of the road intended for moving vehicles is the ___."
+        },
+        {
+          "termId": "s3-01-014",
+          "prompt": "The strip of land alongside the road, often covered with grass, is the ___."
+        },
+        {
+          "termId": "s3-01-015",
+          "prompt": "A point at which roads meet is a ___."
+        },
+        {
+          "termId": "s3-01-016",
+          "prompt": "The strip separating opposite carriageways is the ___."
+        },
+        {
+          "termId": "s3-01-017",
+          "prompt": "A long narrow channel beside a road is a ___."
+        },
+        {
+          "termId": "s3-01-018",
+          "prompt": "A lorry designed to carry heavy cargo is a ___."
+        },
+        {
+          "termId": "s3-01-020",
+          "prompt": "The organisation responsible for maintaining the road is the ___."
+        },
+        {
+          "termId": "s3-01-021",
+          "prompt": "The term for the planned, carefully managed removal of a trapped casualty is ___."
+        },
+        {
+          "termId": "s3-01-022",
+          "prompt": "The course contrasts controlled removal with ___, a time-critical form of removal."
+        },
+        {
+          "termId": "s3-01-023",
+          "prompt": "The classification where an injured person cannot leave independently because of their condition rather than a physical obstruction is ___."
+        },
+        {
+          "termId": "s3-01-024",
+          "prompt": "When damaged vehicle components physically prevent a person from leaving, the condition is called ___."
+        },
+        {
+          "termId": "s3-01-025",
+          "prompt": "A vertical load-bearing member of a vehicle body is a ___."
+        },
+        {
+          "termId": "s3-01-026",
+          "prompt": "The lower structural member beneath a vehicle door is the ___."
+        },
+        {
+          "termId": "s3-01-027",
+          "prompt": "The panel in front of the driver containing instruments is the ___."
+        },
+        {
+          "termId": "s3-01-028",
+          "prompt": "An adjustable supporting member designed to help prevent vehicle movement is a ___."
+        },
+        {
+          "termId": "s3-01-029",
+          "prompt": "A wedge-shaped support placed against a wheel is a ___."
+        },
+        {
+          "termId": "s3-01-030",
+          "prompt": "A tool designed to push two surfaces apart is a ___."
+        },
+        {
+          "termId": "s3-01-031",
+          "prompt": "A hydraulic rescue cylinder that extends in a straight line is a ___."
+        },
+        {
+          "termId": "s3-01-032",
+          "prompt": "An airbag that has not inflated is an ___."
+        },
+        {
+          "termId": "s3-01-033",
+          "prompt": "The electrical assembly operating at high voltage in a vehicle is the ___."
+        },
+        {
+          "termId": "s3-01-034",
+          "prompt": "Steel alloyed with boron is called ___."
+        },
+        {
+          "termId": "s3-01-035",
+          "prompt": "The unintended release of petrol or diesel is ___."
+        },
+        {
+          "termId": "s3-01-036",
+          "prompt": "The designated place where injured people are gathered is the ___."
+        },
+        {
+          "termId": "s3-01-037",
+          "prompt": "A vehicle designed to remove a broken-down or damaged car is a ___."
+        },
+        {
+          "termId": "s3-01-038",
+          "prompt": "A trained healthcare professional providing pre-hospital emergency care is a ___."
+        },
+        {
+          "termId": "s3-01-039",
+          "prompt": "A discussion held shortly after the conclusion of an incident or exercise is a ___."
+        },
+        {
+          "termId": "s3-01-040",
+          "prompt": "The chronological written record of incident updates is the ___."
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "A motorway incident report",
+          "cloze": "The fictional incident report describes a [[s3-01-019]] involving several cars and a [[s3-01-018]]. The northbound [[s3-01-013]] was affected, while the [[s3-01-016]] separated it from opposing traffic. A long [[s3-01-009]] developed behind the accident. The [[s3-01-020]] later inspected the surface. The [[s3-01-040]] recorded the agencies involved, and the [[s3-01-039]] focused on communication between them.",
+          "readingTitle": "Learning from a simulated motorway incident",
+          "reading": "During a classroom simulation, a group of cadets received a fictional report of a motorway collision. Their task was not to perform rescue operations but to produce a clear English-language incident summary. The initial report identified three damaged vehicles, but a later update confirmed that one of them had already broken down before the collision. The students therefore corrected their summary rather than treating every damaged vehicle as part of the same crash.\n\nOne team recorded a lane closure and a growing tailback. Another team studied photographs of the carriageway and identified a damaged roadside barrier. At the end, the lecturer asked each group to distinguish confirmed facts from assumptions. During the hot debrief, the students agreed that precise terminology was useful, but that accurate reporting was just as important. They submitted a corrected summary together with a short list of unanswered questions.",
+          "tf": [
+            {
+              "prompt": "The exercise took place in a classroom.",
+              "answer": "True",
+              "feedback": "It is explicitly described as a classroom simulation."
+            },
+            {
+              "prompt": "All three damaged vehicles were confirmed to have been involved in the same collision.",
+              "answer": "False",
+              "feedback": "One vehicle had broken down earlier."
+            },
+            {
+              "prompt": "One group recorded a lane closure.",
+              "answer": "True",
+              "feedback": "The second paragraph states this."
+            },
+            {
+              "prompt": "The students were asked to remove all unanswered questions.",
+              "answer": "False",
+              "feedback": "They submitted a list of unanswered questions."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the main task?",
+              "answer": "Write an incident summary",
+              "options": [
+                "Write an incident summary",
+                "Repair a damaged vehicle",
+                "Inspect a real motorway"
+              ],
+              "feedback": "The exercise focused on producing an English-language incident summary."
+            },
+            {
+              "prompt": "Why was the initial summary corrected?",
+              "answer": "One vehicle had broken down before the collision",
+              "options": [
+                "One vehicle had broken down before the collision",
+                "The road authority changed its name",
+                "The lane closure was cancelled"
+              ],
+              "feedback": "The later update clarified the status of one vehicle."
+            },
+            {
+              "prompt": "What did the group studying photographs identify?",
+              "answer": "A damaged roadside barrier",
+              "options": [
+                "A damaged roadside barrier",
+                "A damaged rescue crane",
+                "A missing passenger list"
+              ],
+              "feedback": "The photographs showed the barrier."
+            },
+            {
+              "prompt": "What did the debrief emphasise?",
+              "answer": "Accurate reporting as well as terminology",
+              "options": [
+                "Accurate reporting as well as terminology",
+                "Speed rather than accuracy",
+                "Replacing all specialist vocabulary"
+              ],
+              "feedback": "The students recognised the importance of both."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Understanding vehicle construction",
+          "cloze": "The technical drawing labels the [[s3-01-027]] in front of the driver and the [[s3-01-026]] below the door. A vertical [[s3-01-025]] is visible beside the window. The accompanying data sheet identifies [[s3-01-034]] in some body components, an [[s3-01-032]] and a [[s3-01-033]]. In the equipment display, a [[s3-01-012]] is labelled separately from a [[s3-01-030]].",
+          "readingTitle": "The value of a vehicle data sheet",
+          "reading": "A lecturer prepared a vehicle-construction workshop using photographs, technical diagrams and a damaged training car. The students were asked to describe what they could see in English. They first labelled the dashboard, the sill and several structural posts. A second worksheet contained descriptions of different materials, including boron steel. The lecturer explained that two vehicles can look similar from the outside while having very different construction details.\n\nInstead of guessing which materials were present, the cadets consulted a manufacturer’s data sheet supplied for the exercise. One student initially confused an undeployed airbag with an airbag that had already inflated. The group checked the meaning and corrected the label. The workshop ended with an equipment-identification activity, not a practical extrication exercise. Each student submitted a labelled diagram and wrote two sentences explaining why reliable information matters.",
+          "tf": [
+            {
+              "prompt": "The workshop used technical diagrams.",
+              "answer": "True",
+              "feedback": "The opening sentence lists diagrams."
+            },
+            {
+              "prompt": "The students were told to guess construction materials.",
+              "answer": "False",
+              "feedback": "They consulted a manufacturer’s data sheet."
+            },
+            {
+              "prompt": "One student confused two airbag states.",
+              "answer": "True",
+              "feedback": "The second paragraph describes the error."
+            },
+            {
+              "prompt": "The workshop ended with a practical extrication exercise.",
+              "answer": "False",
+              "feedback": "It ended with equipment identification."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Which item is below a vehicle door?",
+              "answer": "The sill",
+              "options": [
+                "The sill",
+                "The dashboard",
+                "The airbag"
+              ],
+              "feedback": "The students labelled these separate components."
+            },
+            {
+              "prompt": "Why did the lecturer compare similar-looking cars?",
+              "answer": "Their construction details can differ",
+              "options": [
+                "Their construction details can differ",
+                "Their drivers must be identical",
+                "Their dashboards are always made of the same material"
+              ],
+              "feedback": "The first paragraph explains this distinction."
+            },
+            {
+              "prompt": "What source resolved the construction questions?",
+              "answer": "A manufacturer’s data sheet",
+              "options": [
+                "A manufacturer’s data sheet",
+                "A passenger list",
+                "A weather forecast"
+              ],
+              "feedback": "The cadets consulted a manufacturer’s data sheet."
+            },
+            {
+              "prompt": "What did each student submit?",
+              "answer": "A labelled diagram and two sentences",
+              "options": [
+                "A labelled diagram and two sentences",
+                "A rescue procedure and a video",
+                "A list of vehicle registration numbers"
+              ],
+              "feedback": "The final sentence specifies the output."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Communicating after a collision",
+          "cloze": "A damaged car came to rest in a [[s3-01-017]] beside the [[s3-01-014]]. The report records [[s3-01-035]] and one injured [[s3-01-004]]. During the simulation, a [[s3-01-038]] provided a medical update. The map identified the [[s3-01-036]]. After the fictional scene was released, a [[s3-01-037]] was requested. The report also considered whether a [[s3-01-008]] had occurred.",
+          "readingTitle": "A report that needed clarification",
+          "reading": "In a professional English class, students worked with a fictional account of an accident on a rural road. The first message mentioned a damaged car in a ditch and an injured person. A second message described fuel spillage, but it did not identify its source. The students were asked to write a short report without adding details that had not been confirmed.\n\nTwo students assumed that the damaged car had collided with another vehicle. The lecturer pointed out that the report did not establish this. Another group correctly distinguished the injured person from the witness who had called for assistance. The final update said that a recovery vehicle had been requested after the scene was released. It did not say that the recovery vehicle had arrived. When comparing their reports, the class discussed how the verbs request, arrive and confirm convey different stages of an event. Their final reports retained the distinction.",
+          "tf": [
+            {
+              "prompt": "The first message described an injured person.",
+              "answer": "True",
+              "feedback": "The opening paragraph identifies an injured person."
+            },
+            {
+              "prompt": "The source of the fuel spillage was confirmed in the second message.",
+              "answer": "False",
+              "feedback": "The source was not identified."
+            },
+            {
+              "prompt": "The class discussed the difference between requesting and arriving.",
+              "answer": "True",
+              "feedback": "The final paragraph discusses these verbs."
+            },
+            {
+              "prompt": "The final update confirmed the arrival of the recovery vehicle.",
+              "answer": "False",
+              "feedback": "It only confirmed that one was requested."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What were students instructed to avoid?",
+              "answer": "Adding unconfirmed details",
+              "options": [
+                "Adding unconfirmed details",
+                "Using professional vocabulary",
+                "Writing in English"
+              ],
+              "feedback": "They were asked not to add unconfirmed details."
+            },
+            {
+              "prompt": "What did two students assume?",
+              "answer": "Another vehicle had been involved",
+              "options": [
+                "Another vehicle had been involved",
+                "The witness was a paramedic",
+                "The fuel was definitely diesel"
+              ],
+              "feedback": "Their assumption concerned another vehicle."
+            },
+            {
+              "prompt": "Who called for assistance?",
+              "answer": "A witness",
+              "options": [
+                "A witness",
+                "The recovery vehicle driver",
+                "The lecturer"
+              ],
+              "feedback": "The second paragraph identifies the witness."
+            },
+            {
+              "prompt": "What language distinction mattered in the final report?",
+              "answer": "A request is not the same as an arrival",
+              "options": [
+                "A request is not the same as an arrival",
+                "A ditch is always a carriageway",
+                "A casualty is always a witness"
+              ],
+              "feedback": "The final update illustrates this difference."
+            }
+          ]
+        }
+      ]
     }
   }
 }

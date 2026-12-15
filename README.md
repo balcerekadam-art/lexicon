@@ -16,3 +16,6 @@ NAVIGATION: direct Home shortcut beside Back on all subpages, including flashcar
 
 ### BUILD 001.7 — KNOWLEDGE v0.7
 First independent starter vocabulary wave for semesters 3, 4, 5 and 7 (30 units, 360 terms). Existing semester 1 and 18 practice examinations remain unchanged. New examinations and extended vocabulary are in development. UI frozen by owner. Designed by Adam Balcerek for Studium Języków Obcych APoż. Run `node tests/expansion.test.mjs` and `python tests/expansion_dom.py` for expansion checks (in-memory Chromium).
+
+### BUILD 001.8 — DEPTH v0.8
+Semester 3 expanded by 220 independently authored entries; 935 vocabulary positions (615 Essential) overall. Road Accidents has three original 40-point practice papers (21 total). Remaining new exam banks pending; no claim of academic completeness. Design locked. Run the existing Node and in-memory Chromium tests for regression.

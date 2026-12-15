@@ -78,3 +78,9 @@ Actual tests: Node engine 4800 sets PASS; exam 1800 papers PASS; support PASS; C
 
 ## BUILD 001.7 KNOWLEDGE — 2026-12-15 — v0.7
 Owner-approved UI freeze and discreet credit on About page. New separate starter data bank: 30 units, 360 terms, 240 essential; 715/471 overall. Parts 2 and 6 unavailable. New exams not yet authored, explicit placeholder. Original content and scoring preserved, no CSS changes. Node: 4800 baseline, 2400 expansion, 1800 exam sets, support PASS. In-memory Chromium: expansion routes (30 units), navigation 16 routes, baseline 48 practice paths/12 mixed sessions, grammar, 18 exam flows PASS. Actual device audio, storage, Safari, HTTP and offline pending. Academic review and expansion pending. Base e4475126ac4d265fe74b8d1b9f11265abce88b1d.
+
+## BUILD 001.8 DEPTH / v0.8 — 2026-12-15
+- 220 new independent vocabulary entries (144 Essential), all nine Semester 3 units. Total 935 / 615. Existing entry IDs, content and earlier exams preserved.
+- Road Accidents: 35 contextual items, three original reading and cloze variants; 21 examinations overall. Remaining eight units in Semester 3 awaiting exams. Vocabulary remains draft pending academic review.
+- Frozen stylesheet and scoring engines unchanged. Node tests: 4800 baseline + 2400 expansion sets, 2100 papers, support PASS. In-memory Chromium: 21 full examination flows, all 30 expansion units, 48 baseline practice paths, 12 baseline mixed sessions, grammar, language and navigation, personal revision PASS. Real device audio, storage, HTTP/PWA/offline and Safari not tested. No official endorsement asserted.
+- Baseline 77472fdf3c327680117f974930f53b12ed20edb0. Preserve before release; no force push.
