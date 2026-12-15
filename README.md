@@ -50,3 +50,6 @@ World of Grammar now offers six worlds (three active), 10 lessons, 104 questions
 
 ### BUILD 001.17 — GRAMMATICUS UNIVERSALIS v0.17
 All six grammar worlds active: 35 lessons, 285 questions (72 typed), 42 practice groups. Added reported questions and requests, modal deduction and past modals, eight structure lessons, and mixed practice. Earlier 23 lessons, 197 grammar questions, all vocabulary and 108 examinations preserved. Targeted Node and in-memory Chromium tests passed; academic review, real-device and offline validation remain open. Grammar results are session-only.
+
+### BUILD 001.17.1 — WORDING HOTFIX
+Owner-requested Polish wording correction for World of Structures. Targeted in-memory Chromium check passed; no other content or design changes.

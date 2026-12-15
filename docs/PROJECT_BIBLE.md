@@ -491,3 +491,11 @@ Bazowy commit main: `9d862e0d732c5b8296b51ce96da732439f9592f8`. Zachować dział
 - CSS, 1439 haseł/951 Essential, 108 kolokwiów, silniki punktacji, support, manifest i ikony identyczne bajtowo. Zmiany tylko w treści gramatycznej, historii, wersji/cache i testach.
 - Faktyczne testy: Node syntax PASS; grammar.test.mjs PASS (285 kluczy, 42 grupy, 72 wpisywane); support mock PASS; 600 arkuszy dla jednostek 1 i s7-08 PASS; Chromium in-memory grammar_dom.py PASS (35 lekcji, 42 sesje, 285 odpowiedzi, negatywna odpowiedź, zachowanie wpisanego tekstu PL/EN, 320/390 px); navigation_dom.py PASS (16 tras, ochrona kolokwium); expansion_dom.py PASS (30 jednostek i 90 wersji rozszerzenia). Przy aktualizacji asercji testu gramatyki początkowo wystąpiła błędna oczekiwana liczba 425 zamiast 285, poprawiono, ponowny test PASS. Pełnej regresji 10800 arkuszy ani wszystkich UI nie powtarzano. Rzeczywiste HTTP/Safari/PWA/offline i niezależna weryfikacja dydaktyczna nadal otwarte.
 - Bazowy commit bbe03d6d4d55e655fc7ff0e4f286ffe4ee6da522; poprzednia publikacja potwierdzona. Kandydat lokalny v0.17 do chronionej publikacji. Następny etap: pogłębienie ćwiczeń kontrastowych, gramatyczne kolokwia i większy bank produkcyjny; później MY PROGRESS.
+
+
+## Aktualizacja 15.12.2026 — BUILD 001.17.1 / WORDING HOTFIX (Project Bible v0.20)
+
+- Na życzenie właściciela zmieniono opis World of Structures: „Buduj bardziej naturalne i precyzyjne zdania.” Angielski opis bez zmian.
+- Zmieniono numer wydania i identyfikator cache; CSS, dane, logika i pozostałe tłumaczenia bez zmian.
+- Test ukierunkowany: Node syntax i Chromium in-memory (polska i angielska etykieta, przełączanie języka, numer wydania i stopka) PASS. Nie powtarzano pełnej regresji ani testów rzeczywistych urządzeń/offline.
+- Bazowy commit 9a9686f2388533a9f82f762ea3e9a271827b9821; publikacja v0.17 potwierdzona. Następna misja: GRAMMATICUS ARENA.
