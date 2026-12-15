@@ -41,3 +41,6 @@ Semester 7 vocabulary expanded by 192 independent entries (128 Essential); six n
 ### BUILD 001.14 — HUMANITAS COMPLETE v0.14
 
 All 36 available units now have A/B/C practice papers (108/108 planned, including 24 Semester 7 papers). 18 original reading and cloze passages, 216 contextual items with English cues. 1439 vocabulary positions / 951 Essential unchanged. Earlier content and frozen design preserved. Targeted Node and in-memory Chromium tests passed; full engine run timed out. Academic review and real-device validation pending. Next: World of Grammar.
+
+### BUILD 001.15 — GRAMMATICUS v0.15
+World of Grammar now offers six worlds (three active), 10 lessons, 104 questions incl. 16 typed forms and 13 practice groups. Polish learner-friendly explanations, everyday and professional examples, six timelines, common pitfalls, mixed practice and return to the originating lesson. Three worlds remain in development. Original content; 1439 lexical entries and 108 examination papers unchanged. Run `node tests/grammar.test.mjs` and `python tests/grammar_dom.py`. Grammar results are session-only. Academic and actual device/offline verification remain pending.
