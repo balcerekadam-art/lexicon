@@ -8029,6 +8029,1821 @@
           ]
         }
       ]
+    },
+    "s5-02": {
+      "gaps": [
+        {
+          "termId": "s5-02-001",
+          "prompt": "The label identifies the appropriate ___. (Meaning: category assigned to a fire.)"
+        },
+        {
+          "termId": "s5-02-002",
+          "prompt": "Wood is an example of a ___. (Meaning: solid material capable of burning.)"
+        },
+        {
+          "termId": "s5-02-003",
+          "prompt": "The storage cabinet contains a ___. (Meaning: liquid that ignites easily.)"
+        },
+        {
+          "termId": "s5-02-004",
+          "prompt": "The warning label identifies a ___. (Meaning: gas that ignites easily.)"
+        },
+        {
+          "termId": "s5-02-005",
+          "prompt": "The course includes the terminology of a ___ fire. (Meaning: metal capable of burning.)"
+        },
+        {
+          "termId": "s5-02-006",
+          "prompt": "The workshop has a ___. (Meaning: heat-resistant covering for small fires.)"
+        },
+        {
+          "termId": "s5-02-007",
+          "prompt": "The material is electrically ___. (Meaning: able to transmit electric current.)"
+        },
+        {
+          "termId": "s5-02-008",
+          "prompt": "The electrician was authorised to ___ the equipment. (Meaning: disconnect the electrical supply.)"
+        },
+        {
+          "termId": "s5-02-009",
+          "prompt": "The exhibition featured a ___ system. (Meaning: very fine droplets of water.)"
+        },
+        {
+          "termId": "s5-02-010",
+          "prompt": "The report identified a ___. (Meaning: unintended electrical connection.)"
+        },
+        {
+          "termId": "s5-02-011",
+          "prompt": "The label specifies the ___. (Meaning: substance used to extinguish fire.)"
+        },
+        {
+          "termId": "s5-02-012",
+          "prompt": "The training presentation discusses fires involving ___. (Meaning: edible oil used in food preparation.)"
+        },
+        {
+          "termId": "s5-02-013",
+          "prompt": "The European classification exercise identifies a ___. (Meaning: European category for ordinary combustible solids.)"
+        },
+        {
+          "termId": "s5-02-014",
+          "prompt": "The worksheet labels a ___ in the European system. (Meaning: European category for flammable liquids.)"
+        },
+        {
+          "termId": "s5-02-015",
+          "prompt": "The student specifies the European system when describing a ___. (Meaning: European category for flammable gases.)"
+        },
+        {
+          "termId": "s5-02-016",
+          "prompt": "The classification table lists a ___ under combustible metals. (Meaning: category for combustible metals.)"
+        },
+        {
+          "termId": "s5-02-017",
+          "prompt": "The European reference table includes a ___ involving cooking fats. (Meaning: European category for cooking oils and fats.)"
+        },
+        {
+          "termId": "s5-02-018",
+          "prompt": "The US reference describes a ___. (Meaning: US category for cooking oils and fats.)"
+        },
+        {
+          "termId": "s5-02-019",
+          "prompt": "The Australian example uses the term ___. (Meaning: Australian category for live electrical equipment.)"
+        },
+        {
+          "termId": "s5-02-020",
+          "prompt": "The lecturer compares the ___ in different countries. (Meaning: system of grouping fires.)"
+        },
+        {
+          "termId": "s5-02-021",
+          "prompt": "The risk register identifies ___. (Meaning: equipment still connected to a live supply.)"
+        },
+        {
+          "termId": "s5-02-022",
+          "prompt": "The vocabulary task asks students to identify a ___. (Meaning: substance that transmits electric current.)"
+        },
+        {
+          "termId": "s5-02-023",
+          "prompt": "The report lists a possible ___ without confirming the cause. (Meaning: potential initiator of combustion.)"
+        },
+        {
+          "termId": "s5-02-024",
+          "prompt": "The audit records ___ in the storage area. (Meaning: materials capable of burning.)"
+        },
+        {
+          "termId": "s5-02-025",
+          "prompt": "The data sheet contains information about ___. (Meaning: property of being able to ignite.)"
+        },
+        {
+          "termId": "s5-02-026",
+          "prompt": "The equipment catalogue identifies ___ as a distinct product. (Meaning: specialised metal-fire powder.)"
+        },
+        {
+          "termId": "s5-02-027",
+          "prompt": "The specification lists a ___ in the kitchen. (Meaning: extinguisher using a wet chemical.)"
+        },
+        {
+          "termId": "s5-02-028",
+          "prompt": "The worksheet asks what ___ means. (Meaning: unable to transmit electric current.)"
+        },
+        {
+          "termId": "s5-02-029",
+          "prompt": "The label describes the substance as ___. (Meaning: causing chemical damage.)"
+        },
+        {
+          "termId": "s5-02-030",
+          "prompt": "The archive contains an older reference to a ___. (Meaning: agent containing halogens.)"
+        },
+        {
+          "termId": "s5-02-031",
+          "prompt": "The environmental module defines an ___. (Meaning: substance damaging the ozone layer.)"
+        },
+        {
+          "termId": "s5-02-032",
+          "prompt": "The industrial report records ___ in the workshop. (Meaning: small pieces produced by machining metal.)"
+        },
+        {
+          "termId": "s5-02-033",
+          "prompt": "The survey includes a ___. (Meaning: facility where metal is machined.)"
+        },
+        {
+          "termId": "s5-02-034",
+          "prompt": "The local map identifies a ___. (Meaning: fuel retail site.)"
+        },
+        {
+          "termId": "s5-02-035",
+          "prompt": "The visit report describes an ___. (Meaning: industrial production facility.)"
+        },
+        {
+          "termId": "s5-02-036",
+          "prompt": "The terminology worksheet contrasts a ___ with a spray pattern. (Meaning: continuous compact jet of water.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "One letter, two meanings",
+          "cloze": "A comparison chart records the [[s5-02-020]] (system for grouping fires). In the European system, a [[s5-02-013]] involves ordinary combustible solids, a [[s5-02-014]] flammable liquids, and a [[s5-02-015]] flammable gases. A [[s5-02-016]] involves combustible metals. The chart pairs a European [[s5-02-017]] (cooking oils and fats) with the American [[s5-02-018]] (same fuel category). A separate note explains the Australian [[s5-02-019]] (live electrical equipment).",
+          "readingTitle": "One letter, two meanings",
+          "reading": "A translator was preparing an English version of a Polish training presentation. One slide contained the words Class C but did not identify the classification system. In the European system the letter refers to flammable gases, whereas the American system uses it for fires involving energised electrical equipment. A colleague suggested leaving the original letter unchanged without further explanation. The translator disagreed and added a short note specifying the European system. She also checked the labels for cooking-oil fires, because the European and American categories use different letters. The revised slide was shorter than the original but more precise. The tutor accepted it as a language reference, not as instructions for selecting equipment.",
+          "tf": [
+            {
+              "prompt": "The revised slide was intended as equipment-selection instructions.",
+              "answer": "False",
+              "feedback": "It was accepted as a language reference."
+            },
+            {
+              "prompt": "Class C refers to different hazards in the European and American systems.",
+              "answer": "True",
+              "feedback": "The passage contrasts gases and live electrical equipment."
+            },
+            {
+              "prompt": "The original slide named the classification system.",
+              "answer": "False",
+              "feedback": "It contained a letter without identifying the system."
+            },
+            {
+              "prompt": "The colleague initially wanted to leave the letter unchanged.",
+              "answer": "True",
+              "feedback": "The colleague suggested no further explanation."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was the original label ambiguous?",
+              "answer": "It omitted the classification system",
+              "options": [
+                "It omitted the classification system",
+                "It omitted the type of extinguisher",
+                "It used the wrong spelling of class"
+              ],
+              "feedback": "The same letter has different meanings."
+            },
+            {
+              "prompt": "What did the translator add?",
+              "answer": "A note identifying the European system",
+              "options": [
+                "A note identifying the European system",
+                "A new equipment inspection table",
+                "A warning about a particular electrical fault"
+              ],
+              "feedback": "She specified which system was meant."
+            },
+            {
+              "prompt": "Which other category required checking?",
+              "answer": "Cooking-oil fires",
+              "options": [
+                "Cooking-oil fires",
+                "Combustible metal fires",
+                "Ordinary solid fires"
+              ],
+              "feedback": "Cooking oils use different letters."
+            },
+            {
+              "prompt": "What made the new slide better?",
+              "answer": "Greater precision despite being shorter",
+              "options": [
+                "Greater precision despite being shorter",
+                "More illustrations of equipment",
+                "More detailed operating instructions"
+              ],
+              "feedback": "The passage contrasts brevity with precision."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "The workshop inventory",
+          "cloze": "The audit covers a [[s5-02-033]] (facility that machines metal). It records [[s5-02-032]] (small machining fragments) and identifies a [[s5-02-005]] (metal able to burn) in the materials register. A separate inventory entry describes [[s5-02-026]] (specialised powder for metal fires). The electrical section lists [[s5-02-021]] (live apparatus), a reported [[s5-02-010]] (unintended circuit connection), and a request to [[s5-02-008]] (disconnect the supply). The report distinguishes equipment that is [[s5-02-028]] (unable to conduct electricity) from conductive materials.",
+          "readingTitle": "The workshop inventory",
+          "reading": "During an inventory review, a workshop technician found that two containers were described simply as dry powder. The product records, however, showed that one was a specialised product for combustible metals and the other belonged to a general-purpose category. The technician asked the purchasing department to retain the complete product descriptions in the database. A separate record concerned metal shavings left over from machining. These were listed under the materials inventory rather than the equipment inventory. The auditor also noticed that the electrical inspection record had been filed under the wrong room number. Nobody was asked to test the equipment during the review. The team corrected the administrative records and referred outstanding technical questions to the responsible specialists.",
+          "tf": [
+            {
+              "prompt": "The inspection record was filed under the correct room number.",
+              "answer": "False",
+              "feedback": "The auditor found a room-number error."
+            },
+            {
+              "prompt": "Technical questions were referred to specialists.",
+              "answer": "True",
+              "feedback": "The review did not attempt to resolve them through testing."
+            },
+            {
+              "prompt": "Metal shavings were entered in the materials inventory.",
+              "answer": "True",
+              "feedback": "They were not equipment."
+            },
+            {
+              "prompt": "The two powder products had identical specifications.",
+              "answer": "False",
+              "feedback": "The records distinguished specialised and general-purpose products."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What caused the first documentation problem?",
+              "answer": "Two different products shared an overly general description",
+              "options": [
+                "Two different products shared an overly general description",
+                "A supplier delivered no powder",
+                "The labels had different room numbers"
+              ],
+              "feedback": "The database called both products dry powder."
+            },
+            {
+              "prompt": "Who was asked to retain full product descriptions?",
+              "answer": "The purchasing department",
+              "options": [
+                "The purchasing department",
+                "The machining operator",
+                "The electrical inspector"
+              ],
+              "feedback": "The technician contacted purchasing."
+            },
+            {
+              "prompt": "What was wrong with the electrical record?",
+              "answer": "It referred to the wrong room number",
+              "options": [
+                "It referred to the wrong room number",
+                "It listed the wrong material class",
+                "It lacked the product description"
+              ],
+              "feedback": "The filing error concerned a room."
+            },
+            {
+              "prompt": "What did the team actually do?",
+              "answer": "Correct records and refer technical questions",
+              "options": [
+                "Correct records and refer technical questions",
+                "Conduct tests of both powders",
+                "Replace the electrical system"
+              ],
+              "feedback": "Their work was administrative."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "An environmental catalogue",
+          "cloze": "An archive lists a [[s5-02-030]] (agent containing halogens) and an [[s5-02-031]] (substance harmful to the ozone layer). The chemical glossary describes a product as [[s5-02-029]] (capable of chemical damage). Another entry defines [[s5-02-025]] (ability to ignite) and identifies an [[s5-02-023]] (potential origin of ignition). The equipment catalogue includes a [[s5-02-027]] (wet-chemical extinguisher), a [[s5-02-006]] (heat-resistant covering) and [[s5-02-009]] (fine water droplets).",
+          "readingTitle": "An environmental catalogue",
+          "reading": "A university librarian received a collection of historical fire protection catalogues. Some were published before modern environmental concerns became prominent. A student used one catalogue to prepare a glossary, but copied its commercial descriptions without recording their date. The librarian explained that historical documents could be useful evidence of terminology without being suitable evidence of current practice. The student revised the glossary by distinguishing archival quotations from contemporary descriptions. She also separated the meaning of corrosive from the meaning of ozone-depleting, since the words describe different properties. Her final document included a bibliography and a note indicating that product suitability must be checked against current authoritative information. The lecturer praised the distinction between language evidence and technical recommendations.",
+          "tf": [
+            {
+              "prompt": "The final document included a bibliography.",
+              "answer": "True",
+              "feedback": "It included sources and a suitability note."
+            },
+            {
+              "prompt": "The first glossary recorded the date of every description.",
+              "answer": "False",
+              "feedback": "The student omitted the date."
+            },
+            {
+              "prompt": "Corrosive and ozone-depleting describe identical properties.",
+              "answer": "False",
+              "feedback": "The text explicitly distinguishes them."
+            },
+            {
+              "prompt": "The collection included historical catalogues.",
+              "answer": "True",
+              "feedback": "The librarian received older publications."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the main problem with the first glossary?",
+              "answer": "Historical descriptions lacked dates and context",
+              "options": [
+                "Historical descriptions lacked dates and context",
+                "It contained no English vocabulary",
+                "It focused entirely on current regulations"
+              ],
+              "feedback": "The student copied old commercial descriptions without dates."
+            },
+            {
+              "prompt": "How did the librarian regard historical catalogues?",
+              "answer": "Useful language evidence with limitations",
+              "options": [
+                "Useful language evidence with limitations",
+                "Reliable operating instructions for all equipment",
+                "Irrelevant to terminology"
+              ],
+              "feedback": "Historical documents could illustrate terminology."
+            },
+            {
+              "prompt": "What distinction did the student introduce?",
+              "answer": "Archival quotations versus contemporary descriptions",
+              "options": [
+                "Archival quotations versus contemporary descriptions",
+                "Polish versus German fire classes",
+                "Equipment ownership versus maintenance costs"
+              ],
+              "feedback": "She separated historical and contemporary descriptions."
+            },
+            {
+              "prompt": "What did the final note emphasise?",
+              "answer": "Checking product suitability against current authoritative information",
+              "options": [
+                "Checking product suitability against current authoritative information",
+                "Using older documents instead of new ones",
+                "Choosing products by their catalogue date"
+              ],
+              "feedback": "The final note cautioned against relying on old descriptions."
+            }
+          ]
+        }
+      ]
+    },
+    "s5-03": {
+      "gaps": [
+        {
+          "termId": "s5-03-001",
+          "prompt": "The diagram labels the ___. (Meaning: initial stage of a fire.)"
+        },
+        {
+          "termId": "s5-03-002",
+          "prompt": "The graph compares the ___ of two materials. (Meaning: rate at which heat is released.)"
+        },
+        {
+          "termId": "s5-03-003",
+          "prompt": "The chemistry lesson explains ___. (Meaning: thermal breakdown of material.)"
+        },
+        {
+          "termId": "s5-03-004",
+          "prompt": "The simulation illustrates ___. (Meaning: formation of layers at different temperatures.)"
+        },
+        {
+          "termId": "s5-03-005",
+          "prompt": "The students revised the definition of ___. (Meaning: transition to widespread compartment involvement.)"
+        },
+        {
+          "termId": "s5-03-006",
+          "prompt": "The safety lecture explains the term ___. (Meaning: rapid burning associated with air entering an oxygen-depleted fire environment.)"
+        },
+        {
+          "termId": "s5-03-007",
+          "prompt": "The demonstration video illustrates ___. (Meaning: flames moving through the upper gas layer.)"
+        },
+        {
+          "termId": "s5-03-008",
+          "prompt": "The graph includes the ___. (Meaning: declining stage of a fire.)"
+        },
+        {
+          "termId": "s5-03-009",
+          "prompt": "The model includes a ___. (Meaning: fire that has reached full development.)"
+        },
+        {
+          "termId": "s5-03-010",
+          "prompt": "The report describes a ___ fire. (Meaning: limited by available ventilation.)"
+        },
+        {
+          "termId": "s5-03-011",
+          "prompt": "The graph represents a ___ fire. (Meaning: limited by available fuel.)"
+        },
+        {
+          "termId": "s5-03-012",
+          "prompt": "The worksheet asks students to identify a ___. (Meaning: observable indication of danger.)"
+        },
+        {
+          "termId": "s5-03-013",
+          "prompt": "The graph labels the ___ after the initial stage. (Meaning: stage in which a fire increases.)"
+        },
+        {
+          "termId": "s5-03-014",
+          "prompt": "The seminar compares descriptions of ___. (Meaning: how a fire develops and changes.)"
+        },
+        {
+          "termId": "s5-03-015",
+          "prompt": "The laboratory report refers to ___. (Meaning: gases produced by thermal decomposition.)"
+        },
+        {
+          "termId": "s5-03-016",
+          "prompt": "The diagram labels the ___. (Meaning: height of the ceiling.)"
+        },
+        {
+          "termId": "s5-03-017",
+          "prompt": "The lecture discusses a ___ as a scientific model. (Meaning: fire inside an enclosed room.)"
+        },
+        {
+          "termId": "s5-03-018",
+          "prompt": "The glossary explains the abbreviation ___. (Meaning: boiling liquid expanding vapour explosion.)"
+        },
+        {
+          "termId": "s5-03-019",
+          "prompt": "The science module distinguishes ___ from detonation. (Meaning: subsonic propagation of combustion.)"
+        },
+        {
+          "termId": "s5-03-020",
+          "prompt": "The equipment description identifies a ___. (Meaning: container designed for pressure.)"
+        },
+        {
+          "termId": "s5-03-021",
+          "prompt": "The incident summary uses the term ___. (Meaning: spherical mass of flame.)"
+        },
+        {
+          "termId": "s5-03-022",
+          "prompt": "The experiment measures ___ from a heated surface. (Meaning: heat transfer by electromagnetic radiation.)"
+        },
+        {
+          "termId": "s5-03-023",
+          "prompt": "The graph shows ___ on the vertical axis. (Meaning: heat transfer rate per unit area.)"
+        },
+        {
+          "termId": "s5-03-024",
+          "prompt": "The laboratory record documents ___. (Meaning: reduction in oxygen concentration.)"
+        },
+        {
+          "termId": "s5-03-025",
+          "prompt": "The report includes a measurement of ___. (Meaning: time before ignition occurs.)"
+        },
+        {
+          "termId": "s5-03-026",
+          "prompt": "The model represents ___ over time. (Meaning: changes in a fire over time.)"
+        },
+        {
+          "termId": "s5-03-027",
+          "prompt": "The glossary explains the term ___. (Meaning: gases capable of burning.)"
+        },
+        {
+          "termId": "s5-03-028",
+          "prompt": "The case study asks students to identify the meaning of ___. (Meaning: observation associated with possible backdraft.)"
+        },
+        {
+          "termId": "s5-03-029",
+          "prompt": "The training centre maintains a ___. (Meaning: training simulator of flashover.)"
+        },
+        {
+          "termId": "s5-03-030",
+          "prompt": "The incident log records ___ as a separate activity. (Meaning: post-fire checking for remaining fire.)"
+        },
+        {
+          "termId": "s5-03-031",
+          "prompt": "The science demonstration illustrates ___. (Meaning: increase in size caused by heating.)"
+        },
+        {
+          "termId": "s5-03-032",
+          "prompt": "The diagram illustrates ___ in a heated fluid. (Meaning: heat transfer by fluid motion.)"
+        },
+        {
+          "termId": "s5-03-033",
+          "prompt": "The lesson explains ___ through a solid material. (Meaning: heat transfer through direct material contact.)"
+        },
+        {
+          "termId": "s5-03-034",
+          "prompt": "The inspection sheet lists a ___. (Meaning: device responding to heat.)"
+        },
+        {
+          "termId": "s5-03-035",
+          "prompt": "The diagram labels the ___ above the source. (Meaning: rising flow above a fire.)"
+        },
+        {
+          "termId": "s5-03-036",
+          "prompt": "The research poster presents a ___. (Meaning: distribution of temperature across time or space.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "A graph with missing labels",
+          "cloze": "The time axis describes [[s5-03-026]] (changes over time). The first stage is the [[s5-03-001]] (initial stage), followed by the [[s5-03-013]] (increasing stage), a [[s5-03-009]] (full development) and the [[s5-03-008]] (declining stage). The vertical axis shows [[s5-03-002]] (rate of heat release). A separate graph displays [[s5-03-036]] (temperature distribution). The caption distinguishes the stages from [[s5-03-005]] (transition to widespread involvement).",
+          "readingTitle": "A graph with missing labels",
+          "reading": "A lecturer gave two groups of students a graph representing the development of an idealised compartment fire. The first group described every point on the graph as a separate phase. The second group identified broad stages and treated flashover as a transition rather than as the name of the entire growth phase. The lecturer asked both groups to distinguish a measured quantity from an event. They noted that heat release rate was a quantity shown on the vertical axis, whereas flashover was a phenomenon discussed in the caption. The class then compared the diagram with a different model and found that the curves were not identical. The exercise ended with a warning against treating schematic graphs as predictions of every real fire.",
+          "tf": [
+            {
+              "prompt": "Heat release rate was shown on the vertical axis.",
+              "answer": "True",
+              "feedback": "It was the measured quantity."
+            },
+            {
+              "prompt": "Both groups interpreted flashover in exactly the same way.",
+              "answer": "False",
+              "feedback": "The second group distinguished a transition from a phase."
+            },
+            {
+              "prompt": "The graph represented an idealised fire.",
+              "answer": "True",
+              "feedback": "It was explicitly a model."
+            },
+            {
+              "prompt": "The class concluded that all real fires follow the same curve.",
+              "answer": "False",
+              "feedback": "The lecturer warned against that assumption."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did the second group do differently?",
+              "answer": "Distinguished a transition from a broad stage",
+              "options": [
+                "Distinguished a transition from a broad stage",
+                "Changed the units on the vertical axis",
+                "Removed every stage from the graph"
+              ],
+              "feedback": "It treated flashover as a transition."
+            },
+            {
+              "prompt": "What was heat release rate in the exercise?",
+              "answer": "A quantity represented on the graph",
+              "options": [
+                "A quantity represented on the graph",
+                "The name of a specific fire phase",
+                "A label for the whole model"
+              ],
+              "feedback": "It was a measured quantity."
+            },
+            {
+              "prompt": "What happened when the class compared models?",
+              "answer": "The curves were not identical",
+              "options": [
+                "The curves were not identical",
+                "Both graphs had the same curve",
+                "The second graph was rejected as fake"
+              ],
+              "feedback": "The comparison showed a difference."
+            },
+            {
+              "prompt": "What was the final caution?",
+              "answer": "Models do not predict every real fire exactly",
+              "options": [
+                "Models do not predict every real fire exactly",
+                "Flashover must never be shown in a caption",
+                "The initial phase cannot be labelled"
+              ],
+              "feedback": "Schematic graphs are simplified representations."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Editing a phenomena glossary",
+          "cloze": "The editor distinguishes [[s5-03-003]] (thermal decomposition) from [[s5-03-015]] (gases produced by decomposition). The next entries define [[s5-03-007]] (flames moving through the upper gas layer) and [[s5-03-006]] (rapid burning associated with air entering an oxygen-depleted fire environment). A section on vessel incidents defines [[s5-03-018]] (boiling liquid expanding vapour explosion), [[s5-03-020]] (container designed for pressure), [[s5-03-021]] (spherical mass of flame) and [[s5-03-019]] (subsonic combustion propagation).",
+          "readingTitle": "Editing a phenomena glossary",
+          "reading": "An editor was checking a glossary prepared for a fire science course. Several entries contained accurate English spellings but misleading descriptions. One student had used the word pyrolysis for the gases released during thermal decomposition rather than for the process itself. Another entry treated a fireball and a BLEVE as interchangeable expressions. The editor asked the students to distinguish a visible phenomenon from the name of a particular type of explosion. The revised glossary included brief definitions and a column for alternative Polish translations where appropriate. It did not include diagrams showing how dangerous events could be reproduced. Before publication, the lecturer requested a second review by a colleague specialising in fire dynamics, because accurate language alone could not establish scientific accuracy.",
+          "tf": [
+            {
+              "prompt": "All the original definitions were accurate.",
+              "answer": "False",
+              "feedback": "Some correctly spelled terms had misleading descriptions."
+            },
+            {
+              "prompt": "Pyrolysis was confused with its gaseous products.",
+              "answer": "True",
+              "feedback": "The first error concerned process versus products."
+            },
+            {
+              "prompt": "A specialist review was requested.",
+              "answer": "True",
+              "feedback": "The lecturer asked a fire dynamics colleague to check the work."
+            },
+            {
+              "prompt": "The editor asked students to reproduce dangerous phenomena.",
+              "answer": "False",
+              "feedback": "The glossary deliberately excluded reproduction diagrams."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the first conceptual error?",
+              "answer": "Confusing a process with its products",
+              "options": [
+                "Confusing a process with its products",
+                "Confusing a temperature with a time unit",
+                "Confusing a diagram with a bibliography"
+              ],
+              "feedback": "Pyrolysis and pyrolysis gases were mixed up."
+            },
+            {
+              "prompt": "What distinction concerned BLEVE?",
+              "answer": "A visible phenomenon versus a specific explosion type",
+              "options": [
+                "A visible phenomenon versus a specific explosion type",
+                "A stage versus a measurement unit",
+                "A translation versus an acronym"
+              ],
+              "feedback": "The passage distinguishes fireball from BLEVE."
+            },
+            {
+              "prompt": "What was added to the revised glossary?",
+              "answer": "A column for alternative Polish translations",
+              "options": [
+                "A column for alternative Polish translations",
+                "Instructions for experimental reproduction",
+                "A list of emergency telephone numbers"
+              ],
+              "feedback": "The column recorded alternative equivalents."
+            },
+            {
+              "prompt": "Why was specialist review still necessary?",
+              "answer": "Correct English does not guarantee scientific accuracy",
+              "options": [
+                "Correct English does not guarantee scientific accuracy",
+                "The glossary had to be translated into another language",
+                "The editor had lost the original document"
+              ],
+              "feedback": "Language accuracy was not enough."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "Measurements and observations",
+          "cloze": "A science worksheet compares [[s5-03-032]] (heat transfer by fluid motion), [[s5-03-033]] (heat transfer through material) and [[s5-03-022]] (heat transfer by electromagnetic radiation). The next section describes [[s5-03-023]] (heat transfer rate per area) and [[s5-03-031]] (increase in size through heating). It labels [[s5-03-004]] (layers at different temperatures) and the [[s5-03-035]] (rising flow above a fire). A final note explains [[s5-03-024]] (reduction in oxygen concentration).",
+          "readingTitle": "Measurements and observations",
+          "reading": "Two cadets were preparing a bilingual summary of a laboratory report. One described every reference to heat as thermal radiation. The other noticed that the report also distinguished conduction and convection. They checked the glossary and revised the summary so that each mode of heat transfer had its own label. A separate table listed heat flux and temperature, but the original translation had made them sound like the same quantity. The revised table retained their different headings and units. The laboratory supervisor checked the final wording and asked the students to keep observations separate from interpretations. For instance, a change in a recorded temperature was an observation; an explanation of the change required additional evidence. The summary was accepted for classroom discussion.",
+          "tf": [
+            {
+              "prompt": "The revised summary distinguished conduction and convection.",
+              "answer": "True",
+              "feedback": "The students used separate labels."
+            },
+            {
+              "prompt": "The supervisor wanted observations and interpretations merged.",
+              "answer": "False",
+              "feedback": "The supervisor asked for separation."
+            },
+            {
+              "prompt": "Heat flux and temperature were initially made to sound identical.",
+              "answer": "True",
+              "feedback": "The original translation confused the quantities."
+            },
+            {
+              "prompt": "The students initially agreed that all heat transfer was radiation.",
+              "answer": "False",
+              "feedback": "One cadet identified other modes."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was the heat transfer summary revised?",
+              "answer": "It failed to distinguish different modes of transfer",
+              "options": [
+                "It failed to distinguish different modes of transfer",
+                "The report had no recorded measurements",
+                "The laboratory had changed its name"
+              ],
+              "feedback": "Radiation was used too broadly."
+            },
+            {
+              "prompt": "What did the students retain in the revised table?",
+              "answer": "Different headings and units",
+              "options": [
+                "Different headings and units",
+                "A single common unit for all quantities",
+                "Only the Polish headings"
+              ],
+              "feedback": "The table preserved the differences."
+            },
+            {
+              "prompt": "Which example is an observation in the passage?",
+              "answer": "A change in recorded temperature",
+              "options": [
+                "A change in recorded temperature",
+                "An unsupported explanation for the change",
+                "A conclusion about the cause of the fire"
+              ],
+              "feedback": "The measured change was the observation."
+            },
+            {
+              "prompt": "What is the central lesson?",
+              "answer": "Use precise terms and distinguish evidence from interpretation",
+              "options": [
+                "Use precise terms and distinguish evidence from interpretation",
+                "Translate every heat-related word as radiation",
+                "Prefer interpretations to measurements"
+              ],
+              "feedback": "The summary improved both precision and evidential clarity."
+            }
+          ]
+        }
+      ]
+    },
+    "s5-04": {
+      "gaps": [
+        {
+          "termId": "s5-04-001",
+          "prompt": "The simulation models a ___. (Meaning: fire inside an enclosed room.)"
+        },
+        {
+          "termId": "s5-04-002",
+          "prompt": "The diagram illustrates the ___. (Meaning: route taken by moving gases and air.)"
+        },
+        {
+          "termId": "s5-04-003",
+          "prompt": "The model labels the ___. (Meaning: boundary between opposing flows at an opening.)"
+        },
+        {
+          "termId": "s5-04-004",
+          "prompt": "The photograph shows a distinct ___. (Meaning: layer of smoke.)"
+        },
+        {
+          "termId": "s5-04-005",
+          "prompt": "The lecture discusses the relationship between ___ and fire behaviour. (Meaning: exchange of air and gases.)"
+        },
+        {
+          "termId": "s5-04-006",
+          "prompt": "The students revised the meaning of ___. (Meaning: reduction of temperature of fire gases.)"
+        },
+        {
+          "termId": "s5-04-007",
+          "prompt": "The terminology exercise includes ___. (Meaning: management of air movement through a door.)"
+        },
+        {
+          "termId": "s5-04-008",
+          "prompt": "The lecture introduces ___. (Meaning: ventilation using increased air pressure.)"
+        },
+        {
+          "termId": "s5-04-009",
+          "prompt": "The technician tested the ___. (Meaning: instrument displaying thermal patterns.)"
+        },
+        {
+          "termId": "s5-04-010",
+          "prompt": "___ is a core subject of the course. (Meaning: scientific study of fire development.)"
+        },
+        {
+          "termId": "s5-04-011",
+          "prompt": "The computer model illustrates ___. (Meaning: motion of smoke.)"
+        },
+        {
+          "termId": "s5-04-012",
+          "prompt": "The report describes the changing ___. (Meaning: state of an enclosed fire environment.)"
+        },
+        {
+          "termId": "s5-04-013",
+          "prompt": "The lecture defines ___ as a subject of study. (Meaning: interpretation of smoke characteristics.)"
+        },
+        {
+          "termId": "s5-04-014",
+          "prompt": "The report separates ___ from subsequent incident records. (Meaning: initial assessment of an incident.)"
+        },
+        {
+          "termId": "s5-04-015",
+          "prompt": "The diagram illustrates ___ through an opening. (Meaning: opposing flows through an opening.)"
+        },
+        {
+          "termId": "s5-04-016",
+          "prompt": "The ventilation drawing identifies the ___. (Meaning: inlet for air.)"
+        },
+        {
+          "termId": "s5-04-017",
+          "prompt": "The same drawing labels the ___ separately. (Meaning: outlet for gases.)"
+        },
+        {
+          "termId": "s5-04-018",
+          "prompt": "The diagram identifies the ___ of gases. (Meaning: higher stratum of gases.)"
+        },
+        {
+          "termId": "s5-04-019",
+          "prompt": "The vocabulary exercise defines ___. (Meaning: deliberate limitation of air supply.)"
+        },
+        {
+          "termId": "s5-04-020",
+          "prompt": "The course outline includes ___ as a topic. (Meaning: ventilation undertaken for tactical purposes.)"
+        },
+        {
+          "termId": "s5-04-021",
+          "prompt": "The incident report records ___ as an observation. (Meaning: ventilation through openings created without deliberate action.)"
+        },
+        {
+          "termId": "s5-04-022",
+          "prompt": "The lecturer compares a ___ with other fire conditions. (Meaning: fire limited by ventilation.)"
+        },
+        {
+          "termId": "s5-04-023",
+          "prompt": "The training debrief discusses the term ___. (Meaning: attack coordinated with other actions.)"
+        },
+        {
+          "termId": "s5-04-024",
+          "prompt": "The report distinguishes ___ from other categories. (Meaning: attack from a defensive posture.)"
+        },
+        {
+          "termId": "s5-04-025",
+          "prompt": "The terminology list includes ___. (Meaning: attack from an offensive posture.)"
+        },
+        {
+          "termId": "s5-04-026",
+          "prompt": "The vocabulary seminar defines ___. (Meaning: attack involving a transition in approach.)"
+        },
+        {
+          "termId": "s5-04-027",
+          "prompt": "The graph displays ___. (Meaning: rate of heat release.)"
+        },
+        {
+          "termId": "s5-04-028",
+          "prompt": "The model demonstrates a ___ between two regions. (Meaning: difference between pressures.)"
+        },
+        {
+          "termId": "s5-04-029",
+          "prompt": "The equipment diagram labels a ___. (Meaning: narrow continuous water stream.)"
+        },
+        {
+          "termId": "s5-04-030",
+          "prompt": "The plan identifies each ___ in the compartment. (Meaning: aperture in a structure.)"
+        },
+        {
+          "termId": "s5-04-031",
+          "prompt": "The report records ___ as a separate observation. (Meaning: ability to see.)"
+        },
+        {
+          "termId": "s5-04-032",
+          "prompt": "The laboratory report compares ___ in two samples. (Meaning: concentration of smoke.)"
+        },
+        {
+          "termId": "s5-04-033",
+          "prompt": "The simulation displays ___. (Meaning: speed of smoke movement.)"
+        },
+        {
+          "termId": "s5-04-034",
+          "prompt": "The building plan identifies the ___. (Meaning: fire-resisting subdivision of a building.)"
+        },
+        {
+          "termId": "s5-04-035",
+          "prompt": "The debrief records ___ as a separate topic. (Meaning: use of water in firefighting.)"
+        },
+        {
+          "termId": "s5-04-036",
+          "prompt": "The team produced a written ___. (Meaning: structured post-incident review.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "Reading a simulation report",
+          "cloze": "The report labels the [[s5-04-002]] (route of moving air and gases), the [[s5-04-003]] (boundary between opposing flows), and [[s5-04-015]] (flow in two directions). The diagram distinguishes the [[s5-04-016]] (inlet) from the [[s5-04-017]] (outlet). Its shaded region represents the [[s5-04-018]] (higher gas layer). The caption describes [[s5-04-028]] (difference in pressure) and [[s5-04-033]] (speed of moving smoke).",
+          "readingTitle": "Reading a simulation report",
+          "reading": "A simulation report used different colours to represent the movement of smoke and air through a simplified compartment. During a classroom review, a student described every arrow as a flow path. Her partner explained that individual arrows represented direction, while the route through the model was the broader flow path. The legend also identified an upper layer, an intake and an exhaust, but one label had been placed beside the wrong symbol. The group corrected the legend and wrote a short description of the model. The lecturer reminded them that the simulation represented only one set of compartment conditions. They were not asked to infer a universal firefighting procedure from it. The revised report was assessed for scientific vocabulary and clarity.",
+          "tf": [
+            {
+              "prompt": "Every arrow represented a complete flow path.",
+              "answer": "False",
+              "feedback": "The partner distinguished arrows from the broader route."
+            },
+            {
+              "prompt": "The lecturer requested a universal procedure.",
+              "answer": "False",
+              "feedback": "Students were expressly not asked to infer one."
+            },
+            {
+              "prompt": "One label was next to the wrong symbol.",
+              "answer": "True",
+              "feedback": "The legend needed correction."
+            },
+            {
+              "prompt": "The model used colours to distinguish movement.",
+              "answer": "True",
+              "feedback": "Colours represented smoke and air movement."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the initial language error?",
+              "answer": "Treating each direction arrow as a complete route",
+              "options": [
+                "Treating each direction arrow as a complete route",
+                "Confusing smoke with water",
+                "Using the wrong language in the title"
+              ],
+              "feedback": "The arrows and overall flow path were distinct."
+            },
+            {
+              "prompt": "What did the group correct?",
+              "answer": "The legend",
+              "options": [
+                "The legend",
+                "The simulation software",
+                "The layout of the building"
+              ],
+              "feedback": "A misplaced label in the legend was corrected."
+            },
+            {
+              "prompt": "What limited the model?",
+              "answer": "It represented one set of compartment conditions",
+              "options": [
+                "It represented one set of compartment conditions",
+                "It had no labels at all",
+                "It represented every possible building"
+              ],
+              "feedback": "The lecturer stressed its particular conditions."
+            },
+            {
+              "prompt": "What was assessed?",
+              "answer": "Scientific vocabulary and clarity",
+              "options": [
+                "Scientific vocabulary and clarity",
+                "Operational speed",
+                "Ability to build a simulation program"
+              ],
+              "feedback": "The report was a language activity."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "The observation log",
+          "cloze": "An academic exercise separates [[s5-04-014]] (initial assessment) from [[s5-04-013]] (interpretation of smoke). The record includes [[s5-04-031]] (ability to see), [[s5-04-032]] (concentration of smoke) and [[s5-04-011]] (motion of smoke). A [[s5-04-009]] (thermal-pattern instrument) is listed in the equipment section. The lecturer distinguishes [[s5-04-010]] (science of fire development) from [[s5-04-012]] (state of the enclosed environment).",
+          "readingTitle": "The observation log",
+          "reading": "A student team received a fictional observation log from a compartment-fire simulation. It contained a column for visibility and another for smoke movement. In the English summary, one student had replaced both headings with the phrase smoke reading. The tutor explained that smoke reading referred to interpretation, whereas the original columns recorded particular observations. Another student had described the thermal imaging camera as if it directly confirmed every proposed explanation. The tutor asked the group to write more cautiously. They revised the report, preserving the original observations and indicating which statements were interpretations. The report did not claim that a single image could establish the complete fire dynamics. In the final discussion, students compared the precision of the two English summaries.",
+          "tf": [
+            {
+              "prompt": "The English summary initially retained those distinct headings.",
+              "answer": "False",
+              "feedback": "Both were replaced with smoke reading."
+            },
+            {
+              "prompt": "The tutor encouraged cautious interpretation of thermal images.",
+              "answer": "True",
+              "feedback": "The group was asked not to overstate conclusions."
+            },
+            {
+              "prompt": "The original log contained separate observation columns.",
+              "answer": "True",
+              "feedback": "Visibility and smoke movement had distinct columns."
+            },
+            {
+              "prompt": "The final report claimed that one image established the full fire dynamics.",
+              "answer": "False",
+              "feedback": "The report explicitly avoided that claim."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did smoke reading represent in the discussion?",
+              "answer": "Interpretation of smoke observations",
+              "options": [
+                "Interpretation of smoke observations",
+                "A numerical measure of visibility",
+                "The brand of an imaging device"
+              ],
+              "feedback": "The tutor distinguished interpretation from observations."
+            },
+            {
+              "prompt": "What had the student overstated?",
+              "answer": "What a thermal imaging camera could confirm",
+              "options": [
+                "What a thermal imaging camera could confirm",
+                "The number of students in the group",
+                "The length of the original report"
+              ],
+              "feedback": "The camera was treated as confirming every explanation."
+            },
+            {
+              "prompt": "What did the revised report preserve?",
+              "answer": "Original observations and distinct interpretations",
+              "options": [
+                "Original observations and distinct interpretations",
+                "Only the proposed explanations",
+                "Only the original headings without observations"
+              ],
+              "feedback": "The revision retained evidence and identified interpretation."
+            },
+            {
+              "prompt": "What did the final discussion compare?",
+              "answer": "Precision of the two summaries",
+              "options": [
+                "Precision of the two summaries",
+                "Costs of different cameras",
+                "The performance of two fire crews"
+              ],
+              "feedback": "The students compared language precision."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "A bilingual terminology meeting",
+          "cloze": "The meeting agenda lists [[s5-04-007]] (management of airflow through a door), [[s5-04-019]] (limitation of air supply), and [[s5-04-008]] (ventilation by increased air pressure). It distinguishes [[s5-04-021]] (ventilation through openings formed without deliberate action) from [[s5-04-020]] (ventilation undertaken for tactical purposes). The notes also define [[s5-04-006]] (reduction of fire-gas temperature), [[s5-04-035]] (use of water in firefighting), and [[s5-04-036]] (structured post-incident review).",
+          "readingTitle": "A bilingual terminology meeting",
+          "reading": "A bilingual terminology meeting was arranged after an academic seminar on compartment fires. The participants compared the English words used in lecture notes with the Polish equivalents in their glossary. They found that ventilation and anti-ventilation were sometimes shortened to the same Polish expression, which removed an important distinction. They also discussed the difference between a general ventilation term and the more specific term positive pressure ventilation. A student proposed a single translation for all three expressions to make the glossary shorter. The group rejected that proposal and instead retained separate entries with contextual examples. The meeting minutes recorded the agreed wording and identified two other terms for later specialist review. No operational decisions were made during the meeting.",
+          "tf": [
+            {
+              "prompt": "The initial translations always distinguished ventilation and anti-ventilation.",
+              "answer": "False",
+              "feedback": "They were sometimes shortened to the same expression."
+            },
+            {
+              "prompt": "Two additional terms were referred for specialist review.",
+              "answer": "True",
+              "feedback": "The minutes recorded them."
+            },
+            {
+              "prompt": "The group accepted a single translation for all three expressions.",
+              "answer": "False",
+              "feedback": "Separate entries were retained."
+            },
+            {
+              "prompt": "The participants compared English lecture terminology with Polish equivalents.",
+              "answer": "True",
+              "feedback": "That was the purpose of the meeting."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was the common translation rejected?",
+              "answer": "It removed a meaningful distinction",
+              "options": [
+                "It removed a meaningful distinction",
+                "It was too long for the glossary",
+                "It included an incorrect room number"
+              ],
+              "feedback": "The terms had different meanings."
+            },
+            {
+              "prompt": "Which term was identified as more specific?",
+              "answer": "Positive pressure ventilation",
+              "options": [
+                "Positive pressure ventilation",
+                "Ventilation in general",
+                "Meeting minutes"
+              ],
+              "feedback": "The participants compared the general and specific terms."
+            },
+            {
+              "prompt": "What did the group add to the glossary?",
+              "answer": "Separate entries with contextual examples",
+              "options": [
+                "Separate entries with contextual examples",
+                "A single combined entry",
+                "A sequence of operational actions"
+              ],
+              "feedback": "They retained individual definitions and examples."
+            },
+            {
+              "prompt": "What remained unresolved?",
+              "answer": "Two terms awaiting specialist review",
+              "options": [
+                "Two terms awaiting specialist review",
+                "The date of the meeting",
+                "The language of the minutes"
+              ],
+              "feedback": "The minutes flagged two terms for later review."
+            }
+          ]
+        }
+      ]
+    },
+    "s5-05": {
+      "gaps": [
+        {
+          "termId": "s5-05-001",
+          "prompt": "The laboratory compared the properties of each ___. (Meaning: substance used to suppress fire.)"
+        },
+        {
+          "termId": "s5-05-002",
+          "prompt": "The inventory lists the ___. (Meaning: concentrated foam-forming liquid.)"
+        },
+        {
+          "termId": "s5-05-003",
+          "prompt": "The exhibition displayed a ___ extinguisher. (Meaning: powder extinguishing agent.)"
+        },
+        {
+          "termId": "s5-05-004",
+          "prompt": "___ is listed on the extinguisher label. (Meaning: gas with formula CO₂.)"
+        },
+        {
+          "termId": "s5-05-005",
+          "prompt": "The experiment measured the ___. (Meaning: reduction in temperature.)"
+        },
+        {
+          "termId": "s5-05-006",
+          "prompt": "The illustration shows a ___. (Meaning: covering layer of foam.)"
+        },
+        {
+          "termId": "s5-05-007",
+          "prompt": "The datasheet provides the ___. (Meaning: ratio of foam volume to solution volume.)"
+        },
+        {
+          "termId": "s5-05-008",
+          "prompt": "The report describes the available ___. (Meaning: available source of water.)"
+        },
+        {
+          "termId": "s5-05-009",
+          "prompt": "The label displays the ___. (Meaning: classification marking of extinguisher performance.)"
+        },
+        {
+          "termId": "s5-05-010",
+          "prompt": "The assessment considers ___. (Meaning: appropriateness of an agent for a hazard.)"
+        },
+        {
+          "termId": "s5-05-011",
+          "prompt": "The technician recorded the ___ after the test. (Meaning: material remaining after use.)"
+        },
+        {
+          "termId": "s5-05-012",
+          "prompt": "The research considers the ___ of suppressants. (Meaning: effect on the environment.)"
+        },
+        {
+          "termId": "s5-05-013",
+          "prompt": "The product sheet distinguishes ___ from concentrate. (Meaning: mixture of foam concentrate and water.)"
+        },
+        {
+          "termId": "s5-05-014",
+          "prompt": "The equipment manual contains a section on ___. (Meaning: controlled mixing of concentrate and water.)"
+        },
+        {
+          "termId": "s5-05-015",
+          "prompt": "The procurement report compares ___ with other products. (Meaning: foam without intentionally added fluorinated surfactants.)"
+        },
+        {
+          "termId": "s5-05-016",
+          "prompt": "The archive defines ___ and its abbreviation AFFF. (Meaning: foam designed to form an aqueous film.)"
+        },
+        {
+          "termId": "s5-05-017",
+          "prompt": "The catalogue lists a ___. (Meaning: system producing foam using compressed air.)"
+        },
+        {
+          "termId": "s5-05-018",
+          "prompt": "The product table lists ___. (Meaning: foam intended for ordinary combustible solids.)"
+        },
+        {
+          "termId": "s5-05-019",
+          "prompt": "The terminology chart contrasts ___ with low-expansion foam. (Meaning: foam with a high ratio of foam volume to solution.)"
+        },
+        {
+          "termId": "s5-05-020",
+          "prompt": "The specification uses the term ___. (Meaning: foam with a low ratio of foam volume to solution.)"
+        },
+        {
+          "termId": "s5-05-021",
+          "prompt": "The chemistry worksheet defines a ___. (Meaning: solvent with polar molecules.)"
+        },
+        {
+          "termId": "s5-05-022",
+          "prompt": "The experiment illustrates ___ in liquids. (Meaning: property of the surface of a liquid.)"
+        },
+        {
+          "termId": "s5-05-023",
+          "prompt": "The product description identifies a ___. (Meaning: substance reducing surface tension.)"
+        },
+        {
+          "termId": "s5-05-024",
+          "prompt": "The glossary defines ___. (Meaning: additive promoting wetting.)"
+        },
+        {
+          "termId": "s5-05-025",
+          "prompt": "The theoretical module explains ___. (Meaning: replacement of oxygen by another substance.)"
+        },
+        {
+          "termId": "s5-05-026",
+          "prompt": "The safety label identifies an ___. (Meaning: risk of suffocation.)"
+        },
+        {
+          "termId": "s5-05-027",
+          "prompt": "The report describes a ___ without specifying a procedure. (Meaning: fire extending into the interior of material.)"
+        },
+        {
+          "termId": "s5-05-028",
+          "prompt": "The environmental assessment discusses ___. (Meaning: liquid draining from a site.)"
+        },
+        {
+          "termId": "s5-05-029",
+          "prompt": "The inspection record describes ___ in a powder sample. (Meaning: formation of lumps in powder.)"
+        },
+        {
+          "termId": "s5-05-030",
+          "prompt": "The science report describes ___. (Meaning: formation of a hardened surface layer.)"
+        },
+        {
+          "termId": "s5-05-031",
+          "prompt": "The historical catalogue lists ___. (Meaning: foam based on proteins.)"
+        },
+        {
+          "termId": "s5-05-032",
+          "prompt": "The environmental review includes a section on ___. (Meaning: per- and polyfluoroalkyl substances.)"
+        },
+        {
+          "termId": "s5-05-033",
+          "prompt": "The specification discusses ___ as a property. (Meaning: reduction of release of vapour.)"
+        },
+        {
+          "termId": "s5-05-034",
+          "prompt": "The terminology chart defines ___. (Meaning: delivery of agent to a specific hazard area.)"
+        },
+        {
+          "termId": "s5-05-035",
+          "prompt": "The system description uses the term ___. (Meaning: delivery of agent throughout an enclosure.)"
+        },
+        {
+          "termId": "s5-05-036",
+          "prompt": "The installation drawing identifies a ___. (Meaning: curtain formed by water spray.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "The terminology of foam",
+          "cloze": "A laboratory glossary distinguishes [[s5-05-002]] (concentrated foam-forming liquid) from [[s5-05-013]] (mixture of concentrate and water). It explains [[s5-05-014]] (controlled mixing) and [[s5-05-007]] (ratio of foam volume to solution volume). An illustration compares [[s5-05-019]] (high ratio) with [[s5-05-020]] (low ratio). Another entry describes [[s5-05-022]] (property of a liquid surface) and a [[s5-05-023]] (substance reducing that property).",
+          "readingTitle": "The terminology of foam",
+          "reading": "A university laboratory was updating a set of bilingual labels for its teaching displays. In an early draft, foam concentrate and foam solution appeared as alternative names for the same substance. The laboratory technician corrected the draft because the terms refer to different forms of the product. A second display compared high-expansion and low-expansion foam. Its label contained no explanation of expansion ratio, so the lecturer asked a student to add a concise definition. The revised labels were checked by another group, whose task was to identify any remaining ambiguity. The group found that the new labels were clear but suggested adding a glossary reference. The display was intended to support scientific terminology rather than to provide mixing instructions.",
+          "tf": [
+            {
+              "prompt": "The display contained instructions for mixing products.",
+              "answer": "False",
+              "feedback": "Its purpose was terminology."
+            },
+            {
+              "prompt": "Expansion ratio initially lacked a definition.",
+              "answer": "True",
+              "feedback": "The lecturer requested one."
+            },
+            {
+              "prompt": "The technician accepted the original distinction as correct.",
+              "answer": "False",
+              "feedback": "The technician corrected the draft."
+            },
+            {
+              "prompt": "The initial draft treated concentrate and solution as equivalent names.",
+              "answer": "True",
+              "feedback": "The passage identifies that mistake."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "Why was the first label corrected?",
+              "answer": "It confused two forms of a product",
+              "options": [
+                "It confused two forms of a product",
+                "It used the wrong room number",
+                "It omitted the name of the lecturer"
+              ],
+              "feedback": "Concentrate and solution were not interchangeable."
+            },
+            {
+              "prompt": "What did the lecturer request for the second display?",
+              "answer": "A definition of expansion ratio",
+              "options": [
+                "A definition of expansion ratio",
+                "A photograph of the laboratory",
+                "A new mixing procedure"
+              ],
+              "feedback": "The missing definition was requested."
+            },
+            {
+              "prompt": "What did the second group suggest?",
+              "answer": "A glossary reference",
+              "options": [
+                "A glossary reference",
+                "Removing both foam labels",
+                "Changing the language to French"
+              ],
+              "feedback": "The group found the labels clear but wanted a reference."
+            },
+            {
+              "prompt": "What was the intended purpose?",
+              "answer": "Learning scientific terminology",
+              "options": [
+                "Learning scientific terminology",
+                "Training staff to mix products",
+                "Comparing product prices"
+              ],
+              "feedback": "The display supported language learning."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Environmental information in a procurement file",
+          "cloze": "The file distinguishes [[s5-05-015]] (foam without intentionally added fluorinated surfactants) from [[s5-05-016]] (aqueous film-forming foam). Its environmental appendix defines [[s5-05-032]] (per- and polyfluoroalkyl substances), [[s5-05-012]] (effects on the environment) and [[s5-05-028]] (liquid draining from a site). A separate section discusses [[s5-05-021]] (solvent with polar molecules), [[s5-05-033]] (reduction of vapour release) and [[s5-05-006]] (covering layer of foam).",
+          "readingTitle": "Environmental information in a procurement file",
+          "reading": "A procurement officer was reviewing English-language product information for a fictional training centre. Several documents used the word foam without identifying its type. The officer asked suppliers to provide complete product descriptions and environmental information rather than relying on a short commercial label. In the revised file, fluorine-free foam and aqueous film-forming foam appeared in separate entries. The officer also requested information about run-off, because the environmental section was incomplete. A lecturer later used the anonymised file as a reading exercise. Students had to distinguish information supplied by a manufacturer from conclusions written by the purchasing team. They were not asked to recommend a product. The exercise demonstrated how careful terminology and clear attribution can improve a technical document.",
+          "tf": [
+            {
+              "prompt": "The officer wanted to rely only on commercial labels.",
+              "answer": "False",
+              "feedback": "Complete descriptions were requested."
+            },
+            {
+              "prompt": "Some initial documents failed to identify the foam type.",
+              "answer": "True",
+              "feedback": "They used a general label."
+            },
+            {
+              "prompt": "The revised file distinguished two foam types.",
+              "answer": "True",
+              "feedback": "They appeared in separate entries."
+            },
+            {
+              "prompt": "Students had to recommend a product.",
+              "answer": "False",
+              "feedback": "The exercise focused on attribution."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did the officer request from suppliers?",
+              "answer": "Complete product and environmental information",
+              "options": [
+                "Complete product and environmental information",
+                "Only shorter labels",
+                "A list of student names"
+              ],
+              "feedback": "The initial descriptions were too general."
+            },
+            {
+              "prompt": "Why was run-off information requested?",
+              "answer": "The environmental section was incomplete",
+              "options": [
+                "The environmental section was incomplete",
+                "The equipment had been sold",
+                "The document needed a new cover"
+              ],
+              "feedback": "The officer found a missing information area."
+            },
+            {
+              "prompt": "What did students have to distinguish?",
+              "answer": "Manufacturer information from purchasing-team conclusions",
+              "options": [
+                "Manufacturer information from purchasing-team conclusions",
+                "Foam colours from container shapes",
+                "Different student grades"
+              ],
+              "feedback": "The exercise focused on the origin of statements."
+            },
+            {
+              "prompt": "What did the exercise demonstrate?",
+              "answer": "The value of precise terms and attribution",
+              "options": [
+                "The value of precise terms and attribution",
+                "The superiority of one product",
+                "A method for conducting a suppression operation"
+              ],
+              "feedback": "It concerned technical documentation."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "An equipment specification review",
+          "cloze": "A specification lists [[s5-05-003]] (powder agent) and [[s5-05-004]] (gas with formula CO₂) separately. It defines [[s5-05-009]] (performance classification marking), [[s5-05-010]] (appropriateness for a hazard), and [[s5-05-011]] (material remaining after use). Its glossary also includes [[s5-05-025]] (replacement of oxygen), [[s5-05-026]] (risk of suffocation), and [[s5-05-035]] (delivery throughout an enclosure).",
+          "readingTitle": "An equipment specification review",
+          "reading": "A building management team was preparing an English summary of its fire protection equipment records. One table contained extinguisher ratings, while another listed the types of agent. In the first draft the author merged the tables and used the agent name as if it were the rating. The reviewer asked for both fields to be retained because they communicated different information. The document also contained a separate entry on residue and environmental considerations. A specialist checked the equipment descriptions and advised the team not to infer agent suitability from a single field in the database. The revised document was approved as an inventory summary. The building manager retained the original technical specifications alongside it, so that readers could consult the complete records when necessary.",
+          "tf": [
+            {
+              "prompt": "The original technical specifications were discarded.",
+              "answer": "False",
+              "feedback": "The manager retained them."
+            },
+            {
+              "prompt": "The original records distinguished agent types from ratings.",
+              "answer": "True",
+              "feedback": "There were two separate tables."
+            },
+            {
+              "prompt": "The specialist advised against inferring suitability from one field.",
+              "answer": "True",
+              "feedback": "Suitability required more information."
+            },
+            {
+              "prompt": "The reviewer wanted the two fields combined.",
+              "answer": "False",
+              "feedback": "Both fields were to be retained."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was wrong with the first summary?",
+              "answer": "It treated agent names as ratings",
+              "options": [
+                "It treated agent names as ratings",
+                "It listed no equipment at all",
+                "It contained only environmental information"
+              ],
+              "feedback": "The two fields were merged incorrectly."
+            },
+            {
+              "prompt": "What other topic had its own entry?",
+              "answer": "Residue and environmental considerations",
+              "options": [
+                "Residue and environmental considerations",
+                "Student attendance",
+                "Building ownership"
+              ],
+              "feedback": "The document contained a separate entry."
+            },
+            {
+              "prompt": "Why was the revised document approved?",
+              "answer": "It was suitable as an inventory summary",
+              "options": [
+                "It was suitable as an inventory summary",
+                "It replaced every technical specification",
+                "It established an operational procedure"
+              ],
+              "feedback": "Its approved purpose was administrative."
+            },
+            {
+              "prompt": "Why were complete records retained?",
+              "answer": "Readers might need to consult them",
+              "options": [
+                "Readers might need to consult them",
+                "They were to be sold to another team",
+                "They contained examination answers"
+              ],
+              "feedback": "The inventory was not a replacement for full specifications."
+            }
+          ]
+        }
+      ]
+    },
+    "s5-06": {
+      "gaps": [
+        {
+          "termId": "s5-06-001",
+          "prompt": "The course includes a ___ case study. (Meaning: rechargeable battery using lithium-ion chemistry.)"
+        },
+        {
+          "termId": "s5-06-002",
+          "prompt": "The lecturer explained the concept of ___. (Meaning: self-accelerating heating process in a battery.)"
+        },
+        {
+          "termId": "s5-06-003",
+          "prompt": "The building has a ___. (Meaning: installation generating electricity from sunlight.)"
+        },
+        {
+          "termId": "s5-06-004",
+          "prompt": "The site plan shows a ___. (Meaning: system storing energy in batteries.)"
+        },
+        {
+          "termId": "s5-06-005",
+          "prompt": "The seminar discusses ___ as an energy carrier. (Meaning: element with symbol H.)"
+        },
+        {
+          "termId": "s5-06-006",
+          "prompt": "The vehicle uses ___. (Meaning: natural gas held under pressure.)"
+        },
+        {
+          "termId": "s5-06-007",
+          "prompt": "The terminal handles ___. (Meaning: natural gas in liquid form.)"
+        },
+        {
+          "termId": "s5-06-008",
+          "prompt": "The risk register identifies an ___. (Meaning: hazard associated with electricity.)"
+        },
+        {
+          "termId": "s5-06-009",
+          "prompt": "The research team studies ___. (Meaning: retention of energy for later use.)"
+        },
+        {
+          "termId": "s5-06-010",
+          "prompt": "The car park contains a ___. (Meaning: site for charging vehicles.)"
+        },
+        {
+          "termId": "s5-06-011",
+          "prompt": "The incident review considered the risk of ___. (Meaning: ignition occurring again.)"
+        },
+        {
+          "termId": "s5-06-012",
+          "prompt": "The facility includes a ___ system. (Meaning: identification of gases.)"
+        },
+        {
+          "termId": "s5-06-013",
+          "prompt": "The vehicle specification identifies the ___. (Meaning: assembly of battery modules.)"
+        },
+        {
+          "termId": "s5-06-014",
+          "prompt": "The diagram shows a ___. (Meaning: individual electrochemical lithium-ion unit.)"
+        },
+        {
+          "termId": "s5-06-015",
+          "prompt": "The illustration labels a ___ separately. (Meaning: group of battery cells.)"
+        },
+        {
+          "termId": "s5-06-016",
+          "prompt": "The display records the ___. (Meaning: level of charge in a battery.)"
+        },
+        {
+          "termId": "s5-06-017",
+          "prompt": "The safety bulletin defines ___. (Meaning: energy remaining trapped in a battery.)"
+        },
+        {
+          "termId": "s5-06-018",
+          "prompt": "The technical report records ___ as an observation. (Meaning: release of gases from a cell.)"
+        },
+        {
+          "termId": "s5-06-019",
+          "prompt": "The roof drawing shows a ___. (Meaning: group of photovoltaic panels.)"
+        },
+        {
+          "termId": "s5-06-020",
+          "prompt": "The electrical plan identifies an ___. (Meaning: device converting direct current to alternating current.)"
+        },
+        {
+          "termId": "s5-06-021",
+          "prompt": "The specification lists ___ separately. (Meaning: voltage across a string of panels.)"
+        },
+        {
+          "termId": "s5-06-022",
+          "prompt": "The electrical safety course explains a ___. (Meaning: electrical arc involving direct current.)"
+        },
+        {
+          "termId": "s5-06-023",
+          "prompt": "The label describes the storage conditions as ___. (Meaning: relating to very low temperatures.)"
+        },
+        {
+          "termId": "s5-06-024",
+          "prompt": "The data sheet lists the ___. (Meaning: range of concentrations able to ignite.)"
+        },
+        {
+          "termId": "s5-06-025",
+          "prompt": "The chemistry comparison includes ___. (Meaning: energy required for ignition.)"
+        },
+        {
+          "termId": "s5-06-026",
+          "prompt": "The report records an unidentified ___. (Meaning: potential initiator of ignition.)"
+        },
+        {
+          "termId": "s5-06-027",
+          "prompt": "The exercise report describes a ___. (Meaning: cloud of vapour.)"
+        },
+        {
+          "termId": "s5-06-028",
+          "prompt": "The vehicle documents include an ___. (Meaning: reference document for emergency responders.)"
+        },
+        {
+          "termId": "s5-06-029",
+          "prompt": "The department issued a ___. (Meaning: document communicating safety information.)"
+        },
+        {
+          "termId": "s5-06-030",
+          "prompt": "The science demonstration illustrates the term ___. (Meaning: tending to rise through buoyancy.)"
+        },
+        {
+          "termId": "s5-06-031",
+          "prompt": "The glossary defines a ___. (Meaning: flame associated with a jet of fuel.)"
+        },
+        {
+          "termId": "s5-06-032",
+          "prompt": "The technical drawing identifies a ___. (Meaning: device allowing excess pressure to escape.)"
+        },
+        {
+          "termId": "s5-06-033",
+          "prompt": "The technical specification refers to ___. (Meaning: provision for releasing deflagration pressure.)"
+        },
+        {
+          "termId": "s5-06-034",
+          "prompt": "The case study records ___ as a topic for discussion. (Meaning: submersion in liquid.)"
+        },
+        {
+          "termId": "s5-06-035",
+          "prompt": "The report identifies the ___. (Meaning: person responsible for incident command.)"
+        },
+        {
+          "termId": "s5-06-036",
+          "prompt": "The maintenance report describes a suspected ___. (Meaning: unintended escape of gas.)"
+        }
+      ],
+      "versions": [
+        {
+          "id": "A",
+          "title": "A battery diagram with three levels",
+          "cloze": "A teaching diagram distinguishes a [[s5-06-014]] (individual electrochemical unit), a [[s5-06-015]] (group of cells), and a [[s5-06-013]] (assembly of modules). The glossary describes [[s5-06-016]] (level of charge) and [[s5-06-017]] (energy remaining trapped). It also explains [[s5-06-002]] (self-accelerating heating), [[s5-06-018]] (release of gases) and [[s5-06-011]] (ignition occurring again).",
+          "readingTitle": "A battery diagram with three levels",
+          "reading": "A student team was preparing a diagram for a seminar on battery terminology. Its first draft used cell, module and pack as three interchangeable labels. A tutor asked the students to represent the different levels of the assembly more clearly. The team redrew the diagram and added a glossary entry for state of charge. Another student suggested that the word battery should be sufficient for every label, but the tutor explained that precise descriptions were important in technical documents. The team then reviewed a fictional incident summary and identified several statements that needed qualification. They distinguished recorded observations from unconfirmed explanations. The final seminar display contained the revised diagram, the glossary and a short discussion of the limitations of incomplete information.",
+          "tf": [
+            {
+              "prompt": "The students were asked to use battery for every label.",
+              "answer": "False",
+              "feedback": "The tutor rejected that suggestion."
+            },
+            {
+              "prompt": "State of charge was added to the glossary.",
+              "answer": "True",
+              "feedback": "The team added an entry."
+            },
+            {
+              "prompt": "The final display discussed incomplete information.",
+              "answer": "True",
+              "feedback": "It included a discussion of limitations."
+            },
+            {
+              "prompt": "The original diagram distinguished the three assembly levels correctly.",
+              "answer": "False",
+              "feedback": "The labels were used interchangeably."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was wrong with the diagram?",
+              "answer": "Three assembly levels had interchangeable labels",
+              "options": [
+                "Three assembly levels had interchangeable labels",
+                "All the labels were in Polish",
+                "The diagram showed no cells"
+              ],
+              "feedback": "The levels had not been distinguished."
+            },
+            {
+              "prompt": "What did the tutor emphasise?",
+              "answer": "Precise descriptions in technical documents",
+              "options": [
+                "Precise descriptions in technical documents",
+                "Replacing all specific terms with battery",
+                "Removing the glossary"
+              ],
+              "feedback": "Precision was central to the exercise."
+            },
+            {
+              "prompt": "How did the team handle the fictional incident summary?",
+              "answer": "Identified statements requiring qualification",
+              "options": [
+                "Identified statements requiring qualification",
+                "Presented every explanation as confirmed",
+                "Removed all observations"
+              ],
+              "feedback": "The team separated evidence and unconfirmed interpretations."
+            },
+            {
+              "prompt": "What was included in the final display?",
+              "answer": "A revised diagram, glossary and limitations discussion",
+              "options": [
+                "A revised diagram, glossary and limitations discussion",
+                "Only a list of battery manufacturers",
+                "A procedure for battery testing"
+              ],
+              "feedback": "The passage lists the display contents."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Translating an electrical installation drawing",
+          "cloze": "The building description identifies a [[s5-06-003]] (installation generating electricity from sunlight). The roof plan labels a [[s5-06-019]] (group of panels) and an [[s5-06-020]] (converter from DC to AC). A specification records [[s5-06-021]] (voltage across a panel string) and the glossary defines a [[s5-06-022]] (direct-current arc). A separate drawing identifies a [[s5-06-004]] (battery-based storage installation). Its risk register mentions an [[s5-06-008]] (hazard associated with electricity) and a [[s5-06-010]] (vehicle charging location).",
+          "readingTitle": "Translating an electrical installation drawing",
+          "reading": "An engineering student translated the legend of a building-services drawing for a class presentation. The drawing contained both a photovoltaic installation and a battery energy storage system. In the first translation, the student described them as a single piece of equipment. A classmate pointed out that the drawing identified two distinct systems and that the legend should preserve this distinction. The student corrected the labels and added the English term inverter beside the relevant symbol. The accompanying specification contained a value for string voltage, but the student left the numerical data unchanged and did not attempt to interpret it. The lecturer accepted the revised legend as a language exercise and reminded the class that technical decisions required appropriately qualified specialists.",
+          "tf": [
+            {
+              "prompt": "The student changed the numerical data.",
+              "answer": "False",
+              "feedback": "The values were left unchanged."
+            },
+            {
+              "prompt": "The drawing identified two distinct systems.",
+              "answer": "True",
+              "feedback": "It showed photovoltaics and battery storage."
+            },
+            {
+              "prompt": "The first translation preserved the distinction.",
+              "answer": "False",
+              "feedback": "It described them as a single piece of equipment."
+            },
+            {
+              "prompt": "The lecturer referred technical decisions to qualified specialists.",
+              "answer": "True",
+              "feedback": "The exercise concerned language."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What was the initial translation problem?",
+              "answer": "Two systems were described as one piece of equipment",
+              "options": [
+                "Two systems were described as one piece of equipment",
+                "The legend had no numbers",
+                "The drawing used no symbols"
+              ],
+              "feedback": "The student merged two distinct systems."
+            },
+            {
+              "prompt": "Which label did the student add?",
+              "answer": "Inverter",
+              "options": [
+                "Inverter",
+                "Gas detector",
+                "Pressure vessel"
+              ],
+              "feedback": "The passage names inverter."
+            },
+            {
+              "prompt": "How was the string voltage value handled?",
+              "answer": "It was retained without interpretation",
+              "options": [
+                "It was retained without interpretation",
+                "It was replaced by a new calculation",
+                "It was converted into a room number"
+              ],
+              "feedback": "The numerical information was preserved."
+            },
+            {
+              "prompt": "What was the purpose of the revised legend?",
+              "answer": "A language exercise",
+              "options": [
+                "A language exercise",
+                "Approval of the electrical installation",
+                "A technical operating procedure"
+              ],
+              "feedback": "The lecturer accepted it for language learning."
+            }
+          ]
+        },
+        {
+          "id": "C",
+          "title": "An alternative-fuels glossary",
+          "cloze": "A comparison table distinguishes [[s5-06-005]] (element H), [[s5-06-006]] (natural gas held under pressure), and [[s5-06-007]] (natural gas in liquid form). An entry defines [[s5-06-023]] (relating to very low temperatures), while another describes [[s5-06-030]] (tending to rise through buoyancy). The glossary also includes [[s5-06-012]] (identification of gases), a [[s5-06-032]] (device allowing excess pressure to escape), and a [[s5-06-029]] (document communicating safety information).",
+          "readingTitle": "An alternative-fuels glossary",
+          "reading": "A safety engineering class compared three English product descriptions concerning alternative fuels. The tutor asked the students to identify the full expressions behind the abbreviations CNG and LNG. One student assumed that both abbreviations referred to natural gas in the same physical form. The glossary check showed why the two expressions needed to remain distinct. The class then reviewed a separate passage on hydrogen terminology and discussed the meaning of buoyant in a scientific context. A group prepared a short vocabulary summary, with an explicit reference to the source of each description. The tutor reminded the class that the summary was not intended to compare the overall safety of the fuels. Such a comparison would require additional evidence about the systems and circumstances involved.",
+          "tf": [
+            {
+              "prompt": "The summary identified the sources of its descriptions.",
+              "answer": "True",
+              "feedback": "The group included references."
+            },
+            {
+              "prompt": "The students examined the full expressions behind CNG and LNG.",
+              "answer": "True",
+              "feedback": "That was the first task."
+            },
+            {
+              "prompt": "The tutor asked for a ranking of the overall safety of fuels.",
+              "answer": "False",
+              "feedback": "The tutor explicitly excluded that purpose."
+            },
+            {
+              "prompt": "The tutor accepted the assumption that both were the same physical form.",
+              "answer": "False",
+              "feedback": "The glossary check distinguished them."
+            }
+          ],
+          "mc": [
+            {
+              "prompt": "What did one student assume incorrectly?",
+              "answer": "CNG and LNG were the same physical form of natural gas",
+              "options": [
+                "CNG and LNG were the same physical form of natural gas",
+                "Hydrogen was an abbreviation for a liquid",
+                "Buoyant meant electrically conductive"
+              ],
+              "feedback": "The distinction between compressed and liquefied gas was missed."
+            },
+            {
+              "prompt": "Which word was discussed in the hydrogen passage?",
+              "answer": "Buoyant",
+              "options": [
+                "Buoyant",
+                "Corrosive",
+                "Residue"
+              ],
+              "feedback": "The class discussed its scientific meaning."
+            },
+            {
+              "prompt": "How did the group improve its summary?",
+              "answer": "Referenced the sources of descriptions",
+              "options": [
+                "Referenced the sources of descriptions",
+                "Removed the full expressions",
+                "Ranked the fuels by danger"
+              ],
+              "feedback": "References were included."
+            },
+            {
+              "prompt": "What would a broader safety comparison require?",
+              "answer": "Further evidence about systems and circumstances",
+              "options": [
+                "Further evidence about systems and circumstances",
+                "Only the expansion of abbreviations",
+                "A shorter vocabulary list"
+              ],
+              "feedback": "The tutor identified the need for additional evidence."
+            }
+          ]
+        }
+      ]
     }
   }
 }

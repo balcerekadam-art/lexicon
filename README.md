@@ -29,3 +29,6 @@ Semester 4: 168 additional independently selected vocabulary entries, 112 Essent
 
 ### BUILD 001.11 — PROMETHEUS v0.11
 Six Semester 5 units expanded by 144 independently selected vocabulary positions (96 Essential). Three Combustion & Extinction practice papers added; remaining 15 pending. Overall 1247/823 vocabulary positions and 69 papers. Design and previous content retained. Targeted tests: `LEXICON_SEMESTER=5 node tests/expansion.test.mjs`, `LEXICON_EXAM_UNIT=s5-01 python tests/exam_dom.py`; full exam engine and expansion UI tests also passed. Full expansion Node regression timed out. Academic and actual device verification pending.
+
+### BUILD 001.12 — PROMETHEUS COMPLETE v0.12
+All six Semester 5 units now have A/B/C papers (18 in Semester 5; 84 overall). 15 original new reading and cloze passages, 180 contextual items with English cues. 1247 vocabulary positions / 823 Essential unchanged. Frozen design and all previous papers retained. Targeted Node and Chromium tests passed; the full engine regression timed out. Academic review and real-device testing remain pending.
