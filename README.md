@@ -56,3 +56,6 @@ Owner-requested Polish wording correction for World of Structures. Targeted in-m
 
 ### BUILD 001.18 — GRAMMATICUS ARENA v0.18
 Open World of Grammar → Arena. Four practice modes and a Grammar Exam Centre: 120 new items, 198 accepted answers/variants, six topic papers and three distinct mixed papers (20 questions / 40 points each). Papers reuse the practice bank. 35 existing lessons and 285 questions, 1439 vocabulary entries and 108 lexical papers preserved. Session-only results; stored answer variants rather than semantic marking. Run `node tests/arena.test.mjs` and `python tests/arena_dom.py`. Targeted in-memory tests passed; actual HTTP was blocked, full expansion regression timed out, academic and real-device/offline review pending. Next: Training Centre Expansion.
+
+### BUILD 001.18.1 — ARENA REFINEMENT v0.18.1
+Owner-requested Arena-only visual alignment with Academic Command. Existing stage tiles, icons, grammar-blue and gold accents, exam cards and section headings. All data, grading and other modules preserved. Arena engine and UI, responsive layout at 320/390/1024px, grammar data and navigation tests passed in Node/in-memory Chromium. Actual-device/offline review pending. Next: Training Centre Expansion.

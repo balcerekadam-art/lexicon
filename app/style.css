@@ -23,3 +23,43 @@ body>header{gap:16px;padding:16px max(20px,calc((100vw - 1060px)/2));border-bott
 
 /* BUILD 001.6: one-click return to the main menu. */
 .page-nav{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:0 0 20px;min-width:0}.page-nav .back,.page-nav .flash-back{margin:0;max-width:100%}.home-shortcut{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:10px 16px;max-width:100%;border:1px solid #d5ad66;border-radius:10px;background:#e4c078;color:#101c30;font-weight:750;text-decoration:none;box-shadow:0 4px 12px #0002}.home-shortcut:hover{background:#f5ddb1;border-color:#f5ddb1}.home-shortcut:focus-visible{outline:3px solid #f5ddb1;outline-offset:3px}.home-symbol{display:inline-flex;flex-shrink:0}.home-symbol svg{width:20px;height:20px}.home-label-text{overflow-wrap:anywhere}@media(max-width:600px){.page-nav{gap:8px;margin-bottom:14px}.page-nav .back,.page-nav .flash-back,.home-shortcut{padding:10px 12px}}
+
+/* BUILD 001.18.1 / ARENA REFINEMENT: local visual alignment only. */
+#arena-root{min-width:0;overflow-wrap:anywhere;--stage-accent:var(--blue)}
+#arena-root .arena-banner{background:linear-gradient(115deg,#263a52,#192940);border:1px solid #47677c;border-radius:16px;padding:24px;margin:0 0 20px;box-shadow:0 6px 18px #0002}
+#arena-root .eyebrow{color:var(--blue)}
+#arena-root .arena-banner h1{margin:10px 0 6px;color:var(--text);letter-spacing:-.02em}
+#arena-root .arena-banner p{margin:0;color:var(--muted)}
+#arena-root .arena-tile{width:100%;min-height:100px;text-align:left;cursor:pointer;font:inherit}
+#arena-root .arena-tile:hover{border-color:var(--blue);background:#243a55}
+#arena-root .arena-tile:last-child{--stage-accent:var(--gold)}
+#arena-root .arena-tile:last-child:hover{border-color:var(--gold)}
+#arena-root .arena-tile .stage-copy small{letter-spacing:1px}
+#arena-root .arena-note{margin:16px 0;color:var(--muted);font-size:13px;border-left:2px solid #47677c;padding:1px 14px}
+#arena-root .arena-note p{margin:6px 0}
+#arena-root .arena-subhead{display:flex;align-items:center;gap:14px;margin:0 0 16px;min-width:0}
+#arena-root .arena-subhead>div{min-width:0}
+#arena-root .arena-subhead h1{margin:4px 0 0}
+#arena-root .arena-subhead .stage-icon{flex-shrink:0}
+#arena-root .arena-setup{max-width:620px;gap:14px}
+#arena-root .arena-setup select{width:100%;min-width:0}
+#arena-root .arena-setup p{margin:0;color:var(--muted)}
+#arena-root .arena-progress-label{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;margin:12px 0 6px}
+#arena-root .progress span{background:var(--blue)}
+#arena-root .arena-question{border-top:3px solid var(--blue)}
+#arena-root .arena-question>.eyebrow{margin:0 0 10px}
+#arena-root .arena-question h2{margin:8px 0 20px;line-height:1.4}
+#arena-root #arena-built{min-height:72px;background:#101f33;border:1px solid #647b95;display:flex;align-items:center;font-size:18px;line-height:1.6;padding:14px 18px}
+#arena-root #arena-tokens{gap:8px}
+#arena-root #arena-tokens button{border-color:#647b95;background:#243952;padding:9px 13px;min-height:44px;font-weight:650}
+#arena-root #arena-tokens button:disabled{opacity:.42}
+#arena-root .arena-paper-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+#arena-root .arena-paper{border-top-color:var(--blue);background:linear-gradient(145deg,#22364f,#182a42);border-radius:14px;min-height:132px}
+#arena-root .arena-paper[data-arena-action^="paper-mixed-"]{border-top-color:var(--gold)}
+#arena-root .arena-paper:hover{border-color:var(--blue);background:#283e58}
+#arena-root .arena-paper strong{line-height:1.3}
+#arena-root .arena-exam-section{border-top:3px solid var(--blue)}
+#arena-root .arena-exam-section .exam-letter{color:var(--blue)}
+#arena-root .arena-exam-section .exam-points{font-size:13px}
+#arena-root .feedback{border-radius:0 10px 10px 0}
+@media(max-width:600px){#arena-root .arena-banner{padding:18px}#arena-root .arena-tile{min-height:90px}#arena-root .arena-paper-grid{grid-template-columns:1fr}#arena-root .arena-paper{min-height:96px}#arena-root .arena-subhead{gap:10px}#arena-root .arena-subhead h1{font-size:25px}#arena-root .arena-exam-section .exam-section-heading{gap:8px}#arena-root .arena-exam-section .exam-points{font-size:11px}}
