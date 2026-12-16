@@ -53,3 +53,6 @@ All six grammar worlds active: 35 lessons, 285 questions (72 typed), 42 practice
 
 ### BUILD 001.17.1 — WORDING HOTFIX
 Owner-requested Polish wording correction for World of Structures. Targeted in-memory Chromium check passed; no other content or design changes.
+
+### BUILD 001.18 — GRAMMATICUS ARENA v0.18
+Open World of Grammar → Arena. Four practice modes and a Grammar Exam Centre: 120 new items, 198 accepted answers/variants, six topic papers and three distinct mixed papers (20 questions / 40 points each). Papers reuse the practice bank. 35 existing lessons and 285 questions, 1439 vocabulary entries and 108 lexical papers preserved. Session-only results; stored answer variants rather than semantic marking. Run `node tests/arena.test.mjs` and `python tests/arena_dom.py`. Targeted in-memory tests passed; actual HTTP was blocked, full expansion regression timed out, academic and real-device/offline review pending. Next: Training Centre Expansion.

@@ -1,0 +1,2152 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "ar-tenses-battle-01",
+      "world": "tenses",
+      "mode": "battle",
+      "topic": "present-perfect",
+      "prompt": "I ___ my passport three times so far this year.",
+      "answer": "have lost",
+      "feedback": "So far this year oznacza okres, który jeszcze trwa.",
+      "answers": [
+        "have lost"
+      ],
+      "options": [
+        "lost",
+        "have lost"
+      ]
+    },
+    {
+      "id": "ar-tenses-battle-02",
+      "world": "tenses",
+      "mode": "battle",
+      "topic": "past-simple",
+      "prompt": "I ___ my passport on the train last Tuesday.",
+      "answer": "lost",
+      "feedback": "Last Tuesday wskazuje zakończony moment w przeszłości.",
+      "answers": [
+        "lost"
+      ],
+      "options": [
+        "have lost",
+        "lost"
+      ]
+    },
+    {
+      "id": "ar-tenses-battle-03",
+      "world": "tenses",
+      "mode": "battle",
+      "topic": "continuous",
+      "prompt": "This month only, Marta ___ from home while her office is being renovated.",
+      "answer": "is working",
+      "feedback": "This month only podkreśla tymczasową sytuację.",
+      "answers": [
+        "is working"
+      ],
+      "options": [
+        "works",
+        "is working"
+      ]
+    },
+    {
+      "id": "ar-tenses-battle-04",
+      "world": "tenses",
+      "mode": "battle",
+      "topic": "past-perfect",
+      "prompt": "When the briefing began, the crew discovered that the technician ___ the equipment register at the station.",
+      "answer": "had left",
+      "feedback": "Past Perfect pokazuje, co wydarzyło się wcześniej niż moment odkrycia.",
+      "answers": [
+        "had left"
+      ],
+      "options": [
+        "had left",
+        "has left"
+      ]
+    },
+    {
+      "id": "ar-tenses-battle-05",
+      "world": "tenses",
+      "mode": "battle",
+      "topic": "future-perfect",
+      "prompt": "By the end of tomorrow, we ___ all twenty applications. They will be ready to send.",
+      "answer": "will have checked",
+      "feedback": "Do określonej chwili w przyszłości zadanie ma być zakończone.",
+      "answers": [
+        "will have checked"
+      ],
+      "options": [
+        "will be checking",
+        "will have checked"
+      ]
+    },
+    {
+      "id": "ar-tenses-build-01",
+      "world": "tenses",
+      "mode": "build",
+      "topic": "simple",
+      "prompt": "Ułóż zdanie o stałym zwyczaju.",
+      "answer": "The last bus leaves at midnight.",
+      "feedback": "Present Simple opisuje rozkład jazdy; czasownik przy trzeciej osobie ma końcówkę -s.",
+      "answers": [
+        "The last bus leaves at midnight.",
+        "At midnight the last bus leaves."
+      ],
+      "tokens": [
+        "The",
+        "last",
+        "bus",
+        "leaves",
+        "at",
+        "midnight."
+      ]
+    },
+    {
+      "id": "ar-tenses-build-02",
+      "world": "tenses",
+      "mode": "build",
+      "topic": "past-continuous",
+      "prompt": "Ułóż zdanie: czynność trwała, kiedy wydarzyło się coś innego.",
+      "answer": "I was cooking when the doorbell rang.",
+      "feedback": "Past Continuous to tło, Past Simple to zdarzenie.",
+      "answers": [
+        "I was cooking when the doorbell rang."
+      ],
+      "tokens": [
+        "I",
+        "was",
+        "cooking",
+        "when",
+        "the",
+        "doorbell",
+        "rang."
+      ]
+    },
+    {
+      "id": "ar-tenses-build-03",
+      "world": "tenses",
+      "mode": "build",
+      "topic": "present-perfect-continuous",
+      "prompt": "Ułóż zdanie o czynności trwającej do teraz.",
+      "answer": "We have been waiting for half an hour.",
+      "feedback": "Have been + -ing pokazuje trwanie; for określa długość.",
+      "answers": [
+        "We have been waiting for half an hour."
+      ],
+      "tokens": [
+        "We",
+        "have",
+        "been",
+        "waiting",
+        "for",
+        "half",
+        "an",
+        "hour."
+      ]
+    },
+    {
+      "id": "ar-tenses-build-04",
+      "world": "tenses",
+      "mode": "build",
+      "topic": "future-continuous",
+      "prompt": "Ułóż zdanie o czynności, która będzie trwała jutro o określonej godzinie.",
+      "answer": "The crew will be attending training at noon tomorrow.",
+      "feedback": "Will be + -ing pokazuje czynność w toku w przyszłości.",
+      "answers": [
+        "The crew will be attending training at noon tomorrow.",
+        "At noon tomorrow the crew will be attending training.",
+        "Tomorrow at noon the crew will be attending training.",
+        "The crew will be attending training tomorrow at noon."
+      ],
+      "tokens": [
+        "The",
+        "crew",
+        "will",
+        "be",
+        "attending",
+        "training",
+        "at",
+        "noon",
+        "tomorrow."
+      ]
+    },
+    {
+      "id": "ar-tenses-build-05",
+      "world": "tenses",
+      "mode": "build",
+      "topic": "past-perfect",
+      "prompt": "Ułóż zdanie, które pokazuje, że coś nastąpiło wcześniej.",
+      "answer": "The film had started before we arrived.",
+      "feedback": "Had + III forma odnosi się do wcześniejszego zdarzenia.",
+      "answers": [
+        "The film had started before we arrived.",
+        "Before we arrived, the film had started."
+      ],
+      "tokens": [
+        "The",
+        "film",
+        "had",
+        "started",
+        "before",
+        "we",
+        "arrived."
+      ]
+    },
+    {
+      "id": "ar-tenses-error-01",
+      "world": "tenses",
+      "mode": "error",
+      "topic": "simple",
+      "prompt": "She work in the university library every Friday.",
+      "answer": "She works in the university library every Friday.",
+      "feedback": "W trzeciej osobie liczby pojedynczej dodajemy -s.",
+      "answers": [
+        "She works in the university library every Friday."
+      ]
+    },
+    {
+      "id": "ar-tenses-error-02",
+      "world": "tenses",
+      "mode": "error",
+      "topic": "present-perfect",
+      "prompt": "I have seen him yesterday.",
+      "answer": "I saw him yesterday.",
+      "feedback": "Yesterday to zakończony czas, więc wybieramy Past Simple.",
+      "answers": [
+        "I saw him yesterday."
+      ]
+    },
+    {
+      "id": "ar-tenses-error-03",
+      "world": "tenses",
+      "mode": "error",
+      "topic": "past-continuous",
+      "prompt": "They were wait for the bus when it started raining.",
+      "answer": "They were waiting for the bus when it started raining.",
+      "feedback": "Were + czasownik z -ing.",
+      "answers": [
+        "They were waiting for the bus when it started raining."
+      ]
+    },
+    {
+      "id": "ar-tenses-error-04",
+      "world": "tenses",
+      "mode": "error",
+      "topic": "present-perfect-continuous",
+      "prompt": "She has been study for two hours.",
+      "answer": "She has been studying for two hours.",
+      "feedback": "Po has been potrzebna jest forma -ing.",
+      "answers": [
+        "She has been studying for two hours."
+      ]
+    },
+    {
+      "id": "ar-tenses-error-05",
+      "world": "tenses",
+      "mode": "error",
+      "topic": "future-perfect",
+      "prompt": "By Friday, I will have finish the incident report.",
+      "answer": "By Friday, I will have finished the incident report.",
+      "feedback": "Will have + III forma.",
+      "answers": [
+        "By Friday, I will have finished the incident report."
+      ]
+    },
+    {
+      "id": "ar-tenses-translate-01",
+      "world": "tenses",
+      "mode": "translate",
+      "topic": "present-perfect",
+      "prompt": "Użyj Present Perfect: Nigdy nie byłem w Szkocji.",
+      "answer": "I have never been to Scotland.",
+      "feedback": "Have never been to opisuje doświadczenie życiowe.",
+      "answers": [
+        "I have never been to Scotland.",
+        "I've never been to Scotland."
+      ]
+    },
+    {
+      "id": "ar-tenses-translate-02",
+      "world": "tenses",
+      "mode": "translate",
+      "topic": "past-simple",
+      "prompt": "Użyj Past Simple: Wczoraj kupiłem nowy telefon.",
+      "answer": "I bought a new phone yesterday.",
+      "feedback": "Bought to forma przeszła buy; yesterday zamyka czas.",
+      "answers": [
+        "I bought a new phone yesterday.",
+        "Yesterday I bought a new phone.",
+        "I bought a new mobile phone yesterday."
+      ]
+    },
+    {
+      "id": "ar-tenses-translate-03",
+      "world": "tenses",
+      "mode": "translate",
+      "topic": "continuous",
+      "prompt": "Użyj Present Continuous: Właśnie czytam twoją wiadomość.",
+      "answer": "I am reading your message right now.",
+      "feedback": "Czynność odbywa się w tej chwili.",
+      "answers": [
+        "I am reading your message right now.",
+        "I'm reading your message right now.",
+        "I am reading your message now.",
+        "I'm reading your message now.",
+        "I am just reading your message.",
+        "I'm just reading your message."
+      ]
+    },
+    {
+      "id": "ar-tenses-translate-04",
+      "world": "tenses",
+      "mode": "translate",
+      "topic": "past-perfect",
+      "prompt": "Użyj Past Perfect: Zanim dotarliśmy na lotnisko, samolot już odleciał.",
+      "answer": "The plane had already left before we got to the airport.",
+      "feedback": "Had left wskazuje wcześniejsze zdarzenie.",
+      "answers": [
+        "The plane had already left before we got to the airport.",
+        "Before we got to the airport, the plane had already left.",
+        "The plane had already left before we arrived at the airport.",
+        "Before we arrived at the airport, the plane had already left."
+      ]
+    },
+    {
+      "id": "ar-tenses-translate-05",
+      "world": "tenses",
+      "mode": "translate",
+      "topic": "future-perfect",
+      "prompt": "Użyj Future Perfect: Do piątku skończę ten projekt.",
+      "answer": "I will have finished this project by Friday.",
+      "feedback": "By Friday wyznacza termin zakończenia.",
+      "answers": [
+        "I will have finished this project by Friday.",
+        "I'll have finished this project by Friday.",
+        "By Friday, I will have finished this project.",
+        "By Friday, I'll have finished this project."
+      ]
+    },
+    {
+      "id": "ar-conditionals-battle-01",
+      "world": "conditionals",
+      "mode": "battle",
+      "topic": "zero",
+      "prompt": "As a general rule, if a detector identifies smoke, the system ___ an alarm.",
+      "answer": "triggers",
+      "feedback": "Zero Conditional opisuje powtarzalną zasadę działania.",
+      "answers": [
+        "triggers"
+      ],
+      "options": [
+        "triggers",
+        "would trigger"
+      ]
+    },
+    {
+      "id": "ar-conditionals-battle-02",
+      "world": "conditionals",
+      "mode": "battle",
+      "topic": "first",
+      "prompt": "If the parcel arrives tomorrow, I ___ you straight away.",
+      "answer": "will call",
+      "feedback": "To realna możliwość dotycząca jutra.",
+      "answers": [
+        "will call"
+      ],
+      "options": [
+        "would call",
+        "will call"
+      ]
+    },
+    {
+      "id": "ar-conditionals-battle-03",
+      "world": "conditionals",
+      "mode": "battle",
+      "topic": "second",
+      "prompt": "I cannot afford that flat. If I had more money, I ___ it.",
+      "answer": "would rent",
+      "feedback": "Second Conditional pozwala wyobrazić sobie inną teraźniejszość.",
+      "answers": [
+        "would rent"
+      ],
+      "options": [
+        "will rent",
+        "would rent"
+      ]
+    },
+    {
+      "id": "ar-conditionals-battle-04",
+      "world": "conditionals",
+      "mode": "battle",
+      "topic": "third",
+      "prompt": "We missed the train. If we had left earlier, we ___ it.",
+      "answer": "would have caught",
+      "feedback": "Third Conditional dotyczy przeszłości, której już nie zmienimy.",
+      "answers": [
+        "would have caught"
+      ],
+      "options": [
+        "would catch",
+        "would have caught"
+      ]
+    },
+    {
+      "id": "ar-conditionals-battle-05",
+      "world": "conditionals",
+      "mode": "battle",
+      "topic": "mixed-conditionals",
+      "prompt": "I did not charge my phone last night. If I had charged it, it ___ working now.",
+      "answer": "would be",
+      "feedback": "Przeszły warunek ma skutek teraz: had + III forma, would + bezokolicznik.",
+      "answers": [
+        "would be"
+      ],
+      "options": [
+        "would have been",
+        "would be"
+      ]
+    },
+    {
+      "id": "ar-conditionals-build-01",
+      "world": "conditionals",
+      "mode": "build",
+      "topic": "zero",
+      "prompt": "Ułóż zdanie o ogólnej zasadzie.",
+      "answer": "If you heat ice, it melts.",
+      "feedback": "If + Present Simple, Present Simple.",
+      "answers": [
+        "If you heat ice, it melts."
+      ],
+      "tokens": [
+        "If",
+        "you",
+        "heat",
+        "ice,",
+        "it",
+        "melts."
+      ]
+    },
+    {
+      "id": "ar-conditionals-build-02",
+      "world": "conditionals",
+      "mode": "build",
+      "topic": "first",
+      "prompt": "Ułóż zdanie o realnym planie na przyszłość.",
+      "answer": "If it rains tomorrow, we will stay indoors.",
+      "feedback": "If + Present Simple, will + bezokolicznik.",
+      "answers": [
+        "If it rains tomorrow, we will stay indoors.",
+        "We will stay indoors if it rains tomorrow."
+      ],
+      "tokens": [
+        "If",
+        "it",
+        "rains",
+        "tomorrow,",
+        "we",
+        "will",
+        "stay",
+        "indoors."
+      ]
+    },
+    {
+      "id": "ar-conditionals-build-03",
+      "world": "conditionals",
+      "mode": "build",
+      "topic": "second",
+      "prompt": "Ułóż zdanie o hipotetycznej sytuacji.",
+      "answer": "If I had a garden, I would grow tomatoes.",
+      "feedback": "If + Past Simple, would + bezokolicznik.",
+      "answers": [
+        "If I had a garden, I would grow tomatoes.",
+        "I would grow tomatoes if I had a garden."
+      ],
+      "tokens": [
+        "If",
+        "I",
+        "had",
+        "a",
+        "garden,",
+        "I",
+        "would",
+        "grow",
+        "tomatoes."
+      ]
+    },
+    {
+      "id": "ar-conditionals-build-04",
+      "world": "conditionals",
+      "mode": "build",
+      "topic": "third",
+      "prompt": "Ułóż zdanie o nieodwracalnej przeszłości.",
+      "answer": "If you had asked, I would have helped.",
+      "feedback": "Had asked oraz would have helped tworzą Third Conditional.",
+      "answers": [
+        "If you had asked, I would have helped.",
+        "I would have helped if you had asked."
+      ],
+      "tokens": [
+        "If",
+        "you",
+        "had",
+        "asked,",
+        "I",
+        "would",
+        "have",
+        "helped."
+      ]
+    },
+    {
+      "id": "ar-conditionals-build-05",
+      "world": "conditionals",
+      "mode": "build",
+      "topic": "mixed-conditionals",
+      "prompt": "Ułóż zdanie o przeszłym zdarzeniu, które wpływa na teraźniejszość.",
+      "answer": "If we had booked earlier, we would be there now.",
+      "feedback": "Przeszły warunek, obecny skutek.",
+      "answers": [
+        "If we had booked earlier, we would be there now.",
+        "We would be there now if we had booked earlier."
+      ],
+      "tokens": [
+        "If",
+        "we",
+        "had",
+        "booked",
+        "earlier,",
+        "we",
+        "would",
+        "be",
+        "there",
+        "now."
+      ]
+    },
+    {
+      "id": "ar-conditionals-error-01",
+      "world": "conditionals",
+      "mode": "error",
+      "topic": "zero",
+      "prompt": "If water freezes, it become ice.",
+      "answer": "If water freezes, it becomes ice.",
+      "feedback": "W obu częściach Present Simple; it becomes.",
+      "answers": [
+        "If water freezes, it becomes ice."
+      ]
+    },
+    {
+      "id": "ar-conditionals-error-02",
+      "world": "conditionals",
+      "mode": "error",
+      "topic": "first",
+      "prompt": "If I will see Tom tomorrow, I will tell him.",
+      "answer": "If I see Tom tomorrow, I will tell him.",
+      "feedback": "Po if w typowym First Conditional użyj Present Simple.",
+      "answers": [
+        "If I see Tom tomorrow, I will tell him."
+      ]
+    },
+    {
+      "id": "ar-conditionals-error-03",
+      "world": "conditionals",
+      "mode": "error",
+      "topic": "second",
+      "prompt": "If I were you, I will apologise.",
+      "answer": "If I were you, I would apologise.",
+      "feedback": "Hipotetyczna rada wymaga would.",
+      "answers": [
+        "If I were you, I would apologise."
+      ]
+    },
+    {
+      "id": "ar-conditionals-error-04",
+      "world": "conditionals",
+      "mode": "error",
+      "topic": "third",
+      "prompt": "If she had checked the address, she would have arrive on time.",
+      "answer": "If she had checked the address, she would have arrived on time.",
+      "feedback": "Po would have używamy III formy.",
+      "answers": [
+        "If she had checked the address, she would have arrived on time."
+      ]
+    },
+    {
+      "id": "ar-conditionals-error-05",
+      "world": "conditionals",
+      "mode": "error",
+      "topic": "mixed-conditionals",
+      "prompt": "If I had slept longer, I would be not so tired now.",
+      "answer": "If I had slept longer, I would not be so tired now.",
+      "feedback": "Not występuje po would, przed be.",
+      "answers": [
+        "If I had slept longer, I would not be so tired now.",
+        "If I had slept longer, I wouldn't be so tired now."
+      ]
+    },
+    {
+      "id": "ar-conditionals-translate-01",
+      "world": "conditionals",
+      "mode": "translate",
+      "topic": "zero",
+      "prompt": "Użyj Zero Conditional: Jeśli brakuje podpisu, formularz jest niekompletny.",
+      "answer": "If the signature is missing, the form is incomplete.",
+      "feedback": "Mówisz o ogólnej zasadzie, nie o jednym zdarzeniu.",
+      "answers": [
+        "If the signature is missing, the form is incomplete.",
+        "If a signature is missing, the form is incomplete.",
+        "The form is incomplete if the signature is missing.",
+        "The form is incomplete if a signature is missing."
+      ]
+    },
+    {
+      "id": "ar-conditionals-translate-02",
+      "world": "conditionals",
+      "mode": "translate",
+      "topic": "first",
+      "prompt": "Użyj First Conditional: Jeśli jutro będzie padać, zostanę w domu.",
+      "answer": "If it rains tomorrow, I will stay at home.",
+      "feedback": "Warunek w Present Simple, skutek z will.",
+      "answers": [
+        "If it rains tomorrow, I will stay at home.",
+        "If it rains tomorrow, I'll stay at home.",
+        "If it rains tomorrow, I will stay home.",
+        "If it rains tomorrow, I'll stay home.",
+        "I will stay at home if it rains tomorrow.",
+        "I'll stay at home if it rains tomorrow."
+      ]
+    },
+    {
+      "id": "ar-conditionals-translate-03",
+      "world": "conditionals",
+      "mode": "translate",
+      "topic": "second",
+      "prompt": "Użyj Second Conditional: Gdybym miał więcej czasu, czytałbym więcej książek.",
+      "answer": "If I had more time, I would read more books.",
+      "feedback": "Wyobrażasz sobie inną sytuację teraz.",
+      "answers": [
+        "If I had more time, I would read more books.",
+        "If I had more time, I'd read more books.",
+        "I would read more books if I had more time.",
+        "I'd read more books if I had more time."
+      ]
+    },
+    {
+      "id": "ar-conditionals-translate-04",
+      "world": "conditionals",
+      "mode": "translate",
+      "topic": "third",
+      "prompt": "Użyj Third Conditional: Gdybym wiedział, zadzwoniłbym do ciebie.",
+      "answer": "If I had known, I would have called you.",
+      "feedback": "Mówisz o niewykorzystanej możliwości w przeszłości.",
+      "answers": [
+        "If I had known, I would have called you.",
+        "If I'd known, I'd have called you.",
+        "If I had known, I'd have called you.",
+        "If I'd known, I would have called you.",
+        "I would have called you if I had known."
+      ]
+    },
+    {
+      "id": "ar-conditionals-translate-05",
+      "world": "conditionals",
+      "mode": "translate",
+      "topic": "mixed-conditionals",
+      "prompt": "Użyj Mixed Conditional: Gdybym wczoraj poszedł wcześniej spać, nie byłbym teraz zmęczony.",
+      "answer": "If I had gone to bed earlier yesterday, I would not be tired now.",
+      "feedback": "Przeszły warunek, obecny skutek.",
+      "answers": [
+        "If I had gone to bed earlier yesterday, I would not be tired now.",
+        "If I had gone to bed earlier yesterday, I wouldn't be tired now.",
+        "If I'd gone to bed earlier yesterday, I wouldn't be tired now."
+      ]
+    },
+    {
+      "id": "ar-passive-battle-01",
+      "world": "passive",
+      "mode": "battle",
+      "topic": "passive",
+      "prompt": "The parcel ___ yesterday, but it never reached me.",
+      "answer": "was dispatched",
+      "feedback": "Skupiamy się na paczce, a nie osobie, która ją wysłała.",
+      "answers": [
+        "was dispatched"
+      ],
+      "options": [
+        "dispatched",
+        "was dispatched"
+      ]
+    },
+    {
+      "id": "ar-passive-battle-02",
+      "world": "passive",
+      "mode": "battle",
+      "topic": "passive-tenses",
+      "prompt": "Please wait. Your room ___ at the moment.",
+      "answer": "is being cleaned",
+      "feedback": "Is being + III forma oznacza czynność w toku.",
+      "answers": [
+        "is being cleaned"
+      ],
+      "options": [
+        "is cleaned",
+        "is being cleaned"
+      ]
+    },
+    {
+      "id": "ar-passive-battle-03",
+      "world": "passive",
+      "mode": "battle",
+      "topic": "passive-tenses",
+      "prompt": "Good news: the refund ___ already, so check your bank account.",
+      "answer": "has been issued",
+      "feedback": "Zwrot został wykonany, a jego skutek jest ważny teraz.",
+      "answers": [
+        "has been issued"
+      ],
+      "options": [
+        "has issued",
+        "has been issued"
+      ]
+    },
+    {
+      "id": "ar-passive-battle-04",
+      "world": "passive",
+      "mode": "battle",
+      "topic": "passive-modals",
+      "prompt": "For the application to be valid, every field ___ before submission.",
+      "answer": "must be completed",
+      "feedback": "Po modalnym użyj be + III forma.",
+      "answers": [
+        "must be completed"
+      ],
+      "options": [
+        "must completed",
+        "must be completed"
+      ]
+    },
+    {
+      "id": "ar-passive-battle-05",
+      "world": "passive",
+      "mode": "battle",
+      "topic": "passive-tenses",
+      "prompt": "The documents ___ tomorrow by courier.",
+      "answer": "will be delivered",
+      "feedback": "Dokumenty są dostarczane przez kogoś, więc will be delivered.",
+      "answers": [
+        "will be delivered"
+      ],
+      "options": [
+        "will deliver",
+        "will be delivered"
+      ]
+    },
+    {
+      "id": "ar-passive-build-01",
+      "world": "passive",
+      "mode": "build",
+      "topic": "passive",
+      "prompt": "Ułóż zdanie o uszkodzonym przedmiocie.",
+      "answer": "My bicycle was damaged during transport.",
+      "feedback": "Was + III forma, bo rower jest przedmiotem czynności.",
+      "answers": [
+        "My bicycle was damaged during transport."
+      ],
+      "tokens": [
+        "My",
+        "bicycle",
+        "was",
+        "damaged",
+        "during",
+        "transport."
+      ]
+    },
+    {
+      "id": "ar-passive-build-02",
+      "world": "passive",
+      "mode": "build",
+      "topic": "passive-tenses",
+      "prompt": "Ułóż zdanie o zamówieniu właśnie w trakcie realizacji.",
+      "answer": "Your order is being processed now.",
+      "feedback": "Is being processed oznacza trwającą czynność.",
+      "answers": [
+        "Your order is being processed now.",
+        "Now your order is being processed.",
+        "Your order is now being processed."
+      ],
+      "tokens": [
+        "Your",
+        "order",
+        "is",
+        "being",
+        "processed",
+        "now."
+      ]
+    },
+    {
+      "id": "ar-passive-build-03",
+      "world": "passive",
+      "mode": "build",
+      "topic": "passive-tenses",
+      "prompt": "Ułóż zdanie o już przyjętym zgłoszeniu.",
+      "answer": "Your complaint has been received.",
+      "feedback": "Has been + III forma łączy przeszłość z teraźniejszością.",
+      "answers": [
+        "Your complaint has been received."
+      ],
+      "tokens": [
+        "Your",
+        "complaint",
+        "has",
+        "been",
+        "received."
+      ]
+    },
+    {
+      "id": "ar-passive-build-04",
+      "world": "passive",
+      "mode": "build",
+      "topic": "passive-modals",
+      "prompt": "Ułóż zdanie o wymaganym podpisie pod raportem.",
+      "answer": "The incident report must be signed today.",
+      "feedback": "Must be signed oznacza obowiązek wykonania czynności.",
+      "answers": [
+        "The incident report must be signed today.",
+        "Today the incident report must be signed."
+      ],
+      "tokens": [
+        "The",
+        "incident",
+        "report",
+        "must",
+        "be",
+        "signed",
+        "today."
+      ]
+    },
+    {
+      "id": "ar-passive-build-05",
+      "world": "passive",
+      "mode": "build",
+      "topic": "passive-tenses",
+      "prompt": "Ułóż zdanie o przyszłym dostarczeniu przesyłki.",
+      "answer": "Your parcel will be delivered on Monday.",
+      "feedback": "Will be + III forma to strona bierna w przyszłości.",
+      "answers": [
+        "Your parcel will be delivered on Monday.",
+        "On Monday your parcel will be delivered."
+      ],
+      "tokens": [
+        "Your",
+        "parcel",
+        "will",
+        "be",
+        "delivered",
+        "on",
+        "Monday."
+      ]
+    },
+    {
+      "id": "ar-passive-error-01",
+      "world": "passive",
+      "mode": "error",
+      "topic": "passive",
+      "prompt": "My luggage was steal at the station.",
+      "answer": "My luggage was stolen at the station.",
+      "feedback": "Stolen to III forma steal.",
+      "answers": [
+        "My luggage was stolen at the station."
+      ]
+    },
+    {
+      "id": "ar-passive-error-02",
+      "world": "passive",
+      "mode": "error",
+      "topic": "passive-tenses",
+      "prompt": "The meeting is being cancel now.",
+      "answer": "The meeting is being cancelled now.",
+      "feedback": "Is being + III forma; cancelled to brytyjska pisownia.",
+      "answers": [
+        "The meeting is being cancelled now."
+      ]
+    },
+    {
+      "id": "ar-passive-error-03",
+      "world": "passive",
+      "mode": "error",
+      "topic": "passive-tenses",
+      "prompt": "The tickets have sent to your email address.",
+      "answer": "The tickets have been sent to your email address.",
+      "feedback": "Present Perfect passive wymaga have been.",
+      "answers": [
+        "The tickets have been sent to your email address."
+      ]
+    },
+    {
+      "id": "ar-passive-error-04",
+      "world": "passive",
+      "mode": "error",
+      "topic": "passive-modals",
+      "prompt": "This document should signed by both parties.",
+      "answer": "This document should be signed by both parties.",
+      "feedback": "Should be + III forma.",
+      "answers": [
+        "This document should be signed by both parties."
+      ]
+    },
+    {
+      "id": "ar-passive-error-05",
+      "world": "passive",
+      "mode": "error",
+      "topic": "passive",
+      "prompt": "The smoke detectors was replaced last month.",
+      "answer": "The smoke detectors were replaced last month.",
+      "feedback": "Detectors to liczba mnoga, stąd were.",
+      "answers": [
+        "The smoke detectors were replaced last month."
+      ]
+    },
+    {
+      "id": "ar-passive-translate-01",
+      "world": "passive",
+      "mode": "translate",
+      "topic": "passive",
+      "prompt": "Użyj Past Simple passive: Mój pokój nie został posprzątany.",
+      "answer": "My room was not cleaned.",
+      "feedback": "Was not + III forma.",
+      "answers": [
+        "My room was not cleaned.",
+        "My room wasn't cleaned."
+      ]
+    },
+    {
+      "id": "ar-passive-translate-02",
+      "world": "passive",
+      "mode": "translate",
+      "topic": "passive-tenses",
+      "prompt": "Użyj Present Continuous passive: Mój samochód jest właśnie naprawiany.",
+      "answer": "My car is being repaired right now.",
+      "feedback": "Is being repaired mówi o trwającej naprawie.",
+      "answers": [
+        "My car is being repaired right now.",
+        "My car is being repaired now.",
+        "My car is currently being repaired."
+      ]
+    },
+    {
+      "id": "ar-passive-translate-03",
+      "world": "passive",
+      "mode": "translate",
+      "topic": "passive-tenses",
+      "prompt": "Użyj Present Perfect passive: Moje zamówienie zostało już wysłane.",
+      "answer": "My order has already been dispatched.",
+      "feedback": "Has been + III forma; already podkreśla zakończenie.",
+      "answers": [
+        "My order has already been dispatched.",
+        "My order has already been sent.",
+        "My order has been dispatched already."
+      ]
+    },
+    {
+      "id": "ar-passive-translate-04",
+      "world": "passive",
+      "mode": "translate",
+      "topic": "passive-modals",
+      "prompt": "Użyj must w stronie biernej: Formularz musi zostać podpisany.",
+      "answer": "The form must be signed.",
+      "feedback": "Must be signed wyraża wymóg.",
+      "answers": [
+        "The form must be signed."
+      ]
+    },
+    {
+      "id": "ar-passive-translate-05",
+      "world": "passive",
+      "mode": "translate",
+      "topic": "passive-tenses",
+      "prompt": "Użyj will w stronie biernej: Paczka zostanie dostarczona jutro.",
+      "answer": "The parcel will be delivered tomorrow.",
+      "feedback": "Will be delivered wskazuje przyszłą czynność.",
+      "answers": [
+        "The parcel will be delivered tomorrow.",
+        "The package will be delivered tomorrow.",
+        "Tomorrow the parcel will be delivered."
+      ]
+    },
+    {
+      "id": "ar-modals-battle-01",
+      "world": "modals",
+      "mode": "battle",
+      "topic": "modals-obligation",
+      "prompt": "Attendance is optional. You ___ come if you are busy.",
+      "answer": "don't have to",
+      "feedback": "Don't have to oznacza brak obowiązku; mustn't oznacza zakaz.",
+      "answers": [
+        "don't have to"
+      ],
+      "options": [
+        "mustn't",
+        "don't have to"
+      ]
+    },
+    {
+      "id": "ar-modals-battle-02",
+      "world": "modals",
+      "mode": "battle",
+      "topic": "modals-obligation",
+      "prompt": "This is a no-smoking area. You ___ smoke here.",
+      "answer": "mustn't",
+      "feedback": "Mustn't oznacza zakaz, nie brak konieczności.",
+      "answers": [
+        "mustn't"
+      ],
+      "options": [
+        "don't have to",
+        "mustn't"
+      ]
+    },
+    {
+      "id": "ar-modals-battle-03",
+      "world": "modals",
+      "mode": "battle",
+      "topic": "modals-possibility",
+      "prompt": "I am not sure where my wallet is. It ___ be in the car.",
+      "answer": "might",
+      "feedback": "Might sygnalizuje możliwość, bez przekonania graniczącego z pewnością.",
+      "answers": [
+        "might"
+      ],
+      "options": [
+        "must",
+        "might"
+      ]
+    },
+    {
+      "id": "ar-modals-battle-04",
+      "world": "modals",
+      "mode": "battle",
+      "topic": "modals-deduction",
+      "prompt": "The restaurant closed permanently last year. It ___ be serving meals today.",
+      "answer": "can't",
+      "feedback": "Can't wyraża silne przekonanie o niemożliwości.",
+      "answers": [
+        "can't"
+      ],
+      "options": [
+        "can't",
+        "must"
+      ]
+    },
+    {
+      "id": "ar-modals-battle-05",
+      "world": "modals",
+      "mode": "battle",
+      "topic": "modals-past",
+      "prompt": "You missed the appointment. You ___ called the clinic beforehand; that would have been better.",
+      "answer": "should have",
+      "feedback": "Should have + III forma to ocena przeszłej decyzji.",
+      "answers": [
+        "should have"
+      ],
+      "options": [
+        "should",
+        "should have"
+      ]
+    },
+    {
+      "id": "ar-modals-build-01",
+      "world": "modals",
+      "mode": "build",
+      "topic": "modals-obligation",
+      "prompt": "Ułóż zdanie z radą dotyczącą dokumentacji.",
+      "answer": "You should check the incident report.",
+      "feedback": "Should + bezokolicznik to rada.",
+      "answers": [
+        "You should check the incident report."
+      ],
+      "tokens": [
+        "You",
+        "should",
+        "check",
+        "the",
+        "incident",
+        "report."
+      ]
+    },
+    {
+      "id": "ar-modals-build-02",
+      "world": "modals",
+      "mode": "build",
+      "topic": "modals-possibility",
+      "prompt": "Ułóż uprzejmą prośbę.",
+      "answer": "Could you open the window, please?",
+      "feedback": "Could you + bezokolicznik to uprzejma prośba.",
+      "answers": [
+        "Could you open the window, please?"
+      ],
+      "tokens": [
+        "Could",
+        "you",
+        "open",
+        "the",
+        "window,",
+        "please?"
+      ]
+    },
+    {
+      "id": "ar-modals-build-03",
+      "world": "modals",
+      "mode": "build",
+      "topic": "modals-deduction",
+      "prompt": "Ułóż zdanie o silnym wniosku.",
+      "answer": "She must be at the station by now.",
+      "feedback": "Must be może wyrażać silny wniosek.",
+      "answers": [
+        "She must be at the station by now."
+      ],
+      "tokens": [
+        "She",
+        "must",
+        "be",
+        "at",
+        "the",
+        "station",
+        "by",
+        "now."
+      ]
+    },
+    {
+      "id": "ar-modals-build-04",
+      "world": "modals",
+      "mode": "build",
+      "topic": "modals-past",
+      "prompt": "Ułóż zdanie o możliwym zdarzeniu w przeszłości.",
+      "answer": "He might have missed the last bus.",
+      "feedback": "Might have + III forma to przypuszczenie o przeszłości.",
+      "answers": [
+        "He might have missed the last bus."
+      ],
+      "tokens": [
+        "He",
+        "might",
+        "have",
+        "missed",
+        "the",
+        "last",
+        "bus."
+      ]
+    },
+    {
+      "id": "ar-modals-build-05",
+      "world": "modals",
+      "mode": "build",
+      "topic": "modals-obligation",
+      "prompt": "Ułóż zdanie o braku konieczności.",
+      "answer": "You do not have to pay today.",
+      "feedback": "Do not have to oznacza brak obowiązku.",
+      "answers": [
+        "You do not have to pay today.",
+        "Today you do not have to pay."
+      ],
+      "tokens": [
+        "You",
+        "do",
+        "not",
+        "have",
+        "to",
+        "pay",
+        "today."
+      ]
+    },
+    {
+      "id": "ar-modals-error-01",
+      "world": "modals",
+      "mode": "error",
+      "topic": "modals-obligation",
+      "prompt": "You must to show your ticket.",
+      "answer": "You must show your ticket.",
+      "feedback": "Po must nie wstawiamy to.",
+      "answers": [
+        "You must show your ticket."
+      ]
+    },
+    {
+      "id": "ar-modals-error-02",
+      "world": "modals",
+      "mode": "error",
+      "topic": "modals-possibility",
+      "prompt": "She can speaks three languages.",
+      "answer": "She can speak three languages.",
+      "feedback": "Po can użyj bezokolicznika bez to i bez -s.",
+      "answers": [
+        "She can speak three languages."
+      ]
+    },
+    {
+      "id": "ar-modals-error-03",
+      "world": "modals",
+      "mode": "error",
+      "topic": "modals-deduction",
+      "prompt": "He must is tired after that journey.",
+      "answer": "He must be tired after that journey.",
+      "feedback": "Po must używamy be, nie is.",
+      "answers": [
+        "He must be tired after that journey."
+      ]
+    },
+    {
+      "id": "ar-modals-error-04",
+      "world": "modals",
+      "mode": "error",
+      "topic": "modals-past",
+      "prompt": "You should have tell me earlier.",
+      "answer": "You should have told me earlier.",
+      "feedback": "Should have + III forma: told.",
+      "answers": [
+        "You should have told me earlier."
+      ]
+    },
+    {
+      "id": "ar-modals-error-05",
+      "world": "modals",
+      "mode": "error",
+      "topic": "modals-obligation",
+      "prompt": "He doesn't has to work on Sunday.",
+      "answer": "He doesn't have to work on Sunday.",
+      "feedback": "Po does użyj have.",
+      "answers": [
+        "He doesn't have to work on Sunday.",
+        "He does not have to work on Sunday."
+      ]
+    },
+    {
+      "id": "ar-modals-translate-01",
+      "world": "modals",
+      "mode": "translate",
+      "topic": "modals-obligation",
+      "prompt": "Użyj mustn't: Nie wolno ci blokować wyjścia ewakuacyjnego.",
+      "answer": "You mustn't block the emergency exit.",
+      "feedback": "Mustn't wyraża zakaz.",
+      "answers": [
+        "You mustn't block the emergency exit.",
+        "You must not block the emergency exit.",
+        "You must not obstruct the emergency exit.",
+        "You mustn't obstruct the emergency exit."
+      ]
+    },
+    {
+      "id": "ar-modals-translate-02",
+      "world": "modals",
+      "mode": "translate",
+      "topic": "modals-obligation",
+      "prompt": "Użyj don't have to: Nie musisz dziś gotować.",
+      "answer": "You don't have to cook today.",
+      "feedback": "Brak obowiązku nie jest zakazem.",
+      "answers": [
+        "You don't have to cook today.",
+        "You do not have to cook today."
+      ]
+    },
+    {
+      "id": "ar-modals-translate-03",
+      "world": "modals",
+      "mode": "translate",
+      "topic": "modals-possibility",
+      "prompt": "Użyj could: Czy mógłbyś mi pomóc?",
+      "answer": "Could you help me?",
+      "feedback": "Could you to uprzejma prośba.",
+      "answers": [
+        "Could you help me?"
+      ]
+    },
+    {
+      "id": "ar-modals-translate-04",
+      "world": "modals",
+      "mode": "translate",
+      "topic": "modals-deduction",
+      "prompt": "Użyj might: Może być w domu.",
+      "answer": "He might be at home.",
+      "feedback": "Might wyraża możliwość.",
+      "answers": [
+        "He might be at home.",
+        "She might be at home.",
+        "He might be home.",
+        "She might be home.",
+        "They might be at home.",
+        "They might be home."
+      ]
+    },
+    {
+      "id": "ar-modals-translate-05",
+      "world": "modals",
+      "mode": "translate",
+      "topic": "modals-past",
+      "prompt": "Użyj should have: Powinieneś był sprawdzić adres.",
+      "answer": "You should have checked the address.",
+      "feedback": "Ocena tego, czego wcześniej nie zrobiono.",
+      "answers": [
+        "You should have checked the address.",
+        "You should've checked the address."
+      ]
+    },
+    {
+      "id": "ar-reported-battle-01",
+      "world": "reported",
+      "mode": "battle",
+      "topic": "reported-statements",
+      "prompt": "Yesterday Anna said, “I am tired.” Report it with backshift: Anna said she ___ tired.",
+      "answer": "was",
+      "feedback": "Gdy relacjonujesz wypowiedź z przeszłości z backshift, am zmienia się na was.",
+      "answers": [
+        "was"
+      ],
+      "options": [
+        "was",
+        "is"
+      ]
+    },
+    {
+      "id": "ar-reported-battle-02",
+      "world": "reported",
+      "mode": "battle",
+      "topic": "reported-questions",
+      "prompt": "He asked me where ___.",
+      "answer": "I lived",
+      "feedback": "W pytaniu zależnym używamy szyku oznajmującego.",
+      "answers": [
+        "I lived"
+      ],
+      "options": [
+        "did I live",
+        "I lived"
+      ]
+    },
+    {
+      "id": "ar-reported-battle-03",
+      "world": "reported",
+      "mode": "battle",
+      "topic": "reported-questions",
+      "prompt": "She asked whether ___ available.",
+      "answer": "the room was",
+      "feedback": "Whether wprowadza pytanie rozstrzygnięcia bez inwersji.",
+      "answers": [
+        "the room was"
+      ],
+      "options": [
+        "was the room",
+        "the room was"
+      ]
+    },
+    {
+      "id": "ar-reported-battle-04",
+      "world": "reported",
+      "mode": "battle",
+      "topic": "reported-requests",
+      "prompt": "“Please wait outside.” The receptionist asked us ___ outside.",
+      "answer": "to wait",
+      "feedback": "Ask someone to do something.",
+      "answers": [
+        "to wait"
+      ],
+      "options": [
+        "to wait",
+        "that wait"
+      ]
+    },
+    {
+      "id": "ar-reported-battle-05",
+      "world": "reported",
+      "mode": "battle",
+      "topic": "reported-requests",
+      "prompt": "“Don't open the box.” He told me ___ the box.",
+      "answer": "not to open",
+      "feedback": "Tell someone not to do something.",
+      "answers": [
+        "not to open"
+      ],
+      "options": [
+        "to not opened",
+        "not to open"
+      ]
+    },
+    {
+      "id": "ar-reported-build-01",
+      "world": "reported",
+      "mode": "build",
+      "topic": "reported-statements",
+      "prompt": "Ułóż zdanie relacjonujące wypowiedź o przeszłości.",
+      "answer": "She said she was feeling better.",
+      "feedback": "Po said możesz zastosować cofnięcie czasu.",
+      "answers": [
+        "She said she was feeling better."
+      ],
+      "tokens": [
+        "She",
+        "said",
+        "she",
+        "was",
+        "feeling",
+        "better."
+      ]
+    },
+    {
+      "id": "ar-reported-build-02",
+      "world": "reported",
+      "mode": "build",
+      "topic": "reported-questions",
+      "prompt": "Ułóż pytanie zależne o godzinę.",
+      "answer": "He asked what time the meeting started.",
+      "feedback": "Po what time użyj szyku oznajmującego.",
+      "answers": [
+        "He asked what time the meeting started."
+      ],
+      "tokens": [
+        "He",
+        "asked",
+        "what",
+        "time",
+        "the",
+        "meeting",
+        "started."
+      ]
+    },
+    {
+      "id": "ar-reported-build-03",
+      "world": "reported",
+      "mode": "build",
+      "topic": "reported-questions",
+      "prompt": "Ułóż pytanie zależne typu tak/nie.",
+      "answer": "She asked if I needed a receipt.",
+      "feedback": "If wprowadza pytanie bez inwersji.",
+      "answers": [
+        "She asked if I needed a receipt."
+      ],
+      "tokens": [
+        "She",
+        "asked",
+        "if",
+        "I",
+        "needed",
+        "a",
+        "receipt."
+      ]
+    },
+    {
+      "id": "ar-reported-build-04",
+      "world": "reported",
+      "mode": "build",
+      "topic": "reported-requests",
+      "prompt": "Ułóż zdanie relacjonujące prośbę o przesłanie raportu.",
+      "answer": "They asked me to send the report.",
+      "feedback": "Ask + osoba + to + bezokolicznik.",
+      "answers": [
+        "They asked me to send the report."
+      ],
+      "tokens": [
+        "They",
+        "asked",
+        "me",
+        "to",
+        "send",
+        "the",
+        "report."
+      ]
+    },
+    {
+      "id": "ar-reported-build-05",
+      "world": "reported",
+      "mode": "build",
+      "topic": "reported-requests",
+      "prompt": "Ułóż zdanie relacjonujące zakaz.",
+      "answer": "He told us not to touch the display.",
+      "feedback": "Tell + osoba + not to + bezokolicznik.",
+      "answers": [
+        "He told us not to touch the display."
+      ],
+      "tokens": [
+        "He",
+        "told",
+        "us",
+        "not",
+        "to",
+        "touch",
+        "the",
+        "display."
+      ]
+    },
+    {
+      "id": "ar-reported-error-01",
+      "world": "reported",
+      "mode": "error",
+      "topic": "reported-statements",
+      "prompt": "She said me that she was busy.",
+      "answer": "She told me that she was busy.",
+      "feedback": "Tell łączy się bezpośrednio z osobą; say wymaga to.",
+      "answers": [
+        "She told me that she was busy.",
+        "She said to me that she was busy.",
+        "She told me she was busy.",
+        "She said to me she was busy."
+      ]
+    },
+    {
+      "id": "ar-reported-error-02",
+      "world": "reported",
+      "mode": "error",
+      "topic": "reported-questions",
+      "prompt": "He asked where did I work.",
+      "answer": "He asked where I worked.",
+      "feedback": "Pytanie zależne ma szyk oznajmujący bez did.",
+      "answers": [
+        "He asked where I worked."
+      ]
+    },
+    {
+      "id": "ar-reported-error-03",
+      "world": "reported",
+      "mode": "error",
+      "topic": "reported-questions",
+      "prompt": "She asked me if was I ready.",
+      "answer": "She asked me if I was ready.",
+      "feedback": "Po if użyj I was, nie was I.",
+      "answers": [
+        "She asked me if I was ready."
+      ]
+    },
+    {
+      "id": "ar-reported-error-04",
+      "world": "reported",
+      "mode": "error",
+      "topic": "reported-requests",
+      "prompt": "The lecturer asked me send the file.",
+      "answer": "The lecturer asked me to send the file.",
+      "feedback": "Ask someone to do something.",
+      "answers": [
+        "The lecturer asked me to send the file."
+      ]
+    },
+    {
+      "id": "ar-reported-error-05",
+      "world": "reported",
+      "mode": "error",
+      "topic": "reported-requests",
+      "prompt": "He told us not open the door.",
+      "answer": "He told us not to open the door.",
+      "feedback": "Po told us not potrzebne jest to.",
+      "answers": [
+        "He told us not to open the door."
+      ]
+    },
+    {
+      "id": "ar-reported-translate-01",
+      "world": "reported",
+      "mode": "translate",
+      "topic": "reported-statements",
+      "prompt": "Użyj said i backshift: Powiedziała, że jest zmęczona.",
+      "answer": "She said that she was tired.",
+      "feedback": "That można pominąć; was to cofnięcie czasu.",
+      "answers": [
+        "She said that she was tired.",
+        "She said she was tired."
+      ]
+    },
+    {
+      "id": "ar-reported-translate-02",
+      "world": "reported",
+      "mode": "translate",
+      "topic": "reported-questions",
+      "prompt": "Użyj asked i backshift: Zapytał mnie, gdzie mieszkam.",
+      "answer": "He asked me where I lived.",
+      "feedback": "Bez inwersji i bez did.",
+      "answers": [
+        "He asked me where I lived."
+      ]
+    },
+    {
+      "id": "ar-reported-translate-03",
+      "world": "reported",
+      "mode": "translate",
+      "topic": "reported-questions",
+      "prompt": "Użyj asked i backshift: Zapytała, czy jestem gotowy.",
+      "answer": "She asked if I was ready.",
+      "feedback": "If i whether wprowadzają pytanie zależne.",
+      "answers": [
+        "She asked if I was ready.",
+        "She asked whether I was ready.",
+        "She asked me if I was ready.",
+        "She asked me whether I was ready."
+      ]
+    },
+    {
+      "id": "ar-reported-translate-04",
+      "world": "reported",
+      "mode": "translate",
+      "topic": "reported-requests",
+      "prompt": "Użyj asked: Poprosił mnie, żebym poczekał na zewnątrz.",
+      "answer": "He asked me to wait outside.",
+      "feedback": "Ask + osoba + to + bezokolicznik.",
+      "answers": [
+        "He asked me to wait outside."
+      ]
+    },
+    {
+      "id": "ar-reported-translate-05",
+      "world": "reported",
+      "mode": "translate",
+      "topic": "reported-requests",
+      "prompt": "Użyj told: Powiedziała nam, żebyśmy nie otwierali okna.",
+      "answer": "She told us not to open the window.",
+      "feedback": "Tell + osoba + not to + bezokolicznik.",
+      "answers": [
+        "She told us not to open the window."
+      ]
+    },
+    {
+      "id": "ar-structures-battle-01",
+      "world": "structures",
+      "mode": "battle",
+      "topic": "used-to",
+      "prompt": "I no longer live there, but I ___ live above a bakery.",
+      "answer": "used to",
+      "feedback": "Used to + bezokolicznik opisuje dawny zwyczaj lub stan.",
+      "answers": [
+        "used to"
+      ],
+      "options": [
+        "am used to",
+        "used to"
+      ]
+    },
+    {
+      "id": "ar-structures-battle-02",
+      "world": "structures",
+      "mode": "battle",
+      "topic": "be-get-used-to",
+      "prompt": "Night shifts no longer bother me. I ___ working at night.",
+      "answer": "am used to",
+      "feedback": "Be used to + -ing oznacza przyzwyczajenie.",
+      "answers": [
+        "am used to"
+      ],
+      "options": [
+        "used to",
+        "am used to"
+      ]
+    },
+    {
+      "id": "ar-structures-battle-03",
+      "world": "structures",
+      "mode": "battle",
+      "topic": "gerunds-infinitives",
+      "prompt": "I enjoy ___ novels on the train.",
+      "answer": "reading",
+      "feedback": "Po enjoy użyj -ing.",
+      "answers": [
+        "reading"
+      ],
+      "options": [
+        "to read",
+        "reading"
+      ]
+    },
+    {
+      "id": "ar-structures-battle-04",
+      "world": "structures",
+      "mode": "battle",
+      "topic": "causative",
+      "prompt": "I did not repair my laptop myself. I had it ___ at a shop.",
+      "answer": "repaired",
+      "feedback": "Have something done = zlecić wykonanie usługi.",
+      "answers": [
+        "repaired"
+      ],
+      "options": [
+        "repair",
+        "repaired"
+      ]
+    },
+    {
+      "id": "ar-structures-battle-05",
+      "world": "structures",
+      "mode": "battle",
+      "topic": "articles",
+      "prompt": "I saw a dog outside. ___ dog was wearing a red collar.",
+      "answer": "The",
+      "feedback": "Po pierwszym wprowadzeniu psa wiadomo, o którym mówimy.",
+      "answers": [
+        "The"
+      ],
+      "options": [
+        "A",
+        "The"
+      ]
+    },
+    {
+      "id": "ar-structures-build-01",
+      "world": "structures",
+      "mode": "build",
+      "topic": "wish-if-only",
+      "prompt": "Ułóż zdanie wyrażające życzenie dotyczące teraźniejszości.",
+      "answer": "I wish I had more free time.",
+      "feedback": "Wish + Past Simple opisuje niezadowolenie z obecnej sytuacji.",
+      "answers": [
+        "I wish I had more free time."
+      ],
+      "tokens": [
+        "I",
+        "wish",
+        "I",
+        "had",
+        "more",
+        "free",
+        "time."
+      ]
+    },
+    {
+      "id": "ar-structures-build-02",
+      "world": "structures",
+      "mode": "build",
+      "topic": "be-get-used-to",
+      "prompt": "Ułóż zdanie o procesie przyzwyczajania się.",
+      "answer": "I am getting used to the new timetable.",
+      "feedback": "Get used to oznacza stopniową adaptację.",
+      "answers": [
+        "I am getting used to the new timetable."
+      ],
+      "tokens": [
+        "I",
+        "am",
+        "getting",
+        "used",
+        "to",
+        "the",
+        "new",
+        "timetable."
+      ]
+    },
+    {
+      "id": "ar-structures-build-03",
+      "world": "structures",
+      "mode": "build",
+      "topic": "relative-clauses",
+      "prompt": "Ułóż zdanie, które identyfikuje osobę.",
+      "answer": "The woman who called is my neighbour.",
+      "feedback": "Who wprowadza informację identyfikującą osobę.",
+      "answers": [
+        "The woman who called is my neighbour."
+      ],
+      "tokens": [
+        "The",
+        "woman",
+        "who",
+        "called",
+        "is",
+        "my",
+        "neighbour."
+      ]
+    },
+    {
+      "id": "ar-structures-build-04",
+      "world": "structures",
+      "mode": "build",
+      "topic": "causative",
+      "prompt": "Ułóż zdanie o zleconym przeglądzie sprzętu.",
+      "answer": "We had the equipment inspected yesterday.",
+      "feedback": "Had + przedmiot + III forma.",
+      "answers": [
+        "We had the equipment inspected yesterday.",
+        "Yesterday we had the equipment inspected."
+      ],
+      "tokens": [
+        "We",
+        "had",
+        "the",
+        "equipment",
+        "inspected",
+        "yesterday."
+      ]
+    },
+    {
+      "id": "ar-structures-build-05",
+      "world": "structures",
+      "mode": "build",
+      "topic": "comparisons",
+      "prompt": "Ułóż zdanie porównujące dwa środki transportu.",
+      "answer": "The train is cheaper than the taxi.",
+      "feedback": "Cheaper than to stopień wyższy przymiotnika cheap.",
+      "answers": [
+        "The train is cheaper than the taxi."
+      ],
+      "tokens": [
+        "The",
+        "train",
+        "is",
+        "cheaper",
+        "than",
+        "the",
+        "taxi."
+      ]
+    },
+    {
+      "id": "ar-structures-error-01",
+      "world": "structures",
+      "mode": "error",
+      "topic": "used-to",
+      "prompt": "I used to living in Bristol.",
+      "answer": "I used to live in Bristol.",
+      "feedback": "Used to + bezokolicznik.",
+      "answers": [
+        "I used to live in Bristol."
+      ]
+    },
+    {
+      "id": "ar-structures-error-02",
+      "world": "structures",
+      "mode": "error",
+      "topic": "be-get-used-to",
+      "prompt": "I am used to wake up early.",
+      "answer": "I am used to waking up early.",
+      "feedback": "Be used to + rzeczownik lub -ing.",
+      "answers": [
+        "I am used to waking up early."
+      ]
+    },
+    {
+      "id": "ar-structures-error-03",
+      "world": "structures",
+      "mode": "error",
+      "topic": "gerunds-infinitives",
+      "prompt": "She enjoys to cook for her friends.",
+      "answer": "She enjoys cooking for her friends.",
+      "feedback": "Enjoy + -ing.",
+      "answers": [
+        "She enjoys cooking for her friends."
+      ]
+    },
+    {
+      "id": "ar-structures-error-04",
+      "world": "structures",
+      "mode": "error",
+      "topic": "relative-clauses",
+      "prompt": "The woman which lives next door is a nurse.",
+      "answer": "The woman who lives next door is a nurse.",
+      "feedback": "Who lub that odnosi się tu do osoby.",
+      "answers": [
+        "The woman who lives next door is a nurse.",
+        "The woman that lives next door is a nurse."
+      ]
+    },
+    {
+      "id": "ar-structures-error-05",
+      "world": "structures",
+      "mode": "error",
+      "topic": "comparisons",
+      "prompt": "This evacuation route is more shorter than the other one.",
+      "answer": "This evacuation route is shorter than the other one.",
+      "feedback": "Nie łączymy more z końcówką -er.",
+      "answers": [
+        "This evacuation route is shorter than the other one."
+      ]
+    },
+    {
+      "id": "ar-structures-translate-01",
+      "world": "structures",
+      "mode": "translate",
+      "topic": "used-to",
+      "prompt": "Użyj used to: Kiedyś mieszkałem w Londynie.",
+      "answer": "I used to live in London.",
+      "feedback": "Used to wskazuje dawny stan.",
+      "answers": [
+        "I used to live in London."
+      ]
+    },
+    {
+      "id": "ar-structures-translate-02",
+      "world": "structures",
+      "mode": "translate",
+      "topic": "be-get-used-to",
+      "prompt": "Użyj be used to: Jestem przyzwyczajony do wczesnego wstawania.",
+      "answer": "I am used to getting up early.",
+      "feedback": "Po be used to występuje forma -ing.",
+      "answers": [
+        "I am used to getting up early.",
+        "I'm used to getting up early.",
+        "I am used to waking up early.",
+        "I'm used to waking up early."
+      ]
+    },
+    {
+      "id": "ar-structures-translate-03",
+      "world": "structures",
+      "mode": "translate",
+      "topic": "wish-if-only",
+      "prompt": "Użyj wish: Szkoda, że nie mam więcej czasu.",
+      "answer": "I wish I had more time.",
+      "feedback": "Wish + Past Simple wyraża życzenie dotyczące teraźniejszości.",
+      "answers": [
+        "I wish I had more time."
+      ]
+    },
+    {
+      "id": "ar-structures-translate-04",
+      "world": "structures",
+      "mode": "translate",
+      "topic": "causative",
+      "prompt": "Użyj have something done: Wczoraj oddałem samochód do naprawy. (Naprawiono go wczoraj.)",
+      "answer": "I had my car repaired yesterday.",
+      "feedback": "Zlecona i wykonana usługa, nie własna naprawa.",
+      "answers": [
+        "I had my car repaired yesterday.",
+        "Yesterday I had my car repaired."
+      ]
+    },
+    {
+      "id": "ar-structures-translate-05",
+      "world": "structures",
+      "mode": "translate",
+      "topic": "articles",
+      "prompt": "Przetłumacz z użyciem a i the: Kupiłem książkę. Książka była droga.",
+      "answer": "I bought a book. The book was expensive.",
+      "feedback": "A wprowadza nowy przedmiot, the wskazuje już znany.",
+      "answers": [
+        "I bought a book. The book was expensive.",
+        "I bought a book. The book was costly."
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "id": "tenses",
+      "title": "tenses",
+      "questions": [
+        "ar-tenses-battle-01",
+        "ar-tenses-battle-02",
+        "ar-tenses-battle-03",
+        "ar-tenses-battle-04",
+        "ar-tenses-battle-05",
+        "ar-tenses-build-01",
+        "ar-tenses-build-02",
+        "ar-tenses-build-03",
+        "ar-tenses-build-04",
+        "ar-tenses-build-05",
+        "ar-tenses-error-01",
+        "ar-tenses-error-02",
+        "ar-tenses-error-03",
+        "ar-tenses-error-04",
+        "ar-tenses-error-05",
+        "ar-tenses-translate-01",
+        "ar-tenses-translate-02",
+        "ar-tenses-translate-03",
+        "ar-tenses-translate-04",
+        "ar-tenses-translate-05"
+      ]
+    },
+    {
+      "id": "conditionals",
+      "title": "conditionals",
+      "questions": [
+        "ar-conditionals-battle-01",
+        "ar-conditionals-battle-02",
+        "ar-conditionals-battle-03",
+        "ar-conditionals-battle-04",
+        "ar-conditionals-battle-05",
+        "ar-conditionals-build-01",
+        "ar-conditionals-build-02",
+        "ar-conditionals-build-03",
+        "ar-conditionals-build-04",
+        "ar-conditionals-build-05",
+        "ar-conditionals-error-01",
+        "ar-conditionals-error-02",
+        "ar-conditionals-error-03",
+        "ar-conditionals-error-04",
+        "ar-conditionals-error-05",
+        "ar-conditionals-translate-01",
+        "ar-conditionals-translate-02",
+        "ar-conditionals-translate-03",
+        "ar-conditionals-translate-04",
+        "ar-conditionals-translate-05"
+      ]
+    },
+    {
+      "id": "passive",
+      "title": "passive",
+      "questions": [
+        "ar-passive-battle-01",
+        "ar-passive-battle-02",
+        "ar-passive-battle-03",
+        "ar-passive-battle-04",
+        "ar-passive-battle-05",
+        "ar-passive-build-01",
+        "ar-passive-build-02",
+        "ar-passive-build-03",
+        "ar-passive-build-04",
+        "ar-passive-build-05",
+        "ar-passive-error-01",
+        "ar-passive-error-02",
+        "ar-passive-error-03",
+        "ar-passive-error-04",
+        "ar-passive-error-05",
+        "ar-passive-translate-01",
+        "ar-passive-translate-02",
+        "ar-passive-translate-03",
+        "ar-passive-translate-04",
+        "ar-passive-translate-05"
+      ]
+    },
+    {
+      "id": "modals",
+      "title": "modals",
+      "questions": [
+        "ar-modals-battle-01",
+        "ar-modals-battle-02",
+        "ar-modals-battle-03",
+        "ar-modals-battle-04",
+        "ar-modals-battle-05",
+        "ar-modals-build-01",
+        "ar-modals-build-02",
+        "ar-modals-build-03",
+        "ar-modals-build-04",
+        "ar-modals-build-05",
+        "ar-modals-error-01",
+        "ar-modals-error-02",
+        "ar-modals-error-03",
+        "ar-modals-error-04",
+        "ar-modals-error-05",
+        "ar-modals-translate-01",
+        "ar-modals-translate-02",
+        "ar-modals-translate-03",
+        "ar-modals-translate-04",
+        "ar-modals-translate-05"
+      ]
+    },
+    {
+      "id": "reported",
+      "title": "reported",
+      "questions": [
+        "ar-reported-battle-01",
+        "ar-reported-battle-02",
+        "ar-reported-battle-03",
+        "ar-reported-battle-04",
+        "ar-reported-battle-05",
+        "ar-reported-build-01",
+        "ar-reported-build-02",
+        "ar-reported-build-03",
+        "ar-reported-build-04",
+        "ar-reported-build-05",
+        "ar-reported-error-01",
+        "ar-reported-error-02",
+        "ar-reported-error-03",
+        "ar-reported-error-04",
+        "ar-reported-error-05",
+        "ar-reported-translate-01",
+        "ar-reported-translate-02",
+        "ar-reported-translate-03",
+        "ar-reported-translate-04",
+        "ar-reported-translate-05"
+      ]
+    },
+    {
+      "id": "structures",
+      "title": "structures",
+      "questions": [
+        "ar-structures-battle-01",
+        "ar-structures-battle-02",
+        "ar-structures-battle-03",
+        "ar-structures-battle-04",
+        "ar-structures-battle-05",
+        "ar-structures-build-01",
+        "ar-structures-build-02",
+        "ar-structures-build-03",
+        "ar-structures-build-04",
+        "ar-structures-build-05",
+        "ar-structures-error-01",
+        "ar-structures-error-02",
+        "ar-structures-error-03",
+        "ar-structures-error-04",
+        "ar-structures-error-05",
+        "ar-structures-translate-01",
+        "ar-structures-translate-02",
+        "ar-structures-translate-03",
+        "ar-structures-translate-04",
+        "ar-structures-translate-05"
+      ]
+    },
+    {
+      "id": "mixed-A",
+      "title": "Mixed A",
+      "questions": [
+        "ar-tenses-battle-01",
+        "ar-conditionals-battle-01",
+        "ar-passive-battle-01",
+        "ar-modals-battle-01",
+        "ar-reported-battle-01",
+        "ar-conditionals-build-01",
+        "ar-passive-build-01",
+        "ar-modals-build-01",
+        "ar-reported-build-01",
+        "ar-structures-build-01",
+        "ar-passive-error-01",
+        "ar-modals-error-01",
+        "ar-reported-error-01",
+        "ar-structures-error-01",
+        "ar-tenses-error-01",
+        "ar-modals-translate-01",
+        "ar-reported-translate-01",
+        "ar-structures-translate-01",
+        "ar-tenses-translate-01",
+        "ar-conditionals-translate-01"
+      ]
+    },
+    {
+      "id": "mixed-B",
+      "title": "Mixed B",
+      "questions": [
+        "ar-conditionals-battle-02",
+        "ar-passive-battle-02",
+        "ar-modals-battle-02",
+        "ar-reported-battle-02",
+        "ar-structures-battle-02",
+        "ar-passive-build-02",
+        "ar-modals-build-02",
+        "ar-reported-build-02",
+        "ar-structures-build-02",
+        "ar-tenses-build-02",
+        "ar-modals-error-02",
+        "ar-reported-error-02",
+        "ar-structures-error-02",
+        "ar-tenses-error-02",
+        "ar-conditionals-error-02",
+        "ar-reported-translate-02",
+        "ar-structures-translate-02",
+        "ar-tenses-translate-02",
+        "ar-conditionals-translate-02",
+        "ar-passive-translate-02"
+      ]
+    },
+    {
+      "id": "mixed-C",
+      "title": "Mixed C",
+      "questions": [
+        "ar-passive-battle-03",
+        "ar-modals-battle-03",
+        "ar-reported-battle-03",
+        "ar-structures-battle-03",
+        "ar-tenses-battle-03",
+        "ar-modals-build-03",
+        "ar-reported-build-03",
+        "ar-structures-build-03",
+        "ar-tenses-build-03",
+        "ar-conditionals-build-03",
+        "ar-reported-error-03",
+        "ar-structures-error-03",
+        "ar-tenses-error-03",
+        "ar-conditionals-error-03",
+        "ar-passive-error-03",
+        "ar-structures-translate-03",
+        "ar-tenses-translate-03",
+        "ar-conditionals-translate-03",
+        "ar-passive-translate-03",
+        "ar-modals-translate-03"
+      ]
+    }
+  ]
+}
