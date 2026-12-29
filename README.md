@@ -59,3 +59,6 @@ Open World of Grammar → Arena. Four practice modes and a Grammar Exam Centre: 
 
 ### BUILD 001.18.1 — ARENA REFINEMENT v0.18.1
 Owner-requested Arena-only visual alignment with Academic Command. Existing stage tiles, icons, grammar-blue and gold accents, exam cards and section headings. All data, grading and other modules preserved. Arena engine and UI, responsive layout at 320/390/1024px, grammar data and navigation tests passed in Node/in-memory Chromium. Actual-device/offline review pending. Next: Training Centre Expansion.
+
+### RENAISSANCE v0.18.2 — review candidate
+Modern Academic Premium + reduced-motion-aware transitions. See docs/PROJECT_BIBLE.md and docs/BUILD_REPORT.md. This branch is a candidate only; the stable production release is v0.18.1. Full localisation and browser regression remain release gates. Serve the branch with a static HTTP server (e.g. `python3 -m http.server 8000`) for independent testing.
