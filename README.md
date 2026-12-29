@@ -62,3 +62,6 @@ Owner-requested Arena-only visual alignment with Academic Command. Existing stag
 
 ### RENAISSANCE v0.18.2 — review candidate
 Modern Academic Premium + reduced-motion-aware transitions. See docs/PROJECT_BIBLE.md and docs/BUILD_REPORT.md. This branch is a candidate only; the stable production release is v0.18.1. Full localisation and browser regression remain release gates. Serve the branch with a static HTTP server (e.g. `python3 -m http.server 8000`) for independent testing.
+
+### BUILD 001.20 — Training Centre Expansion (candidate)
+Daily training, personal revision, custom practice, quick challenge, local progress and portable LEXICON Passport JSON. No account or back end. See docs/PROJECT_BIBLE.md and docs/BUILD_REPORT.md for scope and test results. Candidate branch; production stays on Renaissance until approval and browser verification.
