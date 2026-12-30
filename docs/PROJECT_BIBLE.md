@@ -536,3 +536,7 @@ Bazowy commit main: `9d862e0d732c5b8296b51ce96da732439f9592f8`. Zachować dział
 - Follow-up: prywatny podgląd wersji 001.20 wdrożony pod https://lexicon-renaissance-preview.confidentpenny1024.chatgpt.site/#training (succeeded). Draft PR #2; porównanie 15 plików z lokalnymi hashami PASS. Main bez zmian. Próba otwarcia podglądu zablokowana na etapie uwierzytelnienia; nie jest to potwierdzenie działania interfejsu w przeglądarce.
 
 - Decyzja wydawnicza (29.12.2026): właściciel potwierdził po własnym sprawdzeniu, że wszystko działa, i zatwierdził publikację v0.20 na main. Akceptacja użytkownika zastępuje wymóg osobnego odbioru; nie jest to niezależny raport szczegółowych testów przeglądarek. Kopia backup/pre-training-centre-v0.18.2 pozostaje zachowana. Następny etap: MEMORIA. Pozostałe ograniczenia techniczne nadal obowiązują.
+
+
+## 2026-12-30 — BUILD 001.20.1 / LEXICON SHARE
+Owner requested QR distribution before MEMORIA. Header QR button opens native bilingual dialog with locally embedded QR for https://balcerekadam-art.github.io/lexicon/, copy link with manual fallback, close and focus return. Generated QR matrix checked against reference; no external QR service. Cache bumped. Existing learning code and data unchanged. Physical scan, responsive browser and clipboard tests pending. Backup: backup/pre-share-v0.20.
